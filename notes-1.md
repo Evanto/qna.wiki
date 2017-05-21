@@ -12,8 +12,15 @@ FactoryGirl.define do
   end
 end
 ```
-1.  
-`dependent: :destroy` отвечает за автоматическое удаление связанных моделей.  
+It should be:
+```
+FactoryGirl.define do
+  factory :answer do
+    body "Test answer"
+    association :question, factory: :question
+end
+```
+1. `dependent: :destroy` отвечает за автоматическое удаление связанных моделей.  
 Postgres DB viewer: check out Valentina Studio, [phpPgAdmi](http://phppgadmin.sourceforge.net/doku.php)  
 linking db tables: you can link with question_id or ..  
 Findings:  
