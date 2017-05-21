@@ -3,7 +3,7 @@ Questions:
 1. How to detect when to link to model tables via foreign key or an id (and what to use when)? Commands to do it?
 1. How do I view my Postgres DB? (both in console and with viewer)?
 1. What and why should I add to `spec/factories/answers.rb` in module 3 task (FactoryGirl)?
-
+1.  
 `dependent: :destroy` отвечает за автоматическое удаление связанных моделей.  
 Postgres DB viewer: check out Valentina Studio, [phpPgAdmi](http://phppgadmin.sourceforge.net/doku.php)  
 linking db tables: you can link with question_id or ..  
@@ -12,6 +12,8 @@ Findings:
 `psql -U [имя учетной записи Linux] -l
 1. to push a brunch with just `git push` in future, do:  
 `git push --set-upstream origin Vetka_1`  
+1. Фикстуры - это тестовые данные (данные для тестирования)
+1. What is Factory Girl? [Youtube](https://www.youtube.com/watch?v=YJToTitQRLU)
 
  
 
