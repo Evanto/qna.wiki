@@ -5,13 +5,13 @@ Questions:
 1. What and why should I add to `spec/factories/answers.rb` in module 3 task (FactoryGirl)? 
 A:
 Initials contents of the file:
-``
+```
 FactoryGirl.define do
   factory :answer do
     body "MyText"
   end
 end
-``
+```
 1.  
 `dependent: :destroy` отвечает за автоматическое удаление связанных моделей.  
 Postgres DB viewer: check out Valentina Studio, [phpPgAdmi](http://phppgadmin.sourceforge.net/doku.php)  
