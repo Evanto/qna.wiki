@@ -1,3 +1,12 @@
 Questions:
 1. How `dependent: :destroy` is used?
 1. How to detect when to link to model tables via foreign key or an id (and what to use when)? Commands to do it?
+How do I view my Postgres DB? (both in console and with viewer)?
+
+`dependent: :destroy` отвечает за автоматическое удаление связанных моделей.
+Postgres DB viewer: check out Valentina Studio, [phpPgAdmi](http://phppgadmin.sourceforge.net/doku.php)
+linking db tables: you can link with question_id or ..
+Findings:
+Созданные в postgresql базы данных не будут находится в папке db. Чтобы узнать список БД:
+`psql -U [имя учетной записи Linux] -l`
+
