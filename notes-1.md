@@ -21,13 +21,13 @@ FactoryGirl.define do
   end
 end
 ```
-For expanation see: [Factory Girl Associations](http://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md#Associations)  
+For explanation see: [Factory Girl Associations](http://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md#Associations)  
 Example found in: [Dmitry Kolobaev's repo](https://github.com/diko4096/lrn1/blob/feature/questions/spec/factories/answers.rb)  
 [Discussion](http://connect.thinknetica.com/t/rustam-ahmetov-rustamakhmetov/4472/12)  
 Прогнать тест answer: `rspec spec/models/answer_spec.rb`  
 Run all tests with 1 command: `bundle exec rspec`  
-[RSpec > Is there a way to run all tests with one command?](http://stackoverflow.com/questions/7203941/rspec-is-there-a-way-to-run-all-tests-with-one-command)  
-[rspec how to run a single test?](http://stackoverflow.com/questions/6116668/rspec-how-to-run-a-single-test?rq=1)  
+[SO: RSpec - Is there a way to run all tests with one command?](http://stackoverflow.com/questions/7203941/rspec-is-there-a-way-to-run-all-tests-with-one-command)  
+[SO: RSspec how to run a single test?](http://stackoverflow.com/questions/6116668/rspec-how-to-run-a-single-test?rq=1)  
 
 
 
