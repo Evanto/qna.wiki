@@ -14,6 +14,6 @@ Findings:
 `git push --set-upstream origin Vetka_1`  
 1. Фикстуры - это тестовые данные (данные для тестирования)
 1. What is Factory Girl? [Youtube](https://www.youtube.com/watch?v=YJToTitQRLU)
-
+[Научись Rails: Factory Girl](https://www.youtube.com/watch?v=gDThzVken74)
  
 
