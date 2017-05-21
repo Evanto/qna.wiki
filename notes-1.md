@@ -21,6 +21,7 @@ FactoryGirl.define do
   end
 end
 ```
+For expanation see: [Factory Girl Associations](http://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md#Associations)
 1. `dependent: :destroy` отвечает за автоматическое удаление связанных моделей.  
 Postgres DB viewer: check out Valentina Studio, [phpPgAdmi](http://phppgadmin.sourceforge.net/doku.php)  
 linking db tables: you can link with question_id or ..  
