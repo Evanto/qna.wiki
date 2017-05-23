@@ -51,7 +51,7 @@ RSpec.describe QuestionsController, type: :controller do
 end
 
 ```
-В консоли:
+Указанные ошибки в консоли после запуска тестов:
 ```
 ubuntu@rails-dev-box:~/www/qna$ rspec spec/controllers/questions_controller_spec.rb 
 WARN: Unresolved specs during Gem::Specification.reset:
