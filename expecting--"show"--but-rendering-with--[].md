@@ -1,4 +1,21 @@
-Проблема
+Проблема:
+1. После написания тестов для экшена show спека 2 валится с нестандартной ошибкой:
+```
+ 2) QuestionsController GET #show render show view
+     Failure/Error: expect(response).to render_template(:show)
+       expecting <"show"> but rendering with <[]>
+
+```
+2. Стало вылезать предупреждение о, как я полгалаю, конфликте глобальных и локальных гемов:
+```
+WARN: Unresolved specs during Gem::Specification.reset:
+      minitest (~> 5.1)
+WARN: Clearing out unresolved specs.
+
+```
+
+
+
 ```
 require 'rails_helper'
 
