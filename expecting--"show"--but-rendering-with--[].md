@@ -89,3 +89,9 @@ Failed examples:
 rspec ./spec/controllers/questions_controller_spec.rb:23 # QuestionsController GET #show assigns the requested question to @question
 rspec ./spec/controllers/questions_controller_spec.rb:28 # QuestionsController GET #show render show view
 ```
+
+UPD
+проблема 1 пофиксилась, причина - забыла удалить `config.include FactoryGirl::Syntax::Methods` в `spec_helper.rb` при переносе в `rails_helper.rb`.
+
+asked here:
+[forum branch for task 4](https://github.com/Evanto/qna/wiki/expecting--%22show%22--but-rendering-with--%5B%5D)
