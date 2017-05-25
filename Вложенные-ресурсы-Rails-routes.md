@@ -11,3 +11,5 @@ resources :semesters, shallow: true do
   resources :courses
 end
 ```
+[Rails 5.1.1 ActionDispatch::Routing::Mapper::Resources](http://api.rubyonrails.org/classes/ActionDispatch/Routing/Mapper/Resources.html) Ctrl+f 'shallow'
+
