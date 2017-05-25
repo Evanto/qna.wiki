@@ -82,3 +82,22 @@ new_question_answer GET    /questions/:question_id/answers/new(.:format) answers
                     DELETE /questions/:id(.:format)                      questions#destroy
 
 ```
+Как видим, роуты с shallow и без shallow отличаются только урлами 4х экшенов (edit, show, update, destroy).  
+Без Shallow:  
+```
+edit_question_answer GET    /questions/:question_id/answers/:id/edit(.:format) answers#edit
+     question_answer GET    /questions/:question_id/answers/:id(.:format)      answers#show
+                     PATCH  /questions/:question_id/answers/:id(.:format)      answers#update
+                     PUT    /questions/:question_id/answers/:id(.:format)      answers#update
+                     DELETE /questions/:question_id/answers/:id(.:format)      answers#destroy
+```
+C shallow: 
+
+```
+        edit_answer GET    /answers/:id/edit(.:format)                   answers#edit
+             answer GET    /answers/:id(.:format)                        answers#show
+                    PATCH  /answers/:id(.:format)                        answers#update
+                    PUT    /answers/:id(.:format)                        answers#update
+                    DELETE /answers/:id(.:format)                        answers#destroy
+
+```
