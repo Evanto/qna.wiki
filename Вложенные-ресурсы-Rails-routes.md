@@ -42,7 +42,7 @@ edit_question_answer GET    /questions/:question_id/answers/:id/edit(.:format) a
                      DELETE /questions/:id(.:format)                           questions#destroy
 
 ```
-С опцией shallow:
+* С опцией shallow:
 
 ```
 Rails.application.routes.draw do
