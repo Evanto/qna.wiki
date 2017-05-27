@@ -1,6 +1,6 @@
 ## Rails Nested Routes (Вложенные ресурсы)  
 
-Ссылки:   
+Ссылки по вложенным ресурсам:   
 [Rails Routing from the Outside In](http://guides.rubyonrails.org/routing.html) ctrl+f 'nested' --> 2.7 Nested Resources  
 [Rusrails: Роутинг в Rails](http://rusrails.ru/rails-routing) ctrl+f 'вложенные' -->   2.7. Вложенные ресурсы   
 [Всё, что нужно знать о routes, params и формах в Rails](https://mkdev.me/posts/vsyo-chto-nuzhno-znat-o-routes-params-i-formah-v-rails)  
