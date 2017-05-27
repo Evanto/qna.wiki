@@ -73,7 +73,7 @@ new_question_answer GET    /questions/:question_id/answers/new(.:format) answers
                     DELETE /questions/:id(.:format)                      questions#destroy
 
 ```
-Как видим, роуты с shallow отличаются только более короткими урлами и хелперами 4х экшенов (edit, show, update, destroy) - из них выкидывается все, что относится к родительскому ресурсу (в данном случае это question):  
+Как видим, роуты с shallow отличаются только более короткими урлами и хелперами 4х экшенов (edit, show, update, destroy) - из них выкидывается все, что относится к родительскому ресурсу (в данном случае, question):  
 * Без Shallow (edit, show, update, destroy):  
 ```
 edit_question_answer GET    /questions/:question_id/answers/:id/edit(.:format) answers#edit
