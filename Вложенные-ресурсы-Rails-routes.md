@@ -7,10 +7,9 @@
 
 * Вложенные ресурсы надо использовать, когда надо вывести ресурсы объекта (одного или нескольких), принадлежащего родителю.   
 
-## Shallow Nesting  
+## Shallow Nesting (Использование опции shallow со вложенными ресурсами на примере текущего проекта qna) 
 
-* Использование опции shallow
-Без shallow:
+* Без shallow:
 ```
 # config/routes.rb
 resources :semesters, shallow: true do
@@ -20,7 +19,7 @@ end
 [Rails 5.1.1 ActionDispatch::Routing::Mapper::Resources](http://api.rubyonrails.org/classes/ActionDispatch/Routing/Mapper/Resources.html) ctrl+f 'shallow'  
 [Вложенный route вида /:id/:id без указания моделей](http://connect.thinknetica.com/t/vlozhennyj-route-vida-id-id-bez-ukazaniya-modelej/58)  
 
-shallow на примере текущего проекта qna  
+
 Если в routes.rb  
 ```
 Rails.application.routes.draw do
