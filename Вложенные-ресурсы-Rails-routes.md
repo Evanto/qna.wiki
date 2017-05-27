@@ -12,7 +12,7 @@
 [Rails 5.1.1 ActionDispatch::Routing::Mapper::Resources](http://api.rubyonrails.org/classes/ActionDispatch/Routing/Mapper/Resources.html) ctrl+f 'shallow'  
 [Вложенный route вида /:id/:id без указания моделей](http://connect.thinknetica.com/t/vlozhennyj-route-vida-id-id-bez-ukazaniya-modelej/58)  
 
-* Без shallow. config/routes.rb:  
+* Без shallow (config/routes.rb):  
 ```
 Rails.application.routes.draw do
   resources :questions do
