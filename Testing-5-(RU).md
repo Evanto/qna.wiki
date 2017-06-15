@@ -14,6 +14,7 @@ Slim завязан на отступах, любой косяк отступа 
 - if user_signed_in?
 = render 'answers/form'
 ``` 
+[Slim docs](http://www.rubydoc.info/gems/slim/frames)
 ### 3
 
 
