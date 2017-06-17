@@ -16,6 +16,7 @@ Slim завязан на отступах, любой косяк отступа 
 ``` 
 [Slim docs](http://www.rubydoc.info/gems/slim/frames)
 ### 3
+Дебагинг
 
 
 ### 4
@@ -36,6 +37,19 @@ Slim завязан на отступах, любой косяк отступа 
 ### 19
 ### 20
 
+Ошибки
+### 1
+```
+1) AnswersController DELETE #destroy 1) user deletes his answer redirects to question
+     Failure/Error: expect(response).to redirect_to question_path(question)
 
+       Expected response to be a redirect to <http://test.host/questions/2033> but was a redirect to <http://test.host/questions/2034>.
+       Expected "http://test.host/questions/2033" to be === "http://test.host/questions/2034".
+     # ./spec/controllers/answers_controller_spec.rb:21:in `block (4 levels) in <top (required)>'
+```
+лечение:
+поменяла 
+`expect(response).to redirect_to question_path(question)`
+`expect(response).to redirect_to question_path(answer.question)`
 
 
