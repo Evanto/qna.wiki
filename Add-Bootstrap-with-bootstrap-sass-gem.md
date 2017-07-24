@@ -24,6 +24,6 @@
 [bootstrap-sass документация](http://www.rubydoc.info/gems/bootstrap-sass/3.3.6)    
 
 #### bootstrap-sass vs twitter-bootstrap-rails   
-По большому счету, все равно, какой использовать. 
-twitter-bootstrap-rails кроме самого бутстрапа содержит всякие удобные хелперы и генератор для layout.
-bootstrap-sass - официальный гем.
+По большому счету, все равно, какой использовать.   
+`twitter-bootstrap-rails` кроме самого бутстрапа содержит всякие удобные хелперы и генератор для layout.  
+`bootstrap-sass` - официальный гем.  
