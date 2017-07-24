@@ -3,6 +3,20 @@
 * В Gemfile добавить:
 ```gem 'bootstrap-sass', '~> 3.3', '>= 3.3.6'```
 или в выполнить в консоли: `gem install bootstrap-sass -v 3.3.6`
+* Перезапустить сервер (`ctrl+c`, `rails s`) to make the files available through the pipeline
+* Переименовать расширение файла `app/assets/stylesheets/application.css` на `.scss`
+* Внизу этого файла (не трогая другое его содержимое) добавить:
+```
+// "bootstrap-sprockets" must be imported before "bootstrap" and "bootstrap/variables"
+@import "bootstrap-sprockets";
+@import "bootstrap";
+```
+* В файле `app/assets/javascripts/application.js` добавить 
+```
+//= require jquery
+//= require bootstrap-sprockets
+```
+* 
 
 Полезные ссылки:   
 [bootstrap-sass на Rubygems](https://rubygems.org/gems/bootstrap-sass/versions/3.3.6)   
