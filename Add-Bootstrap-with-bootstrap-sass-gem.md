@@ -1,9 +1,7 @@
 ## Установка и настройка гема bootstrap-sass  
 
 * Добавить в Gemfile 
-```
-gem 'bootstrap-sass', '~> 3.3', '>= 3.3.6' 
-```
+```gem 'bootstrap-sass', '~> 3.3', '>= 3.3.6'```
 или в консоли выполнить  
 `gem install bootstrap-sass -v 3.3.6`
 
