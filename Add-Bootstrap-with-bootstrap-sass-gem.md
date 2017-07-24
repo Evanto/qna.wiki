@@ -16,10 +16,14 @@
 //= require jquery
 //= require bootstrap-sprockets
 ```
+* Обновить страницу проекта в браузере (localhost:3000) - она станет бутстраповской на вид 
 * Если есть файл `app/assets/stylesheets/scaffolds.scss`, удалить его содержимое (оно все равно соверрайдится бутстрапом)
 
 Полезные ссылки:   
 [bootstrap-sass на Rubygems](https://rubygems.org/gems/bootstrap-sass/versions/3.3.6)   
 [bootstrap-sass документация](http://www.rubydoc.info/gems/bootstrap-sass/3.3.6)    
 
-   
+#### bootstrap-sass vs twitter-bootstrap-rails   
+По большому счету, все равно, какой использовать. 
+twitter-bootstrap-rails кроме самого бутстрапа содержит всякие удобные хелперы и генератор для layout.
+bootstrap-sass - официальный гем.
