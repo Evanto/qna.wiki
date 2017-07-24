@@ -11,5 +11,5 @@
 For whatever reason, you do not have access to the local file `.git/FETCH_HEAD`  
 
 Полезные ссылки:   
-[SO: error: cannot open .git/FETCH_HEAD: Permission denied](https://stackoverflow.com/questions/13195814/trying-to-git-pull-with-error-cannot-open-git-fetch-head-permission-denied) 
-[SO: same problem](https://superuser.com/questions/334055/git-pulling-without-root-access) 
+[SO: error: cannot open .git/FETCH_HEAD: Permission denied](https://stackoverflow.com/questions/13195814/trying-to-git-pull-with-error-cannot-open-git-fetch-head-permission-denied)   
+[SO: same problem](https://superuser.com/questions/334055/git-pulling-without-root-access)  
