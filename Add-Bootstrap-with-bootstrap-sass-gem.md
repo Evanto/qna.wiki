@@ -16,7 +16,7 @@
 //= require jquery
 //= require bootstrap-sprockets
 ```
-* 
+* Если есть файл `app/assets/stylesheets/scaffolds.scss`, удалить его содержимое (оно все равно соверрайдится бутстрапом)
 
 Полезные ссылки:   
 [bootstrap-sass на Rubygems](https://rubygems.org/gems/bootstrap-sass/versions/3.3.6)   
