@@ -21,7 +21,8 @@
 
 Полезные ссылки:   
 [bootstrap-sass на Rubygems](https://rubygems.org/gems/bootstrap-sass/versions/3.3.6)   
-[bootstrap-sass документация](http://www.rubydoc.info/gems/bootstrap-sass/3.3.6)    
+[bootstrap-sass документация](http://www.rubydoc.info/gems/bootstrap-sass/3.3.6)   
+[SO: разница между bootstrap-sass и twitter-bootstrap-rails](https://stackoverflow.com/questions/12412921/what-is-the-difference-between-gem-bootstrap-sass-and-gem-twitter-bootstrap-rail)    
 
 #### bootstrap-sass vs twitter-bootstrap-rails   
 По большому счету, все равно, какой использовать.   
