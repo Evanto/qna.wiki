@@ -12,8 +12,8 @@ $(document).ready(function() {
 });
 </script>
 ```
-* `.addClass()` function adds classes to elements  
-* To make all buttons bounce, select them with `$("button")` and add give them some CSS classes with `.addClass("animated bounce");:   
+* `.addClass()` function adds classes to html elements  
+* To make all buttons bounce, select them with `$("button")` and add give them some CSS classes with `.addClass("animated bounce");` (assuming you have `<button></button>` on your page):   
 ```
 <script>
   $(document).ready(function() {
@@ -21,7 +21,18 @@ $(document).ready(function() {
   });
 </script>
 ```
-* 
+* Always use `.` before the class's name, just like with CSS declarations  
+* Target your `div` elements with the class `well` by using the `$(".well")` selector. Then use jQuery's `.addClass()` function to add the classes `animated` and `shake`:   
+```
+$(".well").addClass("animated shake");
+```
+#### Target Elements by ID Using jQuery  
+* You can also target elements by their id attributes. Type `#` before the id's name, just like with CSS declarations  
+* target your button element with the id `target3` by using the `$("#target3")` selector. Then use `.addClass()` function to add the classes `animated` and `fadeOut`:  
+```
+$('.#target3').addClass('animated fadeOut');
+```
+
 
 
 
