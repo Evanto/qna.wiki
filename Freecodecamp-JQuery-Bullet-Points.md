@@ -32,9 +32,17 @@ $(".well").addClass("animated shake");
 ```
 $('#target3').addClass('animated fadeOut');
 ```
-#### Delete your jQuery Functions
-* 
-
+#### Target the same element with multiple jQuery Selectors  
+* So, 3 ways of targeting elements are:   
+- by type:   `$("button")`  
+- by class:  `$(".btn")`  
+- by id      `$("#target1")` 
+* It's possible to add multiple classes in a single `.addClass()` call, but let's add them to the same element in 3 separate ways:
+```
+    $('#target1').addClass('btn-primary');
+    $('#target1').addClass('animated');
+    $('#target1').addClass('shake');
+```
 
 
 
