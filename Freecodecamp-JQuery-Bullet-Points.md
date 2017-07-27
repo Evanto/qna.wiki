@@ -61,7 +61,9 @@ Syntax a bit differs from a normal CSS declaration: the CSS property `'color'` a
 * `.prop()` function adjusts the properties of elements. 
 To disable all buttons with `.prop():`     
 `$("button").prop("disabled", true);`  
-* To disable only the target1 button:   
+* To disable only the target1 button: 
+`$("#target1").prop("disabled", "true");`  
+*   
 
 
 
