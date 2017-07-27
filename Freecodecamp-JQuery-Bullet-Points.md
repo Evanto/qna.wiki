@@ -55,6 +55,14 @@ remove class:
 * `.css()` function changes the CSS of an element   
 * To change an elements color to blue:  
 `$("#target1").css("color", "blue");`   
+Syntax a bit differs from a normal CSS declaration: the CSS property `'color'` and its value `'blue'` are in separate quotes, separated with a comma instead of a colon.   
+#### Disable an Element
+* You can change the non-CSS properties of HTML elements with jQuery (for example, disable buttons). When you disable a button, it becomes grayed-out and can no longer be clicked.   
+* `.prop()` function adjusts the properties of elements. 
+To disable all buttons with `.prop():`     
+`$("button").prop("disabled", true);`  
+* To disable only the target1 button:   
+
 
 
 
