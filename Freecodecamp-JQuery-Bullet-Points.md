@@ -30,8 +30,10 @@ $(".well").addClass("animated shake");
 * You can also target elements by their id attributes. Type `#` before the id's name, just like with CSS declarations  
 * target your button element with the id `target3` by using the `$("#target3")` selector. Then use `.addClass()` function to add the classes `animated` and `fadeOut`:  
 ```
-$('.#target3').addClass('animated fadeOut');
+$('#target3').addClass('animated fadeOut');
 ```
+#### Delete your jQuery Functions
+* 
 
 
 
