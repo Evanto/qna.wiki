@@ -63,7 +63,13 @@ To disable all buttons with `.prop():`
 `$("button").prop("disabled", true);`  
 * To disable only the target1 button: 
 `$("#target1").prop("disabled", "true");`  
-*   
+#### Change Text Inside an Element
+* You can change the text between the start and end tags of an element and even change HTML markup   
+* `.html()` replaces content within an element with the content you provide (HTML tags and text)  
+* To rewrite and emphasize the text of a heading:  
+`$("h3").html("<em>jQuery Playground</em>");`  
+* `.text()` only alters text without adding tags. In doesn't evaluate any HTML tags passed to it, but instead treats it as the text you want to replace the existing content with.  
+
 
 
 
