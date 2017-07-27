@@ -50,7 +50,11 @@ $('#target3').addClass('animated fadeOut');
 your button:    
 `<button class="btn btn-default target" id="target1">#target1</button>` 
 remove class:  
-`$('button').removeClass('btn-default');`    
+`$('button').removeClass('btn-default');` 
+#### Change the CSS of an Element
+* `.css()` function changes the CSS of an element   
+* To change an elements color to blue:  
+`$("#target1").css("color", "blue");`   
 
 
 
