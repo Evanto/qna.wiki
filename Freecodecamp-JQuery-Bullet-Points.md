@@ -12,4 +12,16 @@ $(document).ready(function() {
 });
 </script>
 ```
+* `.addClass()` function adds classes to elements  
+* To make all buttons bounce, select them with `$("button")` and add give them some CSS classes with `.addClass("animated bounce");:   
+```
+<script>
+  $(document).ready(function() {
+    $("button").addClass("animated bounce");
+  });
+</script>
+```
+* 
+
+
 
