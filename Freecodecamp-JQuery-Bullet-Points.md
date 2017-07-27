@@ -43,6 +43,14 @@ $('#target3').addClass('animated fadeOut');
     $('#target1').addClass('animated');
     $('#target1').addClass('shake');
 ```
+#### Remove Classes from an element 
+* `removeClass()` function removes classes.Example:
+`$("#target2").removeClass("btn-default");`
+* To remove the `btn-default` class from all of your `button` elements:   
+`$('button').removeClass('btn-default');`
+your button:  
+`<button class="btn btn-default target" id="target1">#target1</button>`
+
 
 
 
