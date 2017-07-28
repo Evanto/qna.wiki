@@ -80,7 +80,14 @@ To disable all buttons with `.prop():`
 * `appendTo()` selects HTML elements and appends them to another element
 * To move `target4` from the right well to the left well:
 `$("#target4").appendTo("#left-well");`  
-*     
+* To move your target2 from left-well to right-well:  
+`$("#target2").appendTo('#right-well');`  
+#### Clone an Element
+* You can copy elements from one place to another  
+* `clone()` copies an element  
+* To copy `target2` from `left-well` to `right-well`:  
+`$("#target2").clone().appendTo("#right-well");`  
+* this involves sticking two jQuery functions together. This is called function chaining and it's a convenient way to get things done with jQuery.
 
 
 
