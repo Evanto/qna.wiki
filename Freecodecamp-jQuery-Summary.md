@@ -86,13 +86,16 @@ To disable all buttons with `.prop():`
 `$("#target2").appendTo('#right-well');`  
 #### Clone an Element
 * You can copy elements from one place to another  
-* `clone()` copies an element  
-* `clone()` is used with other function, telling what to do with cloned element. This sticking 2 jQuery functions together is called function chaining and it's a convenient way to get things done with jQuery.  
+* `clone()` copies an element. It is used with other function, that tells what to do with the cloned element. This is called function chaining and it's a convenient way to get things done with jQuery.  
 * To copy `target2` from `left-well` to `right-well`:    
 `$("#target2").clone().appendTo("#right-well");`   
 #### Target the Parent of an Element 
 * Each HTML element has a parent element from which it inherits properties  
+* `parent()` allows to access the parent of the selected element. It is used in chain with a function that tells what to do with the parent element.  
+*  To give the parent element of the left-well element a background color of blue:  
+`$("#left-well").parent().css("background-color", "blue")`  
 * 
+
 
 
 
