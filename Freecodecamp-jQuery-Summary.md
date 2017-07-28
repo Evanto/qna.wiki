@@ -91,7 +91,7 @@ To disable all buttons with `.prop():`
 `$("#target2").clone().appendTo("#right-well");`   
 #### Target the Parent of an Element 
 * Each HTML element has a parent element from which it inherits properties  
-* `parent()` allows to access the parent of the selected element. It is used in chain with a function that tells what to do with the parent element.  
+* `parent()` allows to access the parent of the selected element. Use in chain with a function that tells what to do with the parent element.  
 *  To give the parent element of the left-well element a background color of blue:  
 `$("#left-well").parent().css("background-color", "blue")`  
 * To give the parent of the `#target1` element a background-color of red:  
@@ -109,7 +109,19 @@ To disable all buttons with `.prop():`
 * to give the 3rd element in each `well` the `bounce` class:   
 `$(".target:nth-child(3)").addClass("animated bounce");`  
 * to make the 2nd child in each of your `well` elements bounce, targeting children with the target class:  
-* 
+`$(".target:nth-child(2)").addClass("animated bounce");`   
+#### Target Even Numbered Elements
+* `.target:odd` targets odd-numbered elements. Use in chain with a function determining what to do with the seleted odd elements.  
+*  to target all the odd-numbered elements (with class target) and give them classes:  
+`$(".target:odd").addClass("animated shake");`  
+* Note: counter-intuitively, `:odd` selects the 2nd element, 4th, 6th and so on. This is because jQuery is zero-indexed.  
+* to select all the even-numbered elements and give them the classes of animated and shake:  
+`$(".target:even").addClass("animated shake");`   
+#### Modify the Entire Page  
+* jQuery can target the `body` element 
+* to make the entire `body` fade out:  
+`$("body").addClass("animated fadeOut");`  
+*    
 
 
 
