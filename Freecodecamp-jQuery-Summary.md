@@ -1,3 +1,5 @@
+
+* To add JS to your HTML, you need a script tag. Your browser will run any JS inside a script element, including jQuery.  
 * Code that you put inside the `document ready` function will run as soon as your browser has loaded your page:  
 ```
 $(document).ready(function() {
