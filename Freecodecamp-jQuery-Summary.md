@@ -118,7 +118,7 @@ To disable all buttons with `.prop():`
 * to select all the even-numbered elements and give them the classes of animated and shake:  
 `$(".target:even").addClass("animated shake");`   
 #### Modify the Entire Page  
-* jQuery can target the `body` element 
+* jQuery can target the whole `body` element:  
 * to make the entire `body` fade out:  
 `$("body").addClass("animated fadeOut");`  
 *    
