@@ -71,6 +71,16 @@ To disable all buttons with `.prop():`
 * `.text()` only alters text without adding tags. In doesn't evaluate any HTML tags passed to it, but instead treats it as the text you want to replace the existing content with.  
 * To replace 
 `$('#target4').html('<em>#target4</em>');`  
+#### Remove an Element  
+* `.remove()` removes an HTML element entirely  
+* To remove element `target4` from the page:  
+`$('#target4').remove();`  
+#### Moving Elements With appendTo
+* You can move elements from one div to another  
+* `appendTo()` selects HTML elements and appends them to another element
+* To move `target4` from the right well to the left well:
+`$("#target4").appendTo("#left-well");`  
+*     
 
 
 
