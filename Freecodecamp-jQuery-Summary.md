@@ -94,7 +94,24 @@ To disable all buttons with `.prop():`
 * `parent()` allows to access the parent of the selected element. It is used in chain with a function that tells what to do with the parent element.  
 *  To give the parent element of the left-well element a background color of blue:  
 `$("#left-well").parent().css("background-color", "blue")`  
+* To give the parent of the `#target1` element a background-color of red:  
+`$('#target1').parent().css('background-color', 'red');`  
+#### Target the Children of an Element 
+* HTML elements can have children which inherit their properties from their parent HTML elements   
+* `children()` accesses the children of the selected element  
+* To give the children of your `left-well` element the color of blue:  
+`$("#left-well").children().css("color", "blue")`  
+* to give all the children of your `#right-well` element a color of orange:  
+`$('#right-well').children().css('color', 'orange');`  
+#### Target a Specific Child of an Element  
+* Sometimes you won't have ids to target elements by with jQuery selectors. In these cases, use CSS Selectors to target elements.  
+* `target:nth-child(n)` css selector selects all the nth elements with the target class or element type  
+* to give the 3rd element in each `well` the `bounce` class:   
+`$(".target:nth-child(3)").addClass("animated bounce");`  
+* to make the 2nd child in each of your `well` elements bounce, targeting children with the target class:  
 * 
+
+
 
 
 
