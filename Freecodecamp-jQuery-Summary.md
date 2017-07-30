@@ -1,3 +1,5 @@
+#### Target HTML Elements with Selectors
+* 
 
 * To add JS to your HTML, you need a script tag. Your browser will run any JS inside a script element, including jQuery.  
 * Code that you put inside the `document ready` function will run as soon as your browser has loaded your page:  
@@ -14,6 +16,7 @@ $(document).ready(function() {
 });
 </script>
 ```
+#### Target HTML Elements by Class
 * `.addClass()` function adds classes to html elements  
 * To make all buttons bounce, select them with `$("button")` and add give them some CSS classes with `.addClass("animated bounce");` (assuming you have `<button></button>` on your page):   
 ```
