@@ -8,11 +8,14 @@ $(document).ready(function() {
 ```
 * Without the `document ready` function your code may run before your HTML is rendered, which would cause bugs  
 * Put your inside the script tags:  
+
 ```
 <script>
   $(document).ready(function() {
 });
 </script>
+
+
 ```
 #### Target HTML Elements by Class
 * `.addClass()` function adds classes to html elements  
