@@ -26,7 +26,7 @@ E: Unmet dependencies. Try using -f.
 A java runtime environment jre or java development kit jdk must be available in order to run DBeaver. This answer helped:  [Error while installing DBeaver On Ubuntu 14.04](https://askubuntu.com/questions/710018/error-while-installing-dbeaver-on-ubuntu-14-04)
 As recommended, I've done 1 more command and DBeaver got up and running:
 `sudo apt-get -f install`
-So the full trace of installing DBeaver could look like this:
+So the full trace of DBeaver installation could look like this:
 ```
 cd yourfolder
 wget http://dbeaver.jkiss.org/files/dbeaver-ce_latest_amd64.deb
