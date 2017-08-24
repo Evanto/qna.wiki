@@ -34,7 +34,7 @@ sudo dpkg -i dbeaver-ce_latest_amd64.deb
 sudo apt-get -f install
 ```
 
-Various useful links:
+Various useful links:   
 [How To Install and Use PostgreSQL on Ubuntu 16.04 ](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04)   
 [Creating and Managing Database Connections with DBeaver](http://files.zend.com/help/Zend-Studio/content/create_manage_database_with_dbeaver.htm)   
 
