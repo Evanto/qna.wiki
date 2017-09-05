@@ -16,5 +16,6 @@ csOutput = document.getElementById("csoutput")
 
 
 Links:
+* [How To Add jQuery and Ajax To Your Rails App](https://www.youtube.com/watch?v=K-sns5tNdTY)
 * [CoffeeScript Tutorial by Derek Banas](https://www.youtube.com/watch?v=LwYGPc-6sa0)
 * [Code from Derek Banas video on CoffeeScript](http://www.newthinktank.com/2016/01/coffeescript-tutorial/)
