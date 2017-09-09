@@ -125,7 +125,9 @@ To disable all buttons with `.prop():`
 * jQuery can target the whole `body` element:  
 * to make the entire `body` fade out:  
 `$("body").addClass("animated fadeOut");`  
-*    
+
+#### Other (not from freecodecamp) useful jQuery
+* `.data()` attaches data of any type to DOM elements in a way that is safe from circular references and therefore from memory leaks.
 
 
 
