@@ -11,3 +11,4 @@
 * `|` - line indicator. The pipe tells Slim to just copy the line. It essentially escapes any processing. Each following line that is indented greater than the pipe is copied over.
 
  [1](https://s26.postimg.org/n2i2iq7qx/image1.png)
+![](https://s26.postimg.org/n2i2iq7qx/image1.png)
