@@ -15,7 +15,8 @@ Example: `git clone -b develop git@github.com:user/myproject.git`
 
 [Git fetch remote branch](https://stackoverflow.com/questions/9537392/git-fetch-remote-branch)  
 
-
+[What is the difference between 'git pull' and 'git fetch'?](https://stackoverflow.com/questions/292357/what-is-the-difference-between-git-pull-and-git-fetch)    
+In the simplest terms, `git pull` does a `git fetch` followed by a `git merge`   
 
 problem: 
 ```
