@@ -17,9 +17,9 @@ A - B - C - D - ? - ?
 
 ### 1. Временно переключиться на другой коммит 
 
-Перейти в коммит aaaaaa:
-`git checkout aaaaaa`, где aaaaaa - 
-Пример отображения коммита в логе:
+Перейти в коммит `a`:
+`git checkout a`, где `a` - ключ коммита из лога команды `git log`.  
+Пример отображения коммита в логе:  
 ```
 commit e75e50de3fd1afccae9debcc4e71c01b5954a386
 Author: Ivan Ivanich <test@gmail.com>
