@@ -22,7 +22,7 @@ A - B - C - D - ? - ?
 Пример отображения коммита в логе:
 ```
 commit e75e50de3fd1afccae9debcc4e71c01b5954a386
-Author: Eva Medvedeva <ohmywob@gmail.com>
+Author: Ivan Ivanich <test@gmail.com>
 Date:   Wed Sep 6 18:29:41 2017 +0300
 
     voting works ok for questions, but not for answers
