@@ -40,4 +40,4 @@ fatal: repository 'module-9' does not exist
 
 [Warning: Permanently added the RSA host key ...](https://community.atlassian.com/t5/Bitbucket-questions/quot-Warning-Permanently-added-the-RSA-host-key-for-IP-address/qaq-p/28906)
 
-
+[Bitbucket rejects public key #87](https://github.com/protobox/protobox/issues/87)
