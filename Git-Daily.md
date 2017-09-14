@@ -28,9 +28,7 @@ Date:   Wed Sep 6 18:29:41 2017 +0300
 
     voting works ok for questions, but not for answers
 ```
-После этого репозиторий будет находиться в состоянии «detached HEAD». Чтобы переключиться обратно, используйте имя ветки (например, master):
-
-`git checkout master`
+После этого репозиторий будет находиться в состоянии «detached HEAD»:
 
 ```
 eva@eva-CR70-2M-CX70-2OC-CX70-2OD:~/Develop/Ruby/qna$ git checkout e75e50de3fd1afccae9debcc4e71c01b5954a386
@@ -47,3 +45,10 @@ do so (now or later) by using -b with the checkout command again. Example:
 
 HEAD is now at e75e50d... voting works ok for questions, but not for answers
 ```
+
+ Чтобы переключиться обратно, используйте имя ветки (например, master):
+
+`git checkout master`  
+
+Ещё по теме:   
+[Как вернуться (откатиться) к более раннему коммиту?](https://ru.stackoverflow.com/questions/431520/%D0%9A%D0%B0%D0%BA-%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C%D1%81%D1%8F-%D0%BE%D1%82%D0%BA%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%BA-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5-%D1%80%D0%B0%D0%BD%D0%BD%D0%B5%D0%BC%D1%83-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D1%83)    
