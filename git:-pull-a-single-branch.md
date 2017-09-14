@@ -1,10 +1,17 @@
- bitbucket
-[How to clone a specific branch in git bitbucket](https://stackoverflow.com/questions/29981000/how-to-clone-a-specific-branch-in-git-bitbucket)
-You can clone a single branch (without inadvertently cloning the whole project) with the following:
-`git clone <url> --branch <branch> --single-branch [<folder>]`
-[Pull specific branch from git](https://stackoverflow.com/questions/20033863/pull-specific-branch-from-git)
-Try:
-`git clone git@bitbucket.org:project/project.git -b develop_one --single-branch`
+ 
+[How to clone a specific branch in git bitbucket](https://stackoverflow.com/questions/29981000/how-to-clone-a-specific-branch-in-git-bitbucket)   
+You can clone a single branch (without inadvertently cloning the whole project) with the following:   
+`git clone <url> --branch <branch> --single-branch [<folder>]`   
+
+[Pull specific branch from git](https://stackoverflow.com/questions/20033863/pull-specific-branch-from-git)   
+Try:`git clone git@bitbucket.org:project/project.git -b develop_one --single-branch`   
+
+[How to clone a specific branch in git](https://coderwall.com/p/y7hf6w/how-to-clone-a-specific-branch-in-git)   
+Example: `git clone -b develop git@github.com:user/myproject.git`    
+
+[Clone only one branch [duplicate]](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)   
+
+
 
 problem: 
 ```
