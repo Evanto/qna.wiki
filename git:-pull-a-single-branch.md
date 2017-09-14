@@ -37,3 +37,7 @@ fatal: Couldn't find remote ref module-9
 eva@eva-CR70-2M-CX70-2OC-CX70-2OD:~/Develop/Ruby/qna$ git clone -b 9clone module-9
 fatal: repository 'module-9' does not exist
 ```
+
+[Warning: Permanently added the RSA host key ...](https://community.atlassian.com/t5/Bitbucket-questions/quot-Warning-Permanently-added-the-RSA-host-key-for-IP-address/qaq-p/28906)
+
+
