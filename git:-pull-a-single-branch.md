@@ -11,6 +11,10 @@ Example: `git clone -b develop git@github.com:user/myproject.git`
 
 [Clone only one branch [duplicate]](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)   
 
+[Setting up github and bitbucket on the same computer](https://gist.github.com/rosswd/e1afd2b0b0d515517eac)  
+
+[Git fetch remote branch](https://stackoverflow.com/questions/9537392/git-fetch-remote-branch)  
+
 
 
 problem: 
