@@ -17,3 +17,11 @@ There are times when the in-memory state of an object may be out of sync with it
 Links:   
 * [In-Memory vs. Database Layer -- .reload](http://www.derrick-mar.com/rails_blog/under_the_hood_posts/ar_reload)
 * [Why use 'reload' method after saving object?](https://stackoverflow.com/questions/22259641/why-use-reload-method-after-saving-object-hartl-rails-tut-6-30)
+
+3. 
+как суммировать голоса в числовой колонке value:
+```
+  def rating
+    votes.sum(:value)
+end
+```
