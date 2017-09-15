@@ -25,3 +25,9 @@ Links:
     votes.sum(:value)
 end
 ```
+
+4. `controller_name.classify.constantize`
+
+Links:
+* [How to get the model class name based on the controller class name?](https://stackoverflow.com/questions/4869917/rails-how-to-get-the-model-class-name-based-on-the-controller-class-name)
+* [controller_name classify constantize model_name ](http://www.blogs8.cn/posts/EsGfe82)  
