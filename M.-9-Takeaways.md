@@ -16,3 +16,4 @@ Links:
 There are times when the in-memory state of an object may be out of sync with it's corresponding values in the database. When this happens, you must call `.reload` on the in-memory object in order to refresh the values from the db. It is important to understand In-memory vs Database. Whenever a query is executed, it loads the relevant data from the database into memory.  
 Links:   
 * [In-Memory vs. Database Layer -- .reload](http://www.derrick-mar.com/rails_blog/under_the_hood_posts/ar_reload)
+* [Why use 'reload' method after saving object?](https://stackoverflow.com/questions/22259641/why-use-reload-method-after-saving-object-hartl-rails-tut-6-30)
