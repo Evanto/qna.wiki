@@ -1,8 +1,8 @@
 1. `exists?` - проверка существования объекта     
 При создании голосовалки проверить, голосовал ли уже юзер за этот объект, можно методом `exists?`, например:  
 ```
-  def has_vote_by?(user)
-    self.votes.exists?(user_id: user.id)
+def has_vote_by?(user)
+  self.votes.exists?(user_id: user.id)
 end
 ```  
 `exists?` - один из проверочных методов ActiveRecord, который проверяет, существует ли объект в бд, возвращает `true` или `false`.    
