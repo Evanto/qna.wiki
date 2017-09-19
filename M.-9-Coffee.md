@@ -49,14 +49,14 @@ $(document).on('page:update', votes)
       data:
         value: value
         votable_id: votable_id
-votable_type: votable_type
+        votable_type: votable_type
 ```
 - data to be sent to server (type: PlainObject or String or Array)
 ```
       success: (rating) ->
         $('#' + votable_type.toLowerCase() + '_' + votable_id + ' .reset-vote-link').show()
         $('#' + votable_type.toLowerCase() + '_' + votable_id + ' .vote-link').hide()
-$('#' + votable_type.toLowerCase() + '_' + votable_id + ' .rate').html(rating)
+        $('#' + votable_type.toLowerCase() + '_' + votable_id + ' .rate').html(rating)
 ```
 - a function to be called if the request succeeds
 
