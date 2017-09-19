@@ -60,5 +60,6 @@ $(document).on('page:update', votes)
 ```
 - a function to be called if the request succeeds
 
-
+#### Links:
+[ jQuery.ajax()](http://api.jquery.com/jQuery.ajax/)
 
