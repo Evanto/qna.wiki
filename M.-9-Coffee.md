@@ -60,6 +60,20 @@ $(document).on('page:update', votes)
 ```
 - a function to be called if the request succeeds
 
+Создаем контроллер `votes_controller.rb` с экшенами `create` и `destroy` (т.к. будем создавать и удалять голоса), прописываем ответ через json. В `routes.rb` добавляем пути на них:
+
+```
+  resources :votes, only: [:create] do
+    delete :reset, on: :collection
+  end
+```
+Во вьюхе трем ссылкам прописываем классы, а у самого дива вопроса/ответа должен быть id. Тут же у этих ссылок приписываем `data` и `style`.
+
+В `votes.coffee` создаем 2 ajax-запроса (обернуте в функции) на экшены контроллера, которые мы создали выше: для `create` с методом `POST`, для `destroy` - c `DELETE`. `url`-ы берем из `rake routs` - смотрим там сзданные ранее урлы для `votes create`, `votes destroy`. В success пишем, какую ссылку скрыть/показать и заменяем `.rate` на `html(rating)`. В случае ошибки заменяем див ошибки на текст об ошибке. 
+ 
+
+
+
 #### Links:
 [ jQuery.ajax()](http://api.jquery.com/jQuery.ajax/)
 
