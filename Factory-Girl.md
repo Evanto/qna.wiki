@@ -57,4 +57,5 @@ end
 ```
 `subject.user` - тестируемый юзер. 
 `validate_inclusion_of` - мэтчер от shoulda_matchers 
-[https://github.com/thoughtbot/shoulda-matchers/blob/master/lib/shoulda/matchers/active_model/validate_inclusion_of shoulda_matchers](https://github.com/thoughtbot/shoulda-matchers/blob/master/lib/shoulda/matchers/active_model/validate_inclusion_of_matcher.rb)   
+
+[validate_inclusion_of shoulda_matchers](https://github.com/thoughtbot/shoulda-matchers/blob/master/lib/shoulda/matchers/active_model/validate_inclusion_of_matcher.rb)  
