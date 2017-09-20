@@ -14,7 +14,7 @@ end
 ##### factory_girl associations
 У фабрик тоже бывают связи: 
 [factory_girl associations](http://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md#Associations)
-См. associations for belongs_to
+- cм. associations for belongs_to
 
 Как в фабрике прописать, чтобы каждый answer создавался с атрибутом соответствующего вопроса?  
 
