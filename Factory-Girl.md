@@ -55,4 +55,4 @@ RSpec.describe Vote, type: :model do
   it { should validate_inclusion_of(:value).in_array([1,-1]) }
 end
 ```
-
+`subject.user` - тестируемый юзер. 
