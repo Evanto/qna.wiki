@@ -18,4 +18,41 @@ end
 
 Как в фабрике прописать, чтобы каждый answer создавался с атрибутом соответствующего вопроса?  
 
+М.9, фабрика votes.rb:
+```
+FactoryGirl.define do
+  factory :valid_vote do
+    user
+    value 1
+  end
+
+  factory :invalid_vote, class: 'Vote' do
+    user
+    value 2
+  end 
+end
+```
+
+
+
+##### Что такое `subject` в фабриках и RSpec? 
+`subject` is the thing under test. With RSpec, it will usually be an instance of the object/class you are testing.   
+[What is subject in factory_girl and RSpec? ](https://github.com/reachlocal/rspec-style-guide/issues/6)   
+`subject` в коде теста модели votes м.9:
+```
+require 'rails_helper'
+
+RSpec.describe Vote, type: :model do
+  it { should belong_to :user }
+  it { should belong_to :votable }
+
+  it do
+     subject.user = FactoryGirl.build(:user)
+     is_expected.to validate_uniqueness_of(:user_id).scoped_to(:votable_id, :votable_type)
+  end
+
+  it { should validate_inclusion_of(:votable_type).in_array(['Question', 'Answer']) }
+  it { should validate_inclusion_of(:value).in_array([1,-1]) }
+end
+```
 
