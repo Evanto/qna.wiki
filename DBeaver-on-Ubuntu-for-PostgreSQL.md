@@ -26,7 +26,7 @@ Dbeaver-ce: Depends: openjdk-8-jre-headless but it is not installed or java-runt
 E: Unmet dependencies. Try using -f.
 ```
 A java runtime environment jre or java development kit jdk must be available in order to run DBeaver. This answer helped:  [Error while installing DBeaver On Ubuntu 14.04](https://askubuntu.com/questions/710018/error-while-installing-dbeaver-on-ubuntu-14-04)
-As recommended, I've done 1 more command and DBeaver got up and running:
+As recommended, I've done 1 more command and got DBeaver up and running:
 `sudo apt-get -f install`
 So the full trace of DBeaver installation could look like this:
 ```
@@ -35,9 +35,8 @@ wget http://dbeaver.jkiss.org/files/dbeaver-ce_latest_amd64.deb
 sudo dpkg -i dbeaver-ce_latest_amd64.deb
 sudo apt-get -f install
 ```
-
-Various useful links:  
-[Connecting to your database in DBeaver](https://github.com/serge-rider/dbeaver/wiki/Connect-to-database)   
-[How To Install and Use PostgreSQL on Ubuntu 16.04 ](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04)    
-[Creating and Managing Database Connections with DBeaver plugin for Zend Studio](http://files.zend.com/help/Zend-Studio/content/create_manage_database_with_dbeaver.htm)   
+#### Useful links:  
+- [Connecting to your database in DBeaver](https://github.com/serge-rider/dbeaver/wiki/Connect-to-database)   
+- [How To Install and Use PostgreSQL on Ubuntu 16.04 ](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-16-04)    
+- [Creating and Managing Database Connections with DBeaver plugin for Zend Studio](http://files.zend.com/help/Zend-Studio/content/create_manage_database_with_dbeaver.htm)   
 
