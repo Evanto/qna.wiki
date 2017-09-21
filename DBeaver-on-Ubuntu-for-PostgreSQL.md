@@ -1,8 +1,10 @@
 #### Why DBeaver  
 Recently I was looking for a simple free database viewer for PostgreSQL/Ubutu 16.04. I failed to catch up on PgAdmin3, but came across a topic on HN where various GUI tools for PostgreSQL were discussed:
 [	Postage – A fast replacement for pgAdmin](https://news.ycombinator.com/item?id=14884183)
-There I found 2 options that looked suitable: [DBeaver](https://dbeaver.jkiss.org/ ) and [Valentina DB](https://www.valentina-db.com/en/valentina-studio-overview).  
-After checking out [DBeaver vs Valentina Studio](https://www.slant.co/versus/198/4901/~dbeaver_vs_valentina-studio) my conclusion was that DBeaver lookd a bit better, so I went for it. 
+
+These 2 options looked good: [DBeaver](https://dbeaver.jkiss.org/ ) and [Valentina DB](https://www.valentina-db.com/en/valentina-studio-overview).  
+ 
+After checking out [DBeaver vs Valentina Studio](https://www.slant.co/versus/198/4901/~dbeaver_vs_valentina-studio) my conclusion was that DBeaver is a bit better, so I went for it. 
 Seems a decent GUI to answer "What are the best Ubuntu GUIs for PostgreSQL?".
 This post contributed as well: [You should be using DBeaver](http://alexpetralia.com/posts/2016/6/8/you-should-be-using-dbeaver)
 For more options, one can also read through [ good GUI tool for PostgreSQL?](https://www.quora.com/What-is-a-good-GUI-tool-for-PostgreSQL-that-has-a-comfy-tabbed-view-for-results-and-queries-easy-sorting-and-grouping-of-results-IntelliSense-a-good-%E2%80%9Cquery-builder%E2%80%9D-to-help-with-syntax-support-for-versioning-of-SQL-code-and-a-good-debug-mode)
