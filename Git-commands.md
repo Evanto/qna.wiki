@@ -10,3 +10,8 @@
 посмотреть мануал git по команде
 6. `git checkout <имя-ветки>`
 переключиться на ветку
+7. `git diff`
+shows the difference between the working directory and the staging area
+8. `git checkout -- *`
+удалить все незакомиченные изменения (откатиться в начало коммита, на момент последнего состояния прошлого коммита)
+9. 
