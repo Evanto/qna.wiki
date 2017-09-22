@@ -16,3 +16,8 @@ shows the difference between the working directory and the staging area
 удалить все незакомиченные изменения (откатиться в начало коммита, на момент последнего состояния прошлого коммита)
 9. `git reset --merge`
 откатить неудавшися merge
+[Rolling git merge back to normal](https://torbjornzetterlund.com/rolling-git-merge-back-normal/)
+10. ` git branch --contains <shakey>`
+найти, в каких ветках есть такой коммит по его номеру
+[How to list branches that contain a given commit?](https://stackoverflow.com/questions/1419623/how-to-list-branches-that-contain-a-given-commit)
+11. 
