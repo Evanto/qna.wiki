@@ -14,4 +14,5 @@
 shows the difference between the working directory and the staging area
 8. `git checkout -- *`
 удалить все незакомиченные изменения (откатиться в начало коммита, на момент последнего состояния прошлого коммита)
-9. 
+9. `git reset --merge`
+откатить неудавшися merge
