@@ -70,3 +70,4 @@ Cherry-Pick – способ забрать в текущую выбранную
 Links:
 - [Как перетащить несколько коммитов в другую ветку в git?](https://ru.stackoverflow.com/questions/318251/%D0%9A%D0%B0%D0%BA-%D0%BF%D0%B5%D1%80%D0%B5%D1%82%D0%B0%D1%89%D0%B8%D1%82%D1%8C-%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D0%BE%D0%B2-%D0%B2-%D0%B4%D1%80%D1%83%D0%B3%D1%83%D1%8E-%D0%B2%D0%B5%D1%82%D0%BA%D1%83-%D0%B2-git)
 - [Cherry Picking a Range of Commits with Git](https://www.tollmanz.com/git-cherry-pick-range/)
+- [git-cherry-pick Manual Page](https://www.kernel.org/pub/software/scm/git/docs/git-cherry-pick.html) 
