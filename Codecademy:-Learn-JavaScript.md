@@ -138,6 +138,13 @@ console.log(inNorthernHemisphere);
 ```
 
 #### Introduction to Variables
+How to declare a constant variable:
+```
+const myName = 'Arya';
+console.log(myName);
+// Output: Arya
+```
+
 #### Create a variable: const
 #### Create a variable: let
 #### Undefined
