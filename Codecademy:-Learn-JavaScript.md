@@ -1,4 +1,6 @@
-### 1. Introduction 
+## 1. Introduction
+
+### 1.1 Introduction to JS
 
 #### Print values to the console
 Example:
@@ -115,6 +117,11 @@ Let's take one more glance at the concepts we just learned:
 * JavaScript has built-in methods for different data types.
 * Libraries are collections of methods that can be called without an instance.
 * You can write single-line comments with `//` and multi-line comments between `/*` and `*/`.
+
+### 1.2 Variables
+
+#### Introduction to Variables
+
 
 
 
