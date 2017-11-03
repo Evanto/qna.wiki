@@ -51,4 +51,5 @@ Examples:
 console.log('Hello'.toUpperCase()); // 'HELLO'
 console.log('Hey'.startsWith('H')); // true
 ```
-A list of built-in methods can be found in the JavaScript documentation. Developers use it as a reference tool.
+[A list of built-in string methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/prototype) can be found in the JavaScript documentation. Developers use it as a reference tool.
+
