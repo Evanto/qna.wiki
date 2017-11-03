@@ -165,8 +165,21 @@ const entree = 'Tacos';
 entree = 'Tacos';
 ```  
 
-#### Create a variable: let
+#### Create a rewritable variable: let
+Let variables can be reassigned:
+```
+let meal = 'Enchiladas';
+console.log(meal);
+meal = 'Tacos';
+console.log(meal);
+// output: Enchiladas
+// output: Tacos
 
+```
+Here the keyword `let` is used to create a rewritable variable `meal`. On line 3, the meal variable value is changed from 'Enchiladas' to 'Tacos'.
+
+When to use `const` vs `let`?
+Generally, only use `const` if the value saved to a variable does not change in your program. 
 
 #### Undefined
 #### Mathematical Assignment Operators
