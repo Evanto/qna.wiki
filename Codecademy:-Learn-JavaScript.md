@@ -283,6 +283,32 @@ Control flow statements enable JS programs to make decisions by executing code b
 
 In this lesson, we'll learn how to make decisions with JavaScript and how it can control the program's flow.
 
+Example:
+```
+let userName = 'A';
+let knowsJavaScript = true;
+
+if (knowsJavaScript && userName) {
+  console.log('Great, ' + userName + '! Get ready to practice your JavaScript!');
+} else if (knowsJavaScript) {
+  console.log('Great! Get ready to practice your JavaScript!');
+} else if (userName) {
+  console.log('Great, ' + userName + '! Get ready to learn something new!');
+} else {
+  console.log('Great! Get ready to learn something new!');
+}
+// Output: Great, A! Get ready to practice your JavaScript!
+```
+#### if/else Statements
+Example:
+```
+let needsCoffee = true;
+if (needsCoffee === true) {
+    console.log('Finding coffee');
+} else {
+    console.log('Keep on keeping on!');
+}
+```
 
 
 
