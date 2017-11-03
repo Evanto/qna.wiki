@@ -306,9 +306,28 @@ let needsCoffee = true;
 if (needsCoffee === true) {
     console.log('Finding coffee');
 } else {
-    console.log('Keep on keeping on!');
+    console.log('Keep on!');
 }
 ```
+* Code pieces in curly braces `{}` are called blocks (so above we have 2 blocks). If the statement is true, the first block of code will run, otherwise, the 2nd.
+* Put the condition inside the if's parentheses `()`. 
+* Put pieces of code that can b executed in the `{}`.
+
+Example 2:
+```
+let isSoccerFan = true;
+if (isSoccerFan === true) {
+  console.log("Goal!"); 
+} else {
+  console.log("No goal!");
+}
+// Output: Goal!
+```
+#### True and False Values 
+
+
+
+ 
 
 
 
