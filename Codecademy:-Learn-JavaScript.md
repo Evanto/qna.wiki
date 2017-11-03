@@ -196,9 +196,39 @@ console.log(valueless);
 
 #### Mathematical Assignment Operators
 
+If you need to add 1 to the value saved in a variable `x` and save the result in that variable, you can do:
+```
+let x = 4;
+x = x + 1;
+```
+But there is a better way of doing this:
+```
+let x = 4;
+x += 1; // now x equals 6
+```
+This is possible thanks to the JS collection of built-in mathematical assignment operators that make it easy to calculate a new value and assign it to the same variable without writing the variable twice:
+```
+let x = 4;
+x += 1; // now x equals 6
 
+let y = 4;
+y -= 2; // y equals 2
+
+let z = 4;
+z *= 2; // z equals 8
+
+let r = 4;
+r++; // r equals 5
+
+let t = 4;
+t--; // t equals 3
+```
+The first 3 operators (`+=`, `-=`, `*=`) perform the mathematical operation of the first operator (+, -, or *) using the number on the right, then assign the new value to the variable.
+
+The last 2 operators are the increment (`++`) and decrement (`--`) operators. They increase or decrease a number variable by 1.
 
 #### String Interpolation 1
+
 #### String Interpolation 2
 #### Review Variables
 
