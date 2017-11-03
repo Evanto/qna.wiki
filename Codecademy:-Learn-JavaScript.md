@@ -11,5 +11,11 @@ The code will usually run as intended without a semicolon, but it is best practi
 2. Number — Any number, including numbers with decimals: 4, 1516, .002, 23.42.    
 3. Boolean — Either true or false, with no quotations.  
 4. Null — Can only be null. It represents the absence of value.  
-
+Examples:
+```
+console.log("JavaScript");
+console.log(33.7);
+console.log(true);
+console.log(null);
+```
 
