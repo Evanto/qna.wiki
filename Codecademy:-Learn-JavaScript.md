@@ -18,4 +18,11 @@ console.log(33.7);
 console.log(true);
 console.log(null);
 ```
+#### JavaScript Math Operators
+JS supports the following math operators:
+
+1. Add: `+`
+2. Subtract: `-`
+3. Multiply: `*`
+4. Divide: `/`
 
