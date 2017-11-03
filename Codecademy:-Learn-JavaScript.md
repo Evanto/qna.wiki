@@ -40,7 +40,9 @@ To retrieve a property of an instance, add .propertyname:
 `console.log('Hello'.length);`
 
 #### JavaScript Built-in Methods
-While data type properties are calculated when an instance is created, instance built-in methods calculate new information on-demand (when called). Built-in methods are called on an instance after a period (like properties), but also have () in the end.  
+Example:
+`.toUpperCase()`
+While data type properties are calculated when an instance is created, instance built-in methods calculate new information on-demand (when called). Built-in methods are called on an instance after a period (like properties), but also have `()` in the end.  
 
 Examples:
 ```
