@@ -50,6 +50,37 @@ Examples:
 ```
 console.log('Hello'.toUpperCase()); // 'HELLO'
 console.log('Hey'.startsWith('H')); // true
+console.log('    Remove whitespace   '.trim());  // Remove whitespace
 ```
 [A list of built-in string methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/prototype) can be found in the JavaScript documentation. Developers use it as a reference tool.
+
+#### JavaScript Libraries
+
+Instance methods, by definition, require that you create an instance before you can use them. Want to call a method without an instance? That's where JavaScript libraries come in. Libraries contain methods that you can call without creating an instance.
+
+Example: Math library.
+
+Let's call the `.random()` method from the Math library:
+`console.log(Math.random()); // random number between 0 and 1`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
