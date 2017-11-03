@@ -33,3 +33,9 @@ console.log(5 - 1); // Equals 4
 console.log(4 * 2); // Equals 8
 console.log(9 / 3); // Equals 3
 ```
+#### JavaScript Properties
+Data type instances have additional information attached to them (properties), that you can retrieve.
+Example: every string instance has a length property that stores the number of characters in it. 
+To retrieve a property of an instance, add .propertyname:
+`console.log('Hello'.length);`
+ 
