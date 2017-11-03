@@ -1,6 +1,6 @@
 #### Print values to the console
 Example:
-`console.log("Hello!");`
+`console.log("Hello!");`  
 You can put any data type inside the parentheses to print it to the console.
 
 The code will usually run as intended without a semicolon, but it is best practice to always include one to ensure your code works as expected in situations when it does need one.
@@ -11,6 +11,7 @@ The code will usually run as intended without a semicolon, but it is best practi
 2. Number — Any number, including numbers with decimals: 4, 1516, .002, 23.42.    
 3. Boolean — Either true or false, with no quotations.  
 4. Null — Can only be null. It represents the absence of value.  
+
 Examples:
 ```
 console.log("JavaScript");
@@ -35,13 +36,14 @@ console.log(9 / 3); // Equals 3
 ```
 #### JavaScript Data Types Properties
 Data type instances have additional information attached to them (properties), that you can retrieve. The property is calculated when an instance is created?
-Example: every string instance has a length property that stores the number of characters in it. 
-To retrieve a property of an instance, add .propertyname:
+Example: every string instance has a length property that stores the number of characters in it.   
+To retrieve a property of an instance, add .propertyname:  
 `console.log('Hello'.length);`
 
 #### JavaScript Built-in Methods
-Example:
-`.toUpperCase()`
+Example:   
+`.toUpperCase()`  
+
 While data type properties are calculated when an instance is created, instance built-in methods calculate new information on-demand (when called). Built-in methods are called on an instance after a period (like properties), but also have `()` in the end.  
 
 Examples:
