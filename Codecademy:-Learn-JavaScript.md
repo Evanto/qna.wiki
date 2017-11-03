@@ -1,3 +1,5 @@
+### 1. Introduction 
+
 #### Print values to the console
 Example:
 `console.log("Hello!");`  
