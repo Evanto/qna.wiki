@@ -66,7 +66,9 @@ Here we call a `.random()` method on a library name (Math) and log the result.
 
 To generate a random number between 0 and 50, we can multiply this result by 50: 
 `Math.random() * 50;`   
-The answer will most likely be a decimal. To ensure the answer is a whole number, use a JS built-in method `Math.floor()`. `Math.floor()` takes a decimal number, and rounds it down to the nearest whole number. You can use Math.floor() to round a random number like this:
+The answer will most likely be a decimal. Let's ensure the answer is a whole number, using a JS built-in method `Math.floor()`, which rounds a given decimal down to the nearest whole number:
+`Math.floor(Math.random() * 50);`  
+
  
 
 
