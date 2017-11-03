@@ -73,7 +73,7 @@ The answer will most likely be a decimal. Let's ensure the answer is a whole num
 Here:
 
 1. `Math.random` generates a random number between 0 and 1
-2. We multiply that number by 50, and have a new number between 0 and 50.
+2.  We multiply that number by 50, and have a new number between 0 and 50.
 3. `Math.floor` rounds it down to the nearest whole number
 
 To log the result:
