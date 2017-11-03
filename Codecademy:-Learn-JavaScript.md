@@ -79,6 +79,10 @@ Here:
 To log the result:
 `console.log(Math.floor(Math.random() * 100));`
 
+To return the smallest integer (whole number) greater than or equal to a decimal number, use the `Math.ceil(x)` built-in method:  
+`console.log(Math.ceil(43.8)); // 44`   
+
+
 
 
 
