@@ -122,6 +122,8 @@ Let's take one more glance at the concepts we just learned:
 
 ### 1.2 Variables
 
+#### Introduction to Variables
+
 Here first 3 examples do not print anything to the console (they only assign values to the variables), then we use the last 3 lines to print each of these variables:
 
 ```
@@ -138,8 +140,8 @@ console.log(location);
 console.log(latitude);
 console.log(inNorthernHemisphere);
 ```
+#### Create a variable: const
 
-#### Introduction to Variables
 How to declare a constant variable:
 ```
 const myName = 'Arya';
@@ -155,8 +157,11 @@ Here:
 
 After the variable is declared, we print 'Arya' to the console with: `console.log(myName)`.
 
-You can save any data type in a variable. For example, here we save numbers:
-#### Create a variable: const
+If you try to declare a variable like this (without const), you'll get an error:
+`entree = 'Tacos';`  
+
+ 
+
 #### Create a variable: let
 #### Undefined
 #### Mathematical Assignment Operators
