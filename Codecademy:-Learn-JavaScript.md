@@ -56,9 +56,7 @@ console.log('    Remove whitespace   '.trim());  // Remove whitespace
 
 #### JavaScript Libraries
 
-Instance methods, by definition, require that you create an instance before you can use them. Want to call a method without an instance? That's where JavaScript libraries come in. Libraries contain methods that you can call without creating an instance.
-
-Example: Math library.
+Instance methods, by definition, require that you create an instance before you can use them. Want to call a method without an instance? That's where JavaScript libraries come in - like [JavaScript Math Library ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math), that offers methods that you can call without creating an instance.
 
 Let's call the `.random()` method from the Math library (it returns a random number between 0 and 1):     
 `console.log(Math.random()); // random number between 0 and 1`   
@@ -79,8 +77,17 @@ Here:
 To log the result:
 `console.log(Math.floor(Math.random() * 100));`
 
-To return the smallest integer (whole number) greater than or equal to a decimal number, use the `Math.ceil(x)` built-in method:  
+`Math.ceil(x)` built-in method returns the smallest integer (whole number) greater than or equal to a decimal number:   
 `console.log(Math.ceil(43.8)); // 44`   
+
+`Number.isInteger(value)` checks if a number is an integer (not a decimal):
+`console.log(Number.isInteger(2017));`   
+
+[JavaScript Number Library](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
+
+#### JavaScript Comments
+
+ 
 
 
 
