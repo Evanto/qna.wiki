@@ -62,7 +62,7 @@ console.log('    Remove whitespace   '.trim());  // Remove whitespace
 
 Instance methods, by definition, require that you create an instance before you can use them. Want to call a method without an instance? That's where JavaScript libraries come in - like [JavaScript Math Library ](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math), that offers methods that you can call without creating an instance.
 
-Let's call the `.random()` method from the Math library (it returns a random number between 0 and 1):     
+Let's call the `.random()` method from the Math library (returns a random number between 0 and 1):     
 `console.log(Math.random()); // random number between 0 and 1`   
 Here we call a `.random()` method on a library name (Math) and log the result.
 
