@@ -62,6 +62,8 @@ Example: Math library.
 
 Let's call the `.random()` method from the Math library:   
 `console.log(Math.random()); // random number between 0 and 1`   
+Here we log `Math.random()`, where we call a `.random()` method on a library name (Math).
+ 
 
 
 
