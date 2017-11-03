@@ -38,7 +38,7 @@ console.log(5 - 1); // Equals 4
 console.log(4 * 2); // Equals 8
 console.log(9 / 3); // Equals 3
 ```
-#### JavaScript Data Types Properties
+#### Properties of JavaScript Data Types 
 Data type instances have additional information attached to them (properties), that you can retrieve. The property is calculated when an instance is created?
 Example: every string instance has a length property that stores the number of characters in it.   
 To retrieve a property of an instance, add .propertyname:  
@@ -121,6 +121,14 @@ Let's take one more glance at the concepts we just learned:
 ### 1.2 Variables
 
 #### Introduction to Variables
+#### Create a variable: const
+#### Create a variable: let
+#### Undefined
+#### Mathematical Assignment Operators
+#### String Interpolation 1
+#### String Interpolation 2
+#### Review Variables
+
 
 
 
