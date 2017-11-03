@@ -120,6 +120,23 @@ Let's take one more glance at the concepts we just learned:
 
 ### 1.2 Variables
 
+Here first 3 examples do not print anything to the console (they only assign values to the variables), then we use the last 3 lines to print each of these variables:
+
+```
+// Sets the variable location to the string New York City:
+const location = 'New York City';  
+
+// Sets the variable latitude to the number 40.7:
+let latitude = 40.7;
+
+// Sets the variable inNorthernHemisphere to true:
+let inNorthernHemisphere = true;
+
+console.log(location);
+console.log(latitude);
+console.log(inNorthernHemisphere);
+```
+
 #### Introduction to Variables
 #### Create a variable: const
 #### Create a variable: let
@@ -128,6 +145,8 @@ Let's take one more glance at the concepts we just learned:
 #### String Interpolation 1
 #### String Interpolation 2
 #### Review Variables
+
+
 
 
 
