@@ -223,12 +223,13 @@ r++; // r equals 5
 let t = 4;
 t--; // t equals 3
 ```
-The first 3 operators (`+=`, `-=`, `*=`) perform the mathematical operation of the first operator (+, -, or *) using the number on the right, then assign the new value to the variable.
+The first 3 operators (`+=`, `-=`, `*=`) execute the given mathematical operation (`+`, `-`, or `*`) between a variable value and the given number, then assign the result to the variable.
 
 The last 2 operators are the increment (`++`) and decrement (`--`) operators. They increase or decrease a number variable by 1.
 
 #### String Interpolation 1
 
+Let's learn how to insert a variable's content into a string (interpolation).
 #### String Interpolation 2
 #### Review Variables
 
