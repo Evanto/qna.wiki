@@ -229,7 +229,21 @@ The last 2 operators are the increment (`++`) and decrement (`--`) operators. Th
 
 #### String Interpolation 1
 
-Let's learn how to insert a variable's content into a string (interpolation).
+You can insert a variable's string content into a string (interpolation) with the `+` operator:
+variable + 'string'
+```
+let myPet = 'armadillo';
+console.log('I own a pet ' + myPet + '.'); 
+// Output: 'I own a pet armadillo.'
+```
+Here the `+` operator is used to combine 3 strings: `'I own a pet'`, the string value saved to `myPet`, and `.`
+Example 2:  
+```
+var favoriteAnimal = 'Cat';
+console.log('My favorite animal: ' + favoriteAnimal);
+```
+
+
 #### String Interpolation 2
 #### Review Variables
 
