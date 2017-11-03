@@ -106,7 +106,6 @@ There are two types of code comments in JavaScript:
 console.log('All of this code');
 console.log('Is commented out');
 */
-
 ```
 #### Review Types and Operators
 
@@ -174,7 +173,6 @@ meal = 'Tacos';
 console.log(meal);
 // output: Enchiladas
 // output: Tacos
-
 ```
 Here the keyword `let` is used to create a rewritable variable `meal`. On line 3, the meal variable value is changed from 'Enchiladas' to 'Tacos'.
 
@@ -182,7 +180,24 @@ When to use `const` vs `let`?
 Generally, only use `const` if the value saved to a variable does not change in your program. 
 
 #### Undefined
+JS assigns the `undefined` data type to variables that are declared without a value.
+If you create a variable, but don't assign it a value, JS will create space for this variable in memory and set it to `undefined`. `Undefined` is the 5th and final JS primitive data type.   
+Example:   
+`let whatAmI;`  
+
+Here we created the variable `whatAmI` without any value assigned to it. JS creates the variable and sets it equal to the value `undefined`.
+
+```
+let notDefined;
+let valueless;
+console.log(valueless);
+// Output: undefined
+```
+
 #### Mathematical Assignment Operators
+
+
+
 #### String Interpolation 1
 #### String Interpolation 2
 #### Review Variables
