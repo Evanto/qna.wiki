@@ -95,7 +95,6 @@ There are two types of code comments in JavaScript:
 1. A single line comment: put `//` in the beginning of a line:
 ```
 // The first 5 decimals of pi
-console.log('Pi is equal to ' + 3.14159);
 ```
 
 2. A multi-line comment: put a piece of code between `/*` and `*/`:
