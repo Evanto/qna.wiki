@@ -87,6 +87,37 @@ To log the result:
 
 #### JavaScript Comments
 
+There are two types of code comments in JavaScript:
+1. A single line comment: put `//` in the beginning of a line:
+```
+// The first 5 decimals of pi
+console.log('Pi is equal to ' + 3.14159);
+```
+
+2. A multi-line comment: put a piece of code between `/*` and `*/`:
+```
+/*
+console.log('All of this code');
+console.log('Is commented out');
+*/
+
+```
+#### Review Types and Operators
+
+Let's take one more glance at the concepts we just learned:
+
+*u
+* tj
+ *Four essential data types in JavaScript include strings, numbers, booleans, and null.
+    Data is printed, or logged, to the console with console.log().
+    Four built-in mathematical operators include +, -, *, and /.
+    JavaScript associates certain properties with different data types.
+    JavaScript has built-in methods for different data types.
+    Libraries are collections of methods that can be called without an instance.
+    You can write single-line comments with // and multi-line comments between /* and */.
+
+
+
  
 
 
