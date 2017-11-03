@@ -242,10 +242,38 @@ Example 2:
 var favoriteAnimal = 'Cat';
 console.log('My favorite animal: ' + favoriteAnimal);
 ```
-
-
 #### String Interpolation 2
+
+In the newest version of JavaScript (ES6) offers a new way to interpolate (without `+`), by doing 2 things:
+1. Frame your string with backtics (``) instead of quotes ("")
+2. Wrap your variable like this: ${myVariable}, followed by a sentence. No +s necessary.
+Example:
+```
+let myPet = 'armadillo'
+console.log(`I own a pet ${myPet}.`)
+// Output: 'I own a pet armadillo.'
+```
+Here we wrap the entire string in the backticks (``) and the variable `myPet` is inserted using `${}`.
+ES6 string interpolation is easier and allows to insert variables directly into your text.
+
+Example 2:
+
+```
+let myName = "Name";
+let myCity = "Mos";
+console.log(`My name is ${myName}. My favorite city is ${myCity}.`);
+```
 #### Review Variables
+Let's review what we learned:
+
+* Variables hold reusable data in a program.
+* JS will throw an error if you try to reassign `const` variables.
+* You can reassign variables that you create with the `let` keyword.
+* Unset variables store the primitive data type `undefined`.
+* Mathematical assignment operators make it easy to calculate a new value and assign it to the same variable.
+* The `+` operator is used to interpolate (combine) multiple strings.
+* In JavaScript ES6, backticks `(`)` and `${}` are used to interpolate values into a string.
+
 
 
 
