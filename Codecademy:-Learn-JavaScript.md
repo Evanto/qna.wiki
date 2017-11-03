@@ -40,7 +40,11 @@ To retrieve a property of an instance, add .propertyname:
 `console.log('Hello'.length);`
 
 #### JavaScript Built-in Methods
-While the length of a string is calculated when an instance is created, a string instance also has methods that calculate new information as needed. When these built-in methods are called on an instance, they perform actions that generate an output.
+While data type properties are calculated when an instance is created, instance built-in methods calculate new information on-demand (when called). Built-in methods are called on an instance after a period (like properties), but also have () in the end.  
 
-Built-in methods are called, or used, by appending an instance with a period, the name of the method, and opening (() and closing ()) parentheses. Consider the examples below:
+Examples:
+```
+console.log('Hello'.toUpperCase()); // 'HELLO'
+console.log('Hey'.startsWith('H')); // true
+```
  
