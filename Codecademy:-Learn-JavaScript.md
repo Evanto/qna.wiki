@@ -142,7 +142,8 @@ console.log(inNorthernHemisphere);
 ```
 #### Create a variable: const
 
-How to declare a constant variable:
+Constant variables, as their name implies, are constant — you cannot assign them a different value later. 
+To declare a constant variable, put `const` before its name:
 ```
 const myName = 'Arya';
 console.log(myName);
@@ -157,12 +158,16 @@ Here:
 
 After the variable is declared, we print 'Arya' to the console with: `console.log(myName)`.
 
-If you try to declare a variable without `const`, you'll get an error:    
-`entree = 'Tacos';`  
-
- 
+If you try to  assign a new value to a constant variable, you'll get an error:    
+```
+// throws an error:
+const entree = 'Tacos';
+entree = 'Tacos';
+```  
 
 #### Create a variable: let
+
+
 #### Undefined
 #### Mathematical Assignment Operators
 #### String Interpolation 1
