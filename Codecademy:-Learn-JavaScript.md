@@ -323,7 +323,12 @@ if (isSoccerFan === true) {
 }
 // Output: Goal!
 ```
-#### True and False Values 
+#### True and False Values 1
+
+In JS, all variables and conditions have a truthy or falsy value. 
+
+#### True and False Values 2
+ 
 
 
 
