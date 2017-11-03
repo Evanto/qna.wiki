@@ -157,7 +157,7 @@ Here:
 
 After the variable is declared, we print 'Arya' to the console with: `console.log(myName)`.
 
-If you try to declare a variable like this (without const), you'll get an error:
+If you try to declare a variable without `const`, you'll get an error:    
 `entree = 'Tacos';`  
 
  
