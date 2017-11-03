@@ -274,6 +274,18 @@ Let's review what we learned:
 * The `+` operator is used to interpolate (combine) multiple strings.
 * In JavaScript ES6, backticks (`) and `${}` are used to interpolate values into a string.
 
+## 2. Control Flow
+### Introduction to Control Flow
+#### Introduction to Control Flow
+Let's see how to use the building blocks of JS to write programs that make decisions.
+
+Control flow statements enable JS programs to make decisions by executing code based on a condition. If a given condition is true, we execute one block of code. If the statement is false, we execute another block of code. For instance, if we were making a game in which the user had to choose which door to enter, we'd need a way for the program to know what to do once the user was in the next room.
+
+In this lesson, we'll learn how to make decisions with JavaScript and how it can control the program's flow.
+
+
+
+
 
 
 
