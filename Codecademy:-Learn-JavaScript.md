@@ -60,8 +60,8 @@ Instance methods, by definition, require that you create an instance before you 
 
 Example: Math library.
 
-Let's call the `.random()` method from the Math library:
-`console.log(Math.random()); // random number between 0 and 1`
+Let's call the `.random()` method from the Math library:   
+`console.log(Math.random()); // random number between 0 and 1`   
 
 
 
