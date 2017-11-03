@@ -146,7 +146,16 @@ const myName = 'Arya';
 console.log(myName);
 // Output: Arya
 ```
+Here:
 
+* `const` is a JS keyword that creates a new variable with a value that cannot change.
+* `myName` is the variable's name (NB: no spaces, camelCased)
+* `=` is the assignment operator, which assigns the value `'Arya'` to the variable `myName`
+* `'Arya'` is the value assigned via `=` to the variable `myName`
+
+After the variable is declared, we print 'Arya' to the console with: `console.log(myName)`.
+
+You can save any data type in a variable. For example, here we save numbers:
 #### Create a variable: const
 #### Create a variable: let
 #### Undefined
