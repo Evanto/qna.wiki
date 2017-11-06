@@ -351,6 +351,16 @@ There is an important distinction between a variable's value and its truthiness:
 
 #### True and False Values 2
 
+We often need to evaluate whether or not an expression is true, and JS has a shorthand notation for this:
+```
+let isRaining = true;
+if (isRaining) {
+   console.log('Carry an umbrella!');
+} else {
+  console.log('Enjoy the sun!');
+}
+```
+
 
 
 
