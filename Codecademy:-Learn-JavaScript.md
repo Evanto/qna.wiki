@@ -10,10 +10,10 @@ The code usually runs as intended without a semicolon, but the best practice is 
 
 #### JavaScripts Data Types
 
-1. String — Any grouping of keyboard characters (letters, spaces, numbers, or symbols) surrounded by single quotes ('Hello') or double quotes ("World!").  
-2. Number — Any number, including numbers with decimals: 4, 1516, .002, 23.42.    
-3. Boolean — Either true or false, with no quotations.  
-4. Null — Can only be null. It represents the absence of value.  
+1. String — any grouping of keyboard characters (letters, spaces, numbers, or symbols) surrounded by single quotes ('Hello') or double quotes ("World!").  
+2. Number — any number, including numbers with decimals: 4, 1516, .002, 23.42.    
+3. Boolean — true or false, with no quotations.  
+4. Null — can only be null, it represents the absence of value.  
 
 Examples:
 ```
