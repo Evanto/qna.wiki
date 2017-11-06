@@ -17,10 +17,10 @@ The code usually runs as intended without a semicolon, but the best practice is 
 
 Examples:
 ```
-console.log("JavaScript");
-console.log(33.7);
-console.log(true);
-console.log(null);
+console.log("JavaScript"); // string
+console.log(33.7); // number
+console.log(true); // boolean
+console.log(null); // null
 ```
 #### JavaScript Math Operators
 JS supports the following math operators:
