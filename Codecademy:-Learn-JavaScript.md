@@ -3,11 +3,10 @@
 ### 1.1 Introduction to JS
 
 #### Print values to the console
-Example:
 `console.log("Hello!");`  
-You can put any data type inside the parentheses to print it to the console.
+Put any data type inside the parentheses to print it to the console.
 
-The code will usually run as intended without a semicolon, but it is best practice to always include one to ensure your code works as expected in situations when it does need one.
+The code usually runs as intended without a semicolon, but the best practice is to always include one to ensure your code works as expected in situations when it does need one.
 
 #### JavaScripts Data Types
 
