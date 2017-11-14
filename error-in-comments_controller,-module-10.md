@@ -53,7 +53,7 @@ irb(main):004:0> Comment.first
 ```
 
 Не загружает `commentable` (Question или Answer).
-Проверим колонки таблицы комментариев:
+Проверка колонок талицы Comments:
 ```
 ubuntu@rails-dev-box:~/www/qna$ rails c
 irb(main):001:0> Comment.column_names
