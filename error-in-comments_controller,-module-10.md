@@ -1,4 +1,4 @@
-При добавлении комментария через форму, в терминале возникает ошибка:
+При добавлении комментария через форму, в терминале возникает ошибка в `comments_controller` `load_commentable`:   
 если в rb:17:
 ```
 @commentable = (params[:comment][:commentable_type]).constantize.find(params[:comment][:commentable_id])
