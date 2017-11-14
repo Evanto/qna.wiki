@@ -45,7 +45,7 @@ DETAIL:  Key (id)=(1) already exists.
 : INSERT INTO "comments" ("id", "user_id", "body", "commentable_type", "commentable_id", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING "id"
 	from (irb):3
 ```
-Без передачи `commentable_id` запись в таблице Comments создалась, но с `commentable_id: nil`:
+Без передачи `commentable_id` запись в таблице Comments создалась (с `commentable_id: nil`):
 ```
 irb(main):004:0> Comment.first
   Comment Load (0.4ms)  SELECT  "comments".* FROM "comments" ORDER BY "comments"."created_at" ASC LIMIT $1  [["LIMIT", 1]]
