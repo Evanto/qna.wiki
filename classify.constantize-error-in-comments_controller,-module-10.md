@@ -27,7 +27,7 @@ ActiveRecord::RecordNotFound (Couldn't find Comment without an ID):
   
 app/controllers/comments_controller.rb:18:in `load_commentable'
 ```
-Похоже, что-то не так с `commentable_id`. Через `rails console` получается создать коммент без `commentable_id`, а с ним - не получается:
+Что-то не так с `commentable_id`. Через `rails console` коммент без `commentable_id` создается, а с ним - нет (сама колонка `commentable_id` существует, но в нее не пишутся данные при создании коммента через консоль):
 ```
 irb(main):002:0> comment = Comment.create(id: 1, user_id: 3, body: "weg", commentable_type: "Question")
    (0.1ms)  BEGIN
