@@ -1,4 +1,11 @@
 При добавлении комментария через форму коммент не постится, в терминале ошибка в `comments_controller` `load_commentable`:   
+```
+Processing by CommentsController#create as JS
+  Parameters: {"utf8"=>"✓", "comment"=>{"commentable_id"=>"", "commentable_type"=>"", "body"=>"yuk"}, "commit"=>"Create"}
+  User Load (0.5ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = $1 ORDER BY "users"."id" ASC LIMIT $2  [["id", 41], ["LIMIT", 1]]
+Completed 500 Internal Server Error in 1011ms (ActiveRecord: 0.5ms)
+```
+
 если в rb:17:
 ```
 @commentable = (params[:comment][:commentable_type]).constantize.find(params[:comment][:commentable_id])
