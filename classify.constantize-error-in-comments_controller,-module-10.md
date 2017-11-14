@@ -1,23 +1,52 @@
 При добавлении комментария через форму, в терминале возникает ошибка:
+если в rb:17:
+```
+@commentable = (params[:comment][:commentable_type]).constantize.find(params[:comment][:commentable_id])
+```
 ```
 NameError (wrong constant name ):
   
 app/controllers/comments_controller.rb:17:in `load_commentable'
 ```
-если в rb:17:
+если в rb:18:
 ```
-@commentable = (params[:comment][:commentable_type]).constantize.find(params[:comment][:commentable_id])
+@commentable = commentable_type.classify.constantize.find(params[:commentable_id])
 ```
-и 
 ```
 NameError (undefined local variable or method `commentable_type' for #<CommentsController:0x007fbac6eadde0>):
   
 app/controllers/comments_controller.rb:18:in `load_commentable'
 ```
-если в rb:18:
+если в rb:17-18:
 ```
-@commentable = commentable_type.classify.constantize.find(params[:commentable_id])
+    resource, id = request.path.split('/')[1, 2]
+    @commentable = resource.singularize.classify.constantize.find(id)
 ```
+```
+ActiveRecord::RecordNotFound (Couldn't find Comment without an ID):
+  
+app/controllers/comments_controller.rb:18:in `load_commentable'
+```
+Похоже, что-то не так с `commentable_id`. Через `rails console` получается создать коммент без `commentable_id`, а с ним - не получается:
+```
+irb(main):002:0> comment = Comment.create(id: 1, user_id: 3, body: "weg", commentable_type: "Question")
+   (0.1ms)  BEGIN
+  User Load (0.3ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = $1 LIMIT $2  [["id", 3], ["LIMIT", 1]]
+  SQL (0.9ms)  INSERT INTO "comments" ("id", "user_id", "body", "commentable_type", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6) RETURNING "id"  [["id", 1], ["user_id", 3], ["body", "weg"], ["commentable_type", "Question"], ["created_at", "2017-11-14 09:22:08.900105"], ["updated_at", "2017-11-14 09:22:08.900105"]]
+   (0.4ms)  COMMIT
+=> #<Comment id: 1, user_id: 3, body: "weg", commentable_type: "Question", commentable_id: nil, created_at: "2017-11-14 09:22:08", updated_at: "2017-11-14 09:22:08">
+irb(main):003:0> comment = Comment.create(id: 1, user_id: 3, body: "weg", commentable_type: "Question", commentable_id: 198)
+   (0.4ms)  BEGIN
+  User Load (0.4ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = $1 LIMIT $2  [["id", 3], ["LIMIT", 1]]
+  SQL (0.8ms)  INSERT INTO "comments" ("id", "user_id", "body", "commentable_type", "commentable_id", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING "id"  [["id", 1], ["user_id", 3], ["body", "weg"], ["commentable_type", "Question"], ["commentable_id", 198], ["created_at", "2017-11-14 09:23:16.310888"], ["updated_at", "2017-11-14 09:23:16.310888"]]
+   (0.3ms)  ROLLBACK
+ActiveRecord::RecordNotUnique: PG::UniqueViolation: ERROR:  duplicate key value violates unique constraint "comments_pkey"
+DETAIL:  Key (id)=(1) already exists.
+: INSERT INTO "comments" ("id", "user_id", "body", "commentable_type", "commentable_id", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING "id"
+	from (irb):3
+
+```
+
 Не загружает `commentable` (Question или Answer).
 Проверим колонки таблицы комментариев:
 ```
