@@ -44,7 +44,12 @@ ActiveRecord::RecordNotUnique: PG::UniqueViolation: ERROR:  duplicate key value 
 DETAIL:  Key (id)=(1) already exists.
 : INSERT INTO "comments" ("id", "user_id", "body", "commentable_type", "commentable_id", "created_at", "updated_at") VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING "id"
 	from (irb):3
-
+```
+Проверим, какая запись создалась в таблице Comments:
+```
+irb(main):004:0> Comment.first
+  Comment Load (0.4ms)  SELECT  "comments".* FROM "comments" ORDER BY "comments"."created_at" ASC LIMIT $1  [["LIMIT", 1]]
+=> #<Comment id: 1, user_id: 3, body: "weg", commentable_type: "Question", commentable_id: nil, created_at: "2017-11-14 09:22:08", updated_at: "2017-11-14 09:22:08">
 ```
 
 Не загружает `commentable` (Question или Answer).
