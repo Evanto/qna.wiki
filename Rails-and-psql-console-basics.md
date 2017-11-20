@@ -1,3 +1,4 @@
+## rails console (rails c)
 ### 1. List table column names
 ActiveRecord: List columns in table from console:    
 `Model.column_names`   
@@ -10,6 +11,7 @@ ActiveRecord: List columns in table from console:
 ### 4. Delete all records from a table 
 `Model.destroy_all`  
 if after this you check the number of records in this table with `Model.count`, the result will be `0`.
+## psql console
 ### 5. Switch to your db console
 `rails db`   
 this will bring you to the console of your project db (if you work in PG, it will be a pg console, if SQlite - sqlite console, etc.
