@@ -34,7 +34,7 @@ Date:   Wed Sep 6 18:29:41 2017 +0300
 eva@eva-CR70-2M-CX70-2OC-CX70-2OD:~/Develop/Ruby/qna$ git checkout e75e50de3fd1afccae9debcc4e71c01b5954a386
 Note: checking out 'e75e50de3fd1afccae9debcc4e71c01b5954a386'.
 
-You are in 'detached HEAD' state. You can look around, make experimental
+You are in the 'detached HEAD' state. You can look around, make experimental
 changes and commit them, and you can discard any commits you make in this
 state without impacting any branches by performing another checkout.
 
@@ -52,6 +52,8 @@ HEAD is now at e75e50d... voting works ok for questions, but not for answers
 
 Ещё по теме:   
 [Как вернуться (откатиться) к более раннему коммиту?](https://ru.stackoverflow.com/questions/431520/%D0%9A%D0%B0%D0%BA-%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%82%D1%8C%D1%81%D1%8F-%D0%BE%D1%82%D0%BA%D0%B0%D1%82%D0%B8%D1%82%D1%8C%D1%81%D1%8F-%D0%BA-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5-%D1%80%D0%B0%D0%BD%D0%BD%D0%B5%D0%BC%D1%83-%D0%BA%D0%BE%D0%BC%D0%BC%D0%B8%D1%82%D1%83)    
+
+Ниже про черрипик неверно написано, поправить потом. 
 
 ### 2. Как переместить несколько выбранных коммитов в другую ветку? 
 Cherry-Pick – способ забрать в текущую выбранную ветку отдельный коммит из другой ветки, не затрагивая остальных коммитов.  Полезен, когда есть ветка на удаление, но в ней есть нужные коммиты, которые надо перенести.
