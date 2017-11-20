@@ -7,7 +7,9 @@ ActiveRecord: List columns in table from console:
 ### 3. Check the number of records in a table  
 `Model.count`   
 `=> 3`   
-### 4.
+### 4. Delete all records from a table 
+`Model.destroy_all`  
+if after this you check the number of records in this table with `Model.count`, the result will be `0`.
 ### 2
 ### 2
 ### 2
