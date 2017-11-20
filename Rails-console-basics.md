@@ -17,15 +17,15 @@ this will bring you to the console of your project db (if you work in PG, it wil
 `TABLE mytablename;` (for newer versions)   
 example:   
 `TABLE comments;`    
-to go back, press `q`   
+to go back (exit viewing the table), press `q`   
 Longer, but works for all versions:   
 `SELECT * FROM comments;`   
 To see only 10 records of a table:   
 `SELECT * FROM comments LIMIT 10;`    
 If a table is too wide (big rows), switch to another table view with `\x` (toggle expanded display on). It shows the rows in key/value pairs for each object (instead of tabulated):   
 ` \x`   
-`SELECT * FROM comments LIMIT 10;   `
-how do I exit the /x table mode?   
+`SELECT * FROM comments LIMIT 10;   `  
+how do I exit the /x table mode?      
 
 ### 2
 ### 2
