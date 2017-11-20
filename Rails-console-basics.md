@@ -11,7 +11,7 @@ ActiveRecord: List columns in table from console:
 `Model.destroy_all`  
 if after this you check the number of records in this table with `Model.count`, the result will be `0`.
 ### 2 Switch to your db console
-`rails db`
+`rails db`   
 this will bring you to the console of your project db (if you work in PG, it will be a pg console, if SQlite - sqlite console, etc.
 ### 2
 ### 2
