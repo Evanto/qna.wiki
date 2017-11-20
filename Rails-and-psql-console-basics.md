@@ -12,10 +12,10 @@ ActiveRecord: List columns in table from console:
 `Model.destroy_all`  
 if after this you check the number of records in this table with `Model.count`, the result will be `0`.
 ## psql console
-### 5. Switch to your db console
+### 1. Switch to your db console
 `rails db`   
 this will bring you to the console of your project db (if you work in PG, it will be a pg console, if SQlite - sqlite console, etc.
-### 6. View a pesific table from psql db console (psql command line interface)
+### 2. View a pesific table from psql db console (psql command line interface)
 `TABLE mytablename;` (for newer versions)   
 example:   
 `TABLE comments;`    
@@ -28,10 +28,9 @@ If a table is too wide (big rows), switch to another table view with `\x` (toggl
 ` \x`   
 `SELECT * FROM comments LIMIT 10;   `  
 how do I exit the /x table mode?      
-
-### 2
-### 2
-### 2
-### 2
-
+### 3. Insert new rows into a tabe (crea a new item)
+[INSERT](https://www.postgresql.org/docs/8.2/static/sql-insert.html)  
+### 4. List all commands
+`\?`
+[Various useful psql commands](https://stackoverflow.com/questions/769683/show-tables-in-postgresql)
 
