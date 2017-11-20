@@ -6,6 +6,7 @@ ActiveRecord: List columns in table from console:
 `comment = Comment.create(id: 3, user_id: 3, body: "wg3", commntable_type: "Question", commentable_id: 25)` 
 ### 3. Check the number of records in a table
 `Model.count`
+`=> 3`
 ### 4.
 ### 2
 ### 2
