@@ -33,4 +33,4 @@ how do I exit the /x table mode?
 ### 4. List all commands
 `\?`
 [Various useful psql commands](https://stackoverflow.com/questions/769683/show-tables-in-postgresql)
-
+[get the name of a Ruby class](https://stackoverflow.com/questions/826210/how-do-i-get-the-name-of-a-ruby-class?rq=1)
