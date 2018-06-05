@@ -32,10 +32,10 @@ JS supports the following math operators:
 
 Examples:
 ```
-console.log(3 + 4); // Equals 7
-console.log(5 - 1); // Equals 4
-console.log(4 * 2); // Equals 8
-console.log(9 / 3); // Equals 3
+console.log(3 + 4); // 7
+console.log(5 - 1); // 4
+console.log(4 * 2); // 8
+console.log(9 / 3); // 3
 ```
 #### Properties of JavaScript Data Types 
 Data type instances have additional information attached to them (properties), that you can retrieve. The property is calculated when an instance is created?
