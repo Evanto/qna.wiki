@@ -110,7 +110,7 @@ Another example docker compose:
           
           swagger_kafka_0_ignoreTopics: 'topicA, topicB, topicC'
 
-## Environment Variables
+## Variables
 
 | Key | Description |
 | --- | ----------- |
