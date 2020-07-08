@@ -1,21 +1,27 @@
 # Kafka Swagger Rest
 
-Kafka Swagger Rest is a Swagger API that allows to send data to kafka topics via Restful api.
+<em>Kafka Swagger Rest is a Swagger API that allows you to send data to Kafka topics via Restful API. </em> 
+
+It comes in handy when you want to check what topics are available in Kafka and what Schema is available for Kafka topics, or to send messages to Kafka topics using Rest API. 
 
 ![diagram.svg](images/diagram.png)
 
-Convention between Kafka topic name & key-value Schema name:
+# Features
+* **Check topics available in Kafka**  
+* **Check what schema is available for Kafka topics** 
+* **Send messages to Kafka topics via Rest API** 
+* **Supports 2 types of message formats for topics: plain text and Avro** 
+
+
+# Getting Started
+
+Conventions between Kafka topic name & key-value Schema name:
  
 - Key schema name: "{topic}-key"
 - Value schema name: "{topic}-value"
 
-#### Usages:
-- You want to check what topics is available in kafka and what schema is available for topics
-- You want to send messages into topics via Rest API
+## Running From Docker Image
 
-Supports 2 types of message format for topic:
-- plain text
-- avro
 
 ## Configuration
 
