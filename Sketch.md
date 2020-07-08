@@ -22,8 +22,37 @@ Conventions between Kafka topic name & key-value Schema name:
 
 ## Running From Docker Image
 
+## Building With Docker
 
-## Configuration
+Prerequisites
+Java 13 or newer
+Docker
+
+## How to build
+Required:
+- java 11 +
+- docker
+
+
+    run ./mvnw clean install
+    
+Build results:
+- docker image: kafka-swagger-rest:0.1-SNAPSHOT-latest
+
+## Quick start in docker:
+
+    build application: ./mvnw clean install
+    docker-compose -f ./docker/kafka_schema-registry_kafka-swagger-rest.yml up
+    open in browser: http://localhost:8080/swagger/swagger-ui.html
+
+
+ 
+
+
+
+# Configuration
+
+## Configuration File
 
 Docker compose example:
 
@@ -81,8 +110,9 @@ Another example docker compose:
           
           swagger_kafka_0_ignoreTopics: 'topicA, topicB, topicC'
 
+## Environment Variables
 
-| key | description |
+| Key | Description |
 | --- | ----------- |
 | swagger_kafka[0]_groupName | groupName for swagger spec |
 | swagger_kafka[0]_bootstrapServers | kafka bootstrapServers |
@@ -96,21 +126,4 @@ Another example docker compose:
 | swagger.kafka[0].topicConfig[0].autofillKeyParamName | ParamName to autofill Key from Value data. If topic message is Avro object and you want to autofill key from some field (like: ID) then you need to set this param value to "ID" and key value will be autofilled from "ID" |
 | --- | --- |
 | swagger_kafka_0_ignoreTopics | ignore topics list, delimiter: ',' |
-
-## How to build
-Required:
-- java 11 +
-- docker
-
-
-    run ./mvnw clean install
-    
-Build results:
-- docker image: kafka-swagger-rest:0.1-SNAPSHOT-latest
-
-## Quick start in docker:
-
-    build application: ./mvnw clean install
-    docker-compose -f ./docker/kafka_schema-registry_kafka-swagger-rest.yml up
-    open in browser: http://localhost:8080/swagger/swagger-ui.html
 
