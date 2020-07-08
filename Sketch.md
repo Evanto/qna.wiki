@@ -42,14 +42,18 @@ Build results will be:
 
 ## Quick start in docker:
 
-    build application: ./mvnw clean install
-    docker-compose -f ./docker/kafka_schema-registry_kafka-swagger-rest.yml up
-    open in browser: http://localhost:8080/swagger/swagger-ui.html
+```sh
+./mvnw clean install
+``` 
+Start Kafka Swagger Rest:
 
+```sh
+docker-compose -f ./docker/kafka_schema-registry_kafka-swagger-rest.yml up
+``` 
 
- 
+Open Kafka Swagger Rest in the browser:
 
-
+http://localhost:8080/swagger/swagger-ui.html
 
 # Configuration
 
