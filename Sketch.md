@@ -54,7 +54,9 @@ Build results:
 
 ## Configuration File
 
-Docker compose example:
+Example of how to configure your Docker Compose file - docker-compose.yml: 
+
+```sh
 
     version: '2'
     services:
@@ -82,8 +84,12 @@ Docker compose example:
           
           swagger.kafka[0].ignoreTopics: 'topicA, topicB, topicC'
 
-Another example docker compose:
 
+```
+
+Another example of the Docker Compose configuration file:
+
+```sh
     version: '2'
     services:
       kafka-swagger-rest:
@@ -109,6 +115,7 @@ Another example docker compose:
           swagger_kafka_0_topicConfig_0_autofillKeyParamName: 'ID'
           
           swagger_kafka_0_ignoreTopics: 'topicA, topicB, topicC'
+```
 
 ## Variables
 
