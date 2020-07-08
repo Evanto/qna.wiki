@@ -124,9 +124,9 @@ Another example of the Docker Compose configuration file:
 
 | Key | Description |
 | --- | ----------- |
-| swagger_kafka[0]_groupName | groupName for swagger spec |
-| swagger_kafka[0]_bootstrapServers | kafka bootstrapServers |
-| swagger_kafka[0]_schemaRegistryUrl | url to kafka-schema-registry |
+| swagger_kafka[0]_groupName | groupName for Swagger spec |
+| swagger_kafka[0]_bootstrapServers | Kafka bootstrapServers |
+| swagger_kafka[0]_schemaRegistryUrl | URL to kafka-schema-registry |
 | --- | --- |
 | swagger.kafka[0].consumerConfig.* | Group of configs for consumer. Consumer is used to read schemas from kafka topic '_schemas'. http://kafka.apache.org/documentation.html#consumerconfigs - here you can find all config keys for consumer config |
 | swagger.kafka[0].producerConfig.* | Group of configs for producer. Producer is used to send data into kafka topics. http://kafka.apache.org/documentation.html#producerconfigs - here you can find all config keys for producer config |  
