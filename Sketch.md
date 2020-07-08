@@ -24,20 +24,21 @@ Conventions between Kafka topic name & key-value Schema name:
 
 ## Building With Docker
 
-Prerequisites
-Java 13 or newer
-Docker
+### Prerequisites
 
-## How to build
-Required:
-- java 11 +
-- docker
+* Java 11 or newer
+* Docker 
 
+### Building
 
-    run ./mvnw clean install
-    
-Build results:
-- docker image: kafka-swagger-rest:0.1-SNAPSHOT-latest
+Build a Docker container with Kafka Swagger Rest: 
+```sh
+./mvnw clean install
+``` 
+ 
+Build results will be:
+
+- Docker image: kafka-swagger-rest:0.1-SNAPSHOT-latest
 
 ## Quick start in docker:
 
