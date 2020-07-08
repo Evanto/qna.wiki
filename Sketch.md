@@ -128,6 +128,15 @@ Another example of the Docker Compose configuration file:
           swagger_kafka_0_ignoreTopics: 'topicA, topicB, topicC'
 ```
 
+
+* `version`: the version of docker-compose
+* `services`: our container(s)
+* `image`: what image is used
+* `ports`: on what port a container will launch
+* `command`:
+* `environment`:
+
+
 ## Variables
 
 | Key | Description |
