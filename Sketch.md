@@ -36,11 +36,9 @@ Build a Docker container with Kafka Swagger Rest:
 ./mvnw clean install
 ``` 
  
-Build results will be:
+As a result of building you'll get a Docker image: 
 
-- Docker image: kafka-swagger-rest:0.1-SNAPSHOT-latest
-
-## Quick start in docker:
+kafka-swagger-rest:0.1-SNAPSHOT-latest
 
 ```sh
 ./mvnw clean install
