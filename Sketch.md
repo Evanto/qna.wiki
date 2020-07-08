@@ -24,6 +24,14 @@ Conventions between Kafka topic name & key-value Schema name:
 
 ## Building With Docker
 
+Steps to build Kafka Swagger Rest locally with Docker:  
+
+1. Install prerequisites: Java and Docker
+2. Clone this repository and open a terminal in the directory of the project
+3. Build a Docker container with Kafka Swagger Rest
+4. Start Kafka Swagger Rest  
+5. Navigate to Kafka Swagger Rest in the browser
+
 ### Prerequisites
 
 * Java 11 or newer
