@@ -20,9 +20,11 @@ To use Swiss Army Kube, you need an Amazon account set up with a user and instal
 
 ### Setting up Amazon account and user 
 
-Create an Amazon account and an IAM user with the "programmatic access" access type. 
+First, you have to have an Amazon account and an IAM user with the "programmatic access" access type. 
 
 * [Amazon AWS](https://aws.amazon.com/)
+
+Create an Amazon account, an IAM user, select your user, create access key on the Security Credentials, and make sure you saved your credentials. [Creating an IAM User in Your AWS Account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)  
 
 ### Installing Prerequisites on Linux
 
