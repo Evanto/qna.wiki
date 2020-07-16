@@ -22,7 +22,7 @@ To use Swiss Army Kube, you need an Amazon account set up with a user and instal
 
 Create an Amazon account: 
 
-* [Amazon AWS account](https://aws.amazon.com/)
+* [Amazon AWS](https://aws.amazon.com/)
 
 ### Installing Prerequisites on Linux
 
