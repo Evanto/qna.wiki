@@ -62,5 +62,18 @@ An installation script for Linux users is to be done. At the moment use official
 ### DNS requirements
 
 ## Usage
+
+
+Clone this repository. 
+
+`cd swiss-army-kube/example` or rename "example" for your environment name and `cd swiss-army-kube/<environment name>`
+- `mv example.tfvars terraform.tfvars`
+- Edit terraform.tfvars (for security reasons terraform.tfvars in .gitignore)
+- Run `terraform init`
+- Run `terraform plan -out=plan` and review
+- Run `terraform apply plan`
+
+The example directory 
+
 ## Teardown and cleanup
 ## Useful links
