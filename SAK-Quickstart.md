@@ -47,7 +47,7 @@ bash swiss-army-kube/prerequisites_install.sh
 ```  
 #### Manual installation
 
-Alternatively, you can install the prerequisites manually one by one.
+Alternatively, you can install the prerequisites manually one by one using Homebrew Cask.
 
 ```
 $ brew install helm
