@@ -6,6 +6,7 @@
 - [Features](#features)
 - [Prerequisites](#prerequisites)
 - [Usage](#Usage)
+- [Configuration](#configuration)
 
 
 ## Introduction
@@ -92,8 +93,7 @@ terraform apply "plan"
 - `mv example.tfvars terraform.tfvars`
 - Edit terraform.tfvars (for security reasons terraform.tfvars in .gitignore)
 
-
- 
+## Configuration
 
 ## Teardown and cleanup
 ## Useful links
