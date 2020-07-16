@@ -95,4 +95,9 @@ terraform apply "plan"
 ## Configuration
 
 ## Teardown and cleanup
+
+To destroy cluster: 
+```  
+terraform destroy -var-file=example.tfvars
+```  
 ## Useful links
