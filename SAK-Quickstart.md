@@ -24,7 +24,7 @@ First, you need to have an Amazon account and an IAM user with the "programmatic
 
 Create an Amazon account, an IAM user, select your user, create access key on the Security Credentials tab, and make sure you saved your credentials. [Creating an IAM User in Your AWS Account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)  
 
-Next, you need to install the following prerequisites: 
+Next, you'll have to install: 
 
 * [Helm CLI](https://helm.sh/docs/intro/install/)
 * [Kubernetes CLI (kubectl)](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
