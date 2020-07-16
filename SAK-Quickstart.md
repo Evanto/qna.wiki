@@ -87,7 +87,6 @@ Deploy your infrastructure in Amazon with Terraform commands:
 terraform init
 terraform plan -var-file=example.tfvars -out plan
 terraform apply "plan"
-
 ```  
  
 - `mv example.tfvars terraform.tfvars`
