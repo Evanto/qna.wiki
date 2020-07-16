@@ -22,7 +22,7 @@ First, you need to have an Amazon account and an IAM user with the "programmatic
 
 * [Amazon AWS](https://aws.amazon.com/)
 
-Create an Amazon account, an IAM user, select your user, create access key on the Security Credentials, and make sure you saved your credentials. [Creating an IAM User in Your AWS Account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)  
+Create an Amazon account, an IAM user, select your user, create access key on the Security Credentials tab, and make sure you saved your credentials. [Creating an IAM User in Your AWS Account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)  
 
 Next, you need to install the following prerequisites: 
 
