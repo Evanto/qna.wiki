@@ -18,9 +18,9 @@ This document walks you through setting up an Amazon Elastic Container Service f
 
 To use Swiss Army Kube, you need an Amazon account set up with a user and install a set of packages. 
 
-### Setting up Amazon account and user
+### Setting up Amazon account and user 
 
-Create an Amazon account and an IAM user. 
+Create an Amazon account and an IAM user with the "programmatic access" access type. 
 
 * [Amazon AWS](https://aws.amazon.com/)
 
