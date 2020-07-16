@@ -25,9 +25,40 @@ This document walks you through setting up an Amazon Elastic Container Service f
 * [Kubeflow CLI (kfctl)](https://www.kubeflow.org/docs/aws/deploy/install-kubeflow/)
 * [Jq](https://stedolan.github.io/jq/)
 
-### DNS requirements
+### Installing prerequisites on Mac
 
-In addition to the requirements listed above, a domain name is also required for setting up Ingress endpoints to services running in the cluster. The specified domain name can be a top-level domain (TLD) or a subdomain. In either case, you have to manually [set up the NS records](#step-4-configure-domain-registration-records) for the specified TLD or subdomain so as to delegate DNS resolution queries to an Amazon Route 53 hosted zone created and managed by BKPR.  This is required in order to generate valid TLS certificates.
+Installing all required prerequisites on Mac with a script
+`bash swiss-army-kube/prerequisites_install.sh` 
+
+Commands to install each prerequisite manually one by one 
+
+Helm
+`brew install helm`
+
+#### kubectl  
+`brew install kubernetes-cli`
+
+#### awscli  
+`brew install awscli`
+
+#### aws-iam-authenticator  
+`brew install aws-iam-authenticator`
+
+#### terraform  
+`brew install terraform`
+
+#### kfctl 
+`bash swiss-army-kube/kfctl_install.sh`
+
+(To run kfctl, go to the `/usr/local/bin/kfctl` binary file in Finder, right-click, then select Open. Then click Open again to confirm that you want to open the app. )  
+
+#### jq
+`brew install jq`
+
+#### To install all prerequisites
+`bash swiss-army-kube/prerequisites_install.sh`  
+
+### DNS requirements
 
 ## Installation and setup
 ## Next steps
