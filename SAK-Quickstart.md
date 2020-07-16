@@ -17,13 +17,13 @@ This document walks you through setting up an Amazon Elastic Container Service f
 ## Prerequisites
 
 * [Amazon AWS account](https://aws.amazon.com/)
-* [Amazon CLI](https://aws.amazon.com/cli/)
-* [Amazon EKS CLI](https://eksctl.io/)
-* [Kubernetes CLI](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+* [Helm CLI](https://helm.sh/docs/intro/install/)
+* [Kubernetes CLI (kubectl)](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
+* [Amazon CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
 * [AWS IAM Authenticator for Kubernetes](https://docs.aws.amazon.com/eks/latest/userguide/install-aws-iam-authenticator.html)
-* [BKPR installer](install.md)
-* [`kubecfg`](https://github.com/ksonnet/kubecfg/releases)
-* [`jq`](https://stedolan.github.io/jq/)
+* [Terraform](https://learn.hashicorp.com/terraform/getting-started/install.html)
+* [Kubeflow CLI (kfctl)](https://www.kubeflow.org/docs/aws/deploy/install-kubeflow/)
+* [Jq](https://stedolan.github.io/jq/)
 
 ### DNS requirements
 
