@@ -64,16 +64,33 @@ An installation script for Linux users is to be done. At the moment use official
 ## Usage
 
 
+
 Clone this repository. 
 
-`cd swiss-army-kube/example` or rename "example" for your environment name and `cd swiss-army-kube/<environment name>`
+``` 
+git clone https://github.com/provectus/swiss-army-kube.git
+``` 
+Go to the example directory. 
+
+``` 
+cd swiss-army-kube/example
+```  
+The example directory contains the project structure. You can use it as is or rename it to your environment name for convenience. 
+
+Deploy your infrastructure in Amazon with Terraform commands: 
+
+``` 
+terraform init
+terraform plan -var-file=example.tfvars -out plan
+terraform apply "plan"
+
+```  
+ 
 - `mv example.tfvars terraform.tfvars`
 - Edit terraform.tfvars (for security reasons terraform.tfvars in .gitignore)
-- Run `terraform init`
-- Run `terraform plan -out=plan` and review
-- Run `terraform apply plan`
 
-The example directory 
+
+ 
 
 ## Teardown and cleanup
 ## Useful links
