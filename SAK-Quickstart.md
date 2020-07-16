@@ -41,7 +41,7 @@ At the moment use official guides to install all prerequisites manually. You'll 
 
 #### Automatic installation
 
-The prerequisites_install.sh script installs all required prerequisites automatically.
+The [prerequisites_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/prerequisites_install.sh) script installs all required prerequisites automatically.
 ``` 
 bash swiss-army-kube/prerequisites_install.sh
 ```  
