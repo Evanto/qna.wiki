@@ -39,13 +39,15 @@ At the moment use official guides to install all prerequisites manually. You'll 
 
 ### Installing prerequisites on Mac
 
-Installing all required prerequisites on Mac with a script
+#### Automatic installation
 
-The prerequisites_install.sh script installs all required prerequisites automatically
+The prerequisites_install.sh script installs all required prerequisites automatically.
 ``` 
 bash swiss-army-kube/prerequisites_install.sh
 ```  
-Alternatively, you can install the prerequisites manually one by one
+#### Manual installation
+
+Alternatively, you can install the prerequisites manually one by one.
 
 ```
 $ brew install helm
