@@ -4,11 +4,8 @@
 
 - [Introduction](#introduction)
 - [Prerequisites](#prerequisites)
-- [Installation and setup](#installation-and-setup)
-- [Next steps](#next-steps)
-- [Upgrading SAK](#upgrading-bkpr)
-- [Teardown and cleanup](#teardown-and-cleanup)
-- [Useful links](#useful-links)
+- [Usage](#Usage)
+
 
 ## Introduction
 
@@ -64,8 +61,6 @@ An installation script for Linux users is to be done. At the moment use official
 
 ### DNS requirements
 
-## Installation and setup
-## Next steps
-## Upgrading SAK
+## Usage
 ## Teardown and cleanup
 ## Useful links
