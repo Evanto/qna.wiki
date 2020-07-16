@@ -16,7 +16,19 @@ This document walks you through setting up an Amazon Elastic Container Service f
 
 ## Prerequisites
 
+To use Swiss Army Kube, you need an Amazon account set up with a user and install a set of packages. 
+
+### Setting up Amazon account and user
+
+Create an Amazon account: 
+
 * [Amazon AWS account](https://aws.amazon.com/)
+
+### Installing Prerequisites on Linux
+
+An installation script for Linux users is to be done. 
+At the moment use official guides to install all prerequisites manually. You'll have them installed into the '/usr/local/bin' directory as a result. 
+
 * [Helm CLI](https://helm.sh/docs/intro/install/)
 * [Kubernetes CLI (kubectl)](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
 * [Amazon CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html)
