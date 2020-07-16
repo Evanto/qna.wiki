@@ -16,20 +16,15 @@ This document walks you through setting up an Amazon Elastic Container Service f
 
 ## Prerequisites
 
-To use Swiss Army Kube, you need an Amazon account set up with a user and install a set of packages. 
-
 ### Setting up Amazon account and user 
 
-First, you have to have an Amazon account and an IAM user with the "programmatic access" access type. 
+First, you need to have an Amazon account and an IAM user with the "programmatic access" access type. 
 
 * [Amazon AWS](https://aws.amazon.com/)
 
 Create an Amazon account, an IAM user, select your user, create access key on the Security Credentials, and make sure you saved your credentials. [Creating an IAM User in Your AWS Account](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)  
 
-### Installing Prerequisites on Linux
-
-An installation script for Linux users is to be done. 
-At the moment use official guides to install all prerequisites manually. You'll have them installed into the '/usr/local/bin' directory as a result. 
+Next, you need to install the following prerequisites: 
 
 * [Helm CLI](https://helm.sh/docs/intro/install/)
 * [Kubernetes CLI (kubectl)](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
@@ -63,7 +58,9 @@ $ brew install jq
 
 The [kfctl_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/kfctl_install.sh) script installs kfctl. To run kfctl, go to the `/usr/local/bin/kfctl` binary file in Finder, right-click and select Open. Then click Open again to confirm that you want to open the app.  
  
- 
+### Installing Prerequisites on Linux
+
+An installation script for Linux users is to be done. At the moment use official guides linked above to install all prerequisites manually. You have to have them installed into the '/usr/local/bin' directory as a result.  
 
 ### DNS requirements
 
