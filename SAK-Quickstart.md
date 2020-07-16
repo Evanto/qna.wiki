@@ -59,7 +59,7 @@ $ bash swiss-army-kube/kfctl_install.sh
 $ brew install jq
 ``` 
 
-The [kfctl_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/kfctl_install.sh) script installs kfctl. To run kfctl, go to the `/usr/local/bin/kfctl` binary file in Finder, right-click, then select Open. Click Open again to confirm that you want to open the app.  
+The [kfctl_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/kfctl_install.sh) script installs kfctl. To run kfctl, go to the `/usr/local/bin/kfctl` binary file in Finder, right-click and select Open. Then click Open again to confirm that you want to open the app.  
  
  
 
