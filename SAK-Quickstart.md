@@ -40,35 +40,26 @@ At the moment use official guides to install all prerequisites manually. You'll 
 ### Installing prerequisites on Mac
 
 Installing all required prerequisites on Mac with a script
-`bash swiss-army-kube/prerequisites_install.sh` 
 
-Commands to install each prerequisite manually one by one 
+The prerequisites_install.sh script installs all required prerequisites automatically
+``` 
+bash swiss-army-kube/prerequisites_install.sh
+```  
+Alternatively, you can install the prerequisites manually one by one
 
-Helm
-`brew install helm`
+```
+$ brew install helm
+$ brew install kubernetes-cli
+$ brew install awscli
+$ brew install aws-iam-authenticator
+$ brew install terraform
+$ bash swiss-army-kube/kfctl_install.sh
+$ brew install jq
+``` 
 
-#### kubectl  
-`brew install kubernetes-cli`
-
-#### awscli  
-`brew install awscli`
-
-#### aws-iam-authenticator  
-`brew install aws-iam-authenticator`
-
-#### terraform  
-`brew install terraform`
-
-#### kfctl 
-`bash swiss-army-kube/kfctl_install.sh`
-
-(To run kfctl, go to the `/usr/local/bin/kfctl` binary file in Finder, right-click, then select Open. Then click Open again to confirm that you want to open the app. )  
-
-#### jq
-`brew install jq`
-
-#### To install all prerequisites
-`bash swiss-army-kube/prerequisites_install.sh`  
+To run kfctl, go to the `/usr/local/bin/kfctl` binary file in Finder, right-click, then select Open. Then click Open again to confirm that you want to open the app.  
+ 
+ 
 
 ### DNS requirements
 
