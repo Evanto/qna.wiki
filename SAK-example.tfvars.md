@@ -5,9 +5,9 @@ To configure your deployment, set and edit variables that you need in the `examp
 |Name               	|Description
 |-----------------------|-------------------------------
 |`aws_region`           | Name of your AWS region. Regions are physical locations where clusters of Amazon data centers are located. 
-|`aws_private` 	        | 
+|`aws_private` 	        | Deployment in private mode (true/false).
 |`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called Availability Zone. 
-|`cluster_name`   	| 
+|`cluster_name`   	| Unique name of your Kubernetes cluster. 
 |`environment`          | 
 |`project`        	| 
 |`mainzoneid`        	| 
