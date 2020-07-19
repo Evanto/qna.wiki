@@ -1,7 +1,6 @@
-## Environment Variables
+To configure your deployment, set and edit variables that you need in the example'.tfvars' variables definitions file. The Example.tfvars contains all the main variables that you might want to configure for your project in one place. It includes variables for all modules and makes it easy to set up your configuration quickly without having to work across several separate files. Example.tfvars uses the same basic syntax as Terraform language files, but consists only of variable name assignments and comments. It describes how your project infrastructure will be deployed. 
 
-Alternatively, each variable of the .yml file can be set with an environment variable. 
-For example, if you want to use an environment variable to set the `name` parameter, you can write it like this: `KAFKA_CLUSTERS_2_NAME`
+## Environment Variables
 
 |Name               	|Description
 |-----------------------|-------------------------------
