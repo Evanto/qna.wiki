@@ -92,12 +92,14 @@ terraform apply "plan"
 - `mv example.tfvars terraform.tfvars`
 - Edit terraform.tfvars (for security reasons terraform.tfvars in .gitignore)
 
-## Configuration
-
-## Teardown and cleanup
+### Teardown and cleanup
 
 To destroy cluster: 
 ```  
 terraform destroy -var-file=example.tfvars
 ```  
+
+## Configuration
+
+
 ## Useful links
