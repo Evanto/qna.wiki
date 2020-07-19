@@ -6,13 +6,13 @@ To configure your deployment, set and edit variables that you need in the `examp
 |-----------------------|-------------------------------
 |`aws_region`           | Name of your AWS region. Regions are physical locations where clusters of Amazon data centers are located. 
 |`aws_private` 	        | Deployment in private mode (true/false).
-|`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called Availability Zone. 
+|`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called the Availability Zone. 
 |`cluster_name`   	| Unique name of your Kubernetes cluster. 
-|`environment`          | 
-|`project`        	| 
-|`mainzoneid`        	| 
+|`environment`          | Environment name tag for convenient search and identification of objects across your clusters 
+|`project`        	| Project name tag for convenient search and identification of objects across your clusters 
+|`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically set up a DNS zone for your cluster  
 |`domains`        	| 
-|`config_path`        	| 
+|`config_path`        	| Unique path to the configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. 
 |`network`        	| 
 |`admin_arns`        	| 
 |`cluster_version`      | 
