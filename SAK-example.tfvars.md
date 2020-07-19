@@ -4,11 +4,11 @@ To configure your deployment, set and edit variables that you need in the `examp
 
 |Name               	|Description
 |-----------------------|-------------------------------
-|`aws_region` | Name of AWS region
-|`aws_private` 	|Address where to connect 
-|`availability_zones` 	| Zookeper service address 
-|`cluster_name`   	|SchemaRegistry's address
-|`environment`  |How keys are saved to schemaRegistry
+|`aws_region`           | Name of your AWS region. Regions are physical locations where clusters of Amazon data centers are located. 
+|`aws_private` 	        | 
+|`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called Availability Zone. 
+|`cluster_name`   	| 
+|`environment`          | 
 |`project`        	| 
 |`mainzoneid`        	| 
 |`domains`        	| 
