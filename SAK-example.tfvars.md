@@ -25,7 +25,9 @@ Set parameters your cluster will be created with.
 |`grafana_password`     | 
 
 
-## Variables
+## Variables for Type and Number of Worker Nodes
+
+
 
 Common worker node variables
 
