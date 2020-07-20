@@ -11,7 +11,7 @@ To configure your deployment, set and edit variables that you need in the `examp
 |`environment`          | Environment name tag for convenient search and identification of objects across your clusters 
 |`project`        	| Project name tag for convenient search and identification of objects across your clusters 
 |`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically set up a DNS zone for your cluster  
-|`domains`        	| 
+|`domains`        	| Your domain name or an array of domain names with the first being the main Ingress FQDN (Fully Qualified Domain Name) to create Route53 hosting zone and Kubernetes Ingress. 
 |`config_path`        	| Unique path to the Kubernetes configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. 
 |`network`        	| 
 |`admin_arns`        	| 
