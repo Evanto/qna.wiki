@@ -3,7 +3,7 @@ To configure your deployment, set and edit variables that you need in the `examp
 Set parameters your cluster will be created with. 
 
 
-## Environment Variables
+## Variables
 
 |Name               	|Description
 |-----------------------|-------------------------------
@@ -25,7 +25,7 @@ Set parameters your cluster will be created with.
 |`grafana_password`     | 
 
 
-## Environment Variables
+## Variables
 
 Common worker node variables
 
