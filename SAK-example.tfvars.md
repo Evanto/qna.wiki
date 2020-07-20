@@ -17,7 +17,7 @@ Set parameters your cluster will be created with.
 |`domains`        	| Your domain name or an array of domain names with the first being the main Ingress FQDN (Fully Qualified Domain Name) to create Route53 hosting zone and Kubernetes Ingress. 
 |`config_path`        	| Unique path to the Kubernetes configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. 
 |`network`        	| Set a subnet your cluster will work in by providing a number that will be used as "x" in the 10.X.0.0/16 CIDR template. Normally the default is enough, but you can change it once you have complex installations that require other subnets.  
-|`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. You can add as many administrators as you want by adding arrays.
+|`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. Add as many administrators as you want by adding arrays.
 |`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Knife supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   
 |`cert_manager_email`    | 
 |`elasticDataSize`      | 
