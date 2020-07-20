@@ -33,10 +33,6 @@ Use these variables to set up the type, number, and other parameters of your wor
 3. CPU
 4. GPU
 
- 
-
-Common worker node variables
-
 |Name               	|Description
 |-----------------------|-------------------------------
 |`on_demand_common_max_cluster_size` | Name of AWS region
