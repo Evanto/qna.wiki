@@ -25,9 +25,11 @@ Set parameters your cluster will be created with.
 |`grafana_password`     | 
 
 
-## Variables for Type and Number of Worker Nodes
+## Variables of Worker Nodes
 
+Use these variables to set up the type, number, and other parameters of your worker nodes (EC2 instances). You can use nodes of 4 types:
 
+ 
 
 Common worker node variables
 
