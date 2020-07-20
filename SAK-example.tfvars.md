@@ -38,9 +38,9 @@ Use these variables to set up the type, number, and other parameters of your wor
 |`on_demand_common_max_cluster_size` | Maximum number of nodes in a cluster
 |`on_demand_common_min_cluster_size ` 	| Minimum number of nodes in a cluster 
 |`on_demand_common_desired_capacity` 	| How many nodes will get started 
-|`on_demand_common_instance_type`   	|SchemaRegistry's address
-|`on_demand_common_allocation_strategy`  |How keys are saved to schemaRegistry
-|`on_demand_common_base_capacity`        	| 
+|`on_demand_common_instance_type`   	| Amazon EC2 instance types in order of priority
+|`on_demand_common_allocation_strategy`  | Strategy according to which EC2 instance types will get allocated
+|`on_demand_common_base_capacity`        | Percent of instances of this type of nodes in a cluster 
 |`on_demand_common_percentage_above_base_capacity `        	| 
 |`on_demand_common_asg_recreate_on_change`        	| 
 
