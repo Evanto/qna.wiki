@@ -28,6 +28,10 @@ Set parameters your cluster will be created with.
 ## Variables of Worker Nodes
 
 Use these variables to set up the type, number, and other parameters of your worker nodes (EC2 instances). You can use nodes of 4 types:
+1. Common
+2. Spot
+3. CPU
+4. GPU
 
  
 
