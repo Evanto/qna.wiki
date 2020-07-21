@@ -26,7 +26,7 @@ Set parameters your cluster will be created with.
 |`  `     | 
 |`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.
 |`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. 
-|`grafana_password`     | 
+|`grafana_password`     | If you use Grafana, provide a password here.  Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  
 
 
 ## Variables of Worker Nodes
