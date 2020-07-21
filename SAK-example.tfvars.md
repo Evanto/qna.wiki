@@ -35,10 +35,9 @@ Use these variables to set up the type, number, and other parameters of your wor
 3. CPU - CPU-focused instances 
 4. GPU - GPU-focused instances
 
-All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to. More about AWS EC2 instance types. https://aws.amazon.com/ec2/instance-types/ 
+All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to.
 
-
-[hMore about AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/ )
+[See all AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/)
 
 |Name               	|Description
 |-----------------------|-------------------------------
