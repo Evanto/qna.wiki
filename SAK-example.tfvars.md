@@ -10,7 +10,7 @@ Set parameters your cluster will be created with.
 |Name               	|Description
 |-----------------------|-------------------------------
 |`aws_region`           | Name of your AWS region. Regions are physical locations where clusters of Amazon data centers are located. 
-|`aws_private` 	        | Deployment in private mode (true/false).
+|`aws_private` 	        | Deployment in either private (`true`) or public (`false`) mode.
 |`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called the Availability Zone. 
 |`cluster_name`   	| Unique name of your Kubernetes cluster. 
 |`environment`          | Environment name tag for convenient search and identification of objects across your clusters 
