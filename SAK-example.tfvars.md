@@ -22,10 +22,9 @@ Set parameters your cluster will be created with.
 |`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. Add as many administrators as you want by adding arrays.
 |`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Knife supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   
 |`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.
-|`github-auth`      | 
+|`github-auth`      | You can turn (`true`) on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`.
 |`jenkins_password`     | 
 |`grafana_password`     | 
-
 |`elasticDataSize`      | 
 |`jenkins_password`     | 
 |`grafana_password`     | 
