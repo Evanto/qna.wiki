@@ -23,9 +23,8 @@ Set parameters your cluster will be created with.
 |`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Knife supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   
 |`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.
 |`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide also `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. 
-|`jenkins_password`     | 
-|`grafana_password`     | 
-|`elasticDataSize`      | 
+|`  `     | 
+|`elasticDataSize`      | If you use Kibana, provide PersistentVolume capacity here.
 |`jenkins_password`     | 
 |`grafana_password`     | 
 
