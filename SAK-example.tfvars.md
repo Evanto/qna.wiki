@@ -24,7 +24,7 @@ Set parameters your cluster will be created with.
 |`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.
 |`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide also `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. 
 |`  `     | 
-|`elasticDataSize`      | If you use Kibana, provide PersistentVolume capacity here.
+|`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.
 |`jenkins_password`     | 
 |`grafana_password`     | 
 
