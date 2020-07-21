@@ -25,7 +25,7 @@ Set parameters your cluster will be created with.
 |`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide also `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. 
 |`  `     | 
 |`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.
-|`jenkins_password`     | 
+|`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. 
 |`grafana_password`     | 
 
 
