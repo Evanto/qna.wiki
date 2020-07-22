@@ -67,7 +67,9 @@ An installation script for Linux users is to be done. At the moment use official
 
 ## Usage
 
-* The high level step-by-step of using Swiss Army Kube is: 
+### High-level
+The high level step-by-step of using Swiss Army Kube is: 
+
 * Create an AWS account and user
 * Install prerequisites
 * Clone this repository
@@ -76,7 +78,7 @@ An installation script for Linux users is to be done. At the moment use official
 * Add modules that you need for your project 
 * Deploy and manage your cluster with Terraform commands
 
-In more detail: 
+###  Low-level
 
 Clone this repository. 
 
