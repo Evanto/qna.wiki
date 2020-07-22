@@ -73,10 +73,12 @@ The high level step-by-step of using Swiss Army Kube is:
 * Create an AWS account and user
 * Install prerequisites
 * Clone this repository
-* Rename an example project folder as you want 
+* Treat the example directory as your project template 
 * Configure your deployment in the example.tfvars file
 * Add modules that you need for your project 
 * Deploy and manage your cluster with Terraform commands
+* Deploy your app
+* Expose, scale, update & manage your app
 
 ###  Low-level
 
