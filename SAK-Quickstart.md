@@ -103,7 +103,7 @@ terraform apply "plan"
 - `mv example.tfvars terraform.tfvars`
 - Edit terraform.tfvars (for security reasons terraform.tfvars in .gitignore)
 
-### Teardown and cleanup
+#### Teardown and cleanup
 
 To destroy cluster: 
 ```  
