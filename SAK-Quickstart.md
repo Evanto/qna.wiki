@@ -35,7 +35,7 @@ Next, you'll have to install:
 * [Kubeflow CLI (kfctl)](https://www.kubeflow.org/docs/aws/deploy/install-kubeflow/)
 * [Jq](https://stedolan.github.io/jq/)
 
-### Installing prerequisites on Mac
+### Installing prerequisites on macOS
 
 #### Automatic installation
 
