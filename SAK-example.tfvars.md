@@ -52,7 +52,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 |`on_demand_common_desired_capacity` 	| How many nodes will get started 
 |`on_demand_common_instance_type`   	| Amazon EC2 instance types in order of priority
 |`on_demand_common_allocation_strategy`  | Allocation strategy that will define the number of different EC2 instance types in your cluster.  
-|`on_demand_common_base_capacity`        | Percent of instances of this type of nodes in a cluster 
+|`on_demand_common_base_capacity`        | Percent of EC2 instances of this type in a cluster. Controls how much of the initial cluster capacity is made up of this type of EC2 instances (in this case, Common instances). Set to 0 indicates that you prefer to launch them as a percentage of the total group capacity that is running at any given time.    
 |`on_demand_common_percentage_above_base_capacity `        	| 
 |`on_demand_common_asg_recreate_on_change`        	| Defaults to true. When true, recreates an ASD group if changes have been made. 
 
