@@ -36,10 +36,10 @@ Terraform TFVAR files to manage AWS Environments
 ## Variables of Worker Nodes
 
 Use these variables to set up the type, number, and other parameters of your worker nodes (EC2 instances). You can use the nodes of 4 types:
-1. Common - more expensive on-demand instances
-2. Spot - less expensive instances
-3. CPU - CPU-focused instances 
-4. GPU - GPU-focused instances
+1. Common - on-demand EC2 instances (more expensive)
+2. Spot - EC2 instances (less expensive)
+3. CPU - CPU-focused EC2 instances 
+4. GPU - GPU-focused EC2 instances
 
 All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to.
 
