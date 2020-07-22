@@ -1,13 +1,8 @@
 # example.tfvars
 
-To configure your deployment, set and edit variables that you need in the `example.tfvars` variables definitions file. The `example.tfvars` contains all the main variables that you might want to configure for your project in one place. It includes variables for all modules and makes it easy to set up your configuration quickly without having to work across several separate files. `Example.tfvars` uses the same basic syntax as Terraform language files but consists only of variable name assignments and comments. It describes how your project infrastructure will be deployed. 
+Terraform .tfvar files are used to manage AWS environments. They describe how your project infrastructure will be deployed. These variable definitions files use the same basic syntax as Terraform language files but consist only of variable name assignments and comments.
 
-Use the [example.tfvars](https://github.com/provectus/swiss-army-kube/blob/master/example/example.tfvars) file to configure your cluster with proper parameters before deployment. 
-
-Set parameters your cluster will be created with. 
-
-Terraform TFVAR files to manage AWS Environments 
-
+To configure your cluster with proper parameters before deployment, set variables for your project in the [example.tfvars](https://github.com/provectus/swiss-army-kube/blob/master/example/example.tfvars) file. It contains variables for all modules in one place, making it easy to set up your configuration quickly and without having to work across multiple separate files for each module.
 
 ## Variables
 
