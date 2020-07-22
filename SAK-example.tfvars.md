@@ -28,8 +28,8 @@ To configure your cluster with proper parameters before deployment, set variable
 |`grafana_password`     | If you use Grafana, provide a password here.  Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  
 
 
-## Variables of Worker Nodes
-
+## Variables of Worker Nodes (EC2 Instances)
+ 
 Use these variables to set up the type, number, and other parameters of your worker nodes (EC2 instances). You can use the nodes of 4 types:
 1. Common - on-demand EC2 instances (more expensive)
 2. Spot - EC2 instances (less expensive)
