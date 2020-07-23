@@ -17,7 +17,7 @@ To configure your cluster with proper parameters before deployment, set variable
 |`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically set up a DNS zone for your cluster.  
 |`domains`        	| Your domain name or an array of domain names with the first being the main Ingress FQDN (Fully Qualified Domain Name) to create Route53 hosting zone and Kubernetes Ingress. 
 |`config_path`        	| Unique path to the Kubernetes configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. 
-|`network`        	| Set a subnet your cluster will work in by providing a number that will be used as "x" in the 10.X.0.0/16 CIDR template. Normally the default is enough, but you can change it once you have complex installations that require other subnets.  
+|`network`        	| Set a subnet your cluster will work in by providing a number to be used "x" in the 10.X.0.0/16 CIDR template. Normally the default is enough, but you can change it once you have complex installations that require other subnets.  
 |`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. Add as many administrators as you want by adding arrays.
 |`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Knife supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   
 |`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.
@@ -25,7 +25,7 @@ To configure your cluster with proper parameters before deployment, set variable
 |`google-auth `     | Set to `true` and fill if the block below you want to use Ingress Google Auth. Defaults to `false`.
 |`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.
 |`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. 
-|`grafana_password`     | If you use Grafana, provide a password here.  Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  
+|`grafana_password`     | If you use Grafana, provide a password here. Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  
 
 
 ## Variables of Worker Nodes (EC2 Instances)
