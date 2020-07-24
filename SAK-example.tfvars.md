@@ -52,7 +52,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 |`on_demand_common_percentage_above_base_capacity `  | Controls the percentage of the add-on to the initial group that is made up of on-demand EC2 Instances versus the percentage that is made up of Spot Instances.|`0`
 |`on_demand_common_asg_recreate_on_change`        	| When true, recreates an ASG group if changes have been made. |`true`
 
-### Variables of Spot Instances
+### Variables of Spot EC2 Instances
 Spot instances have all the same variables as on-demand instances do, but have two more additional ones listed below. 
 
 |Name               	|Description                    |Default / Example
