@@ -22,8 +22,8 @@ To configure your cluster with proper parameters before deployment, set variable
 |`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Kube supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   |`1.15`
 |`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.|`youremail@domain.com`
 |`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide also `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. |`false`
-|`google-auth `     | Set to `true` and fill if the block below you want to use Ingress Google Auth.|false`
-|`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.|`30Gi``
+|`google-auth `     | Set to `true` and fill if the block below you want to use Ingress Google Auth.|`false`
+|`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.|`30Gi`
 |`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. |`password`
 |`grafana_password`     | If you use Grafana, provide a password here. Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  |`password`
 
