@@ -13,19 +13,19 @@ To configure your cluster with proper parameters before deployment, set variable
 |`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called the Availability Zone. | `"us-west-2b", "us-west-2a", "us-west-2c"`
 |`cluster_name`   	| Unique name of your Kubernetes cluster. | `swiss-army`
 |`environment`          | Environment name tag for convenient search and identification of objects across your clusters. | `dev`
-|`project`        	| Project name tag for convenient search and identification of objects across your clusters. |
+|`project`        	| Project name tag for convenient search and identification of objects across your clusters. |`EDUCATION`
 |`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically add NS and SOA records for your root domain. |`Z02149423PVQ0YMP19F13`
-|`domains`        	| Your domain name or an array of domain names with the first being the main Ingress FQDN (Fully Qualified Domain Name) to create Route53 hosting zone and Kubernetes Ingress.`EDUCATION` |
-|`config_path`        	| Unique path to the Kubernetes configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. |`swiss-army.edu.provectus.io`
-|`network`        	| Set a subnet your cluster will work in by providing a number to be used "x" in the 10.X.0.0/16 CIDR template. Normally the default is enough, but you can change it once you have complex installations that require other subnets.  |`kubeconfig_swiss-army`
-|`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. Add as many administrators as you want by adding arrays.|``
-|`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Kube supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   |`10`
-|`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.|
+|`domains`        	| Your domain name or an array of domain names with the first being the main Ingress FQDN (Fully Qualified Domain Name) to create Route53 hosting zone and Kubernetes Ingress. |`swiss-army.edu.provectus.io`
+|`config_path`        	| Unique path to the Kubernetes configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. |`kubeconfig_swiss-army`
+|`network`        	| Set a subnet your cluster will work in by providing a number to be used "x" in the 10.X.0.0/16 CIDR template. Normally the default is enough, but you can change it once you have complex installations that require other subnets.  |`10`
+|`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. Add as many administrators as you want by adding arrays.|`arn:aws:iam::245582572290:user/username`, `username`, `system:masters`
+|`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Kube supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   |`1.15`
+|`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.|`youremail@domain.com`
 |`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide also `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. 
-|`google-auth `     | Set to `true` and fill if the block below you want to use Ingress Google Auth. Defaults to `false`.|
-|`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.|
-|`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. |
-|`grafana_password`     | If you use Grafana, provide a password here. Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  |
+|`google-auth `     | Set to `true` and fill if the block below you want to use Ingress Google Auth.|`false`
+|`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.|`false`
+|`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. |`password`
+|`grafana_password`     | If you use Grafana, provide a password here. Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  |`password`
 
 
 ## Variables of Worker Nodes (EC2 Instances)
