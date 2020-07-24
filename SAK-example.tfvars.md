@@ -40,6 +40,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 
 [See all AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/)
 
+### Variables of On-Demand EC2 Instances
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
 |`on_demand_common_max_cluster_size` | Maximum number of nodes in a cluster |`5`
@@ -51,7 +52,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 |`on_demand_common_percentage_above_base_capacity `  | Controls the percentage of the add-on to the initial group that is made up of on-demand EC2 Instances versus the percentage that is made up of Spot Instances.|`0`
 |`on_demand_common_asg_recreate_on_change`        	| When true, recreates an ASG group if changes have been made. |`true`
 
-
+### Variables of Spot Instances
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
 |`spot_instance_pools` | Number of Spot pools per availability zone to allocate capacity. EC2 Auto Scaling selects the cheapest Spot pools and evenly allocates Spot capacity across the number of Spot pools that you specify. |`10`
