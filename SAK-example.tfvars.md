@@ -21,7 +21,7 @@ To configure your cluster with proper parameters before deployment, set variable
 |`admin_arns`        	| Provide AWS IAM credentials (`userarn`, `username`, `groups`) of administrators of your Kubernetes cluster. Add as many administrators as you want by adding arrays.|`arn:aws:iam::245582572290:user/username`, `username`, `system:masters`
 |`cluster_version`      | Provide a version of your EKS cluster. Swiss Army Kube supports EKS versions 1.14, 1.15, and 1.16. Deployments with Kubeflow requires EKS 1.15.   |`1.15`
 |`cert_manager_email`    | Provide an email to let the cert-manager of your Kubernetes cluster sign up for free [Let’s Encrypt](https://letsencrypt.org/) certificates.|`youremail@domain.com`
-|`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide also `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. |`false`
+|`github-auth`      | You can turn on Ingress Github Oauth 2 authorization to limit who can access your private services and validate users via Github. Defaults to `false`. If `true`, provide `github-client-id`, `github-client-secret`, `cookie-secret`, `github-org`. |`false`
 |`google-auth `     | Set to `true` and fill if the block below you want to use Ingress Google Auth.|`false`
 |`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.|`30Gi`
 |`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. |`password`
