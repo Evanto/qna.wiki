@@ -6,7 +6,7 @@ To configure your cluster with proper parameters before deployment, set variable
 
 ## Variables
 
-|Name               	|Description                    |Default
+|Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
 |`aws_region`           | Name of your AWS region. Regions are physical locations where clusters of Amazon data centers are located. |`us-west-2`
 |`aws_private` 	        | Deployment in either private (`true`) or public (`false`) mode.|`false`
