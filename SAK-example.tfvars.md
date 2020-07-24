@@ -25,7 +25,7 @@ To configure your cluster with proper parameters before deployment, set variable
 |`google-auth `     | Set to `true` and fill if the block below if you want to use Ingress Google Auth.|`false`
 |`elasticDataSize`      | If you use Kibana, provide PersistentVolume storage capacity here.|`30Gi`
 |`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. |`password`
-|`grafana_password`     | If you use Grafana, provide a password here. Uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`) to enable Google Auth for Grafana.  |`password`
+|`grafana_password`     | If you use Grafana, provide a password here. To enable Google Auth for Grafana, uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`).  |`password`
 
 
 ## Variables of Worker Nodes (EC2 Instances)
