@@ -53,6 +53,8 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 |`on_demand_common_asg_recreate_on_change`        	| When true, recreates an ASG group if changes have been made. |`true`
 
 ### Variables of Spot Instances
+Spot instances have all the same variables as on-demand instances do, but have two more additional ones listed below. 
+
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
 |`spot_instance_pools` | Number of Spot pools per availability zone to allocate capacity. EC2 Auto Scaling selects the cheapest Spot pools and evenly allocates Spot capacity across the number of Spot pools that you specify. |`10`
