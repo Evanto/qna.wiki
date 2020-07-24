@@ -54,7 +54,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
-|`spot_instance_pools` |   |`10`
-|`spot_max_price` |   |` `
+|`spot_instance_pools` | Number of Spot pools per availability zone to allocate capacity. EC2 Auto Scaling selects the cheapest Spot pools and evenly allocates Spot capacity across the number of Spot pools that you specify. |`10`
+|`spot_max_price` | Maximum price per unit hour that the user is willing to pay for the Spot instances. Default: an empty string which means the on-demand price. |` `
 
 
