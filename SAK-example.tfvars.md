@@ -40,7 +40,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 
 [See all AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/)
 
-|Name               	|Description                    |Default / Exxample
+|Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
 |`on_demand_common_max_cluster_size` | Maximum number of nodes in a cluster |`5`
 |`on_demand_common_min_cluster_size ` 	| Minimum number of nodes in a cluster |`1`
@@ -50,5 +50,11 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 |`on_demand_common_base_capacity`        | Percent of EC2 instances of this type in a cluster. Controls how much of the initial cluster capacity is made up of Common on-demand EC2 instances. Set to 0 indicates that you prefer to launch them as a percentage of the total group capacity that is running at any given time.    |`0`
 |`on_demand_common_percentage_above_base_capacity `  | Controls the percentage of the add-on to the initial group that is made up of on-demand EC2 Instances versus the percentage that is made up of Spot Instances.|`0`
 |`on_demand_common_asg_recreate_on_change`        	| Defaults to true. When true, recreates an ASG group if changes have been made. |`true`
+
+
+|Name               	|Description                    |Default / Example
+|-----------------------|-------------------------------|-------------------------------
+|`spot_instance_pools` |   |`10`
+|`spot_max_price` |   |` `
 
 
