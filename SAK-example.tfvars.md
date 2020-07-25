@@ -3,6 +3,7 @@
 Table of contents
 
 - [Variables](#Variables)
+- [Variables of Worker Nodes](#nodevars)
 - [Variables of On-Demand Instances](#ondemvars)
 - [Variables of Spot Instances](#spotvars)
 
@@ -34,7 +35,7 @@ To configure your cluster with proper parameters before deployment, set variable
 |`jenkins_password`     | If you use Jenkins, provide a password here. Uncomment properties below to attach S3 read-only policy for Jenkins IAM roles or add needed policies. |`password`
 |`grafana_password`     | If you use Grafana, provide a password here. To enable Google Auth for Grafana, uncomment and fill the block below (`grafana_google_auth`, `grafana_client_id`, `grafana_client_secret`, `grafana_allowed_domains`).  |`password`
 
-
+<a name="nodevars"></a>
 ## Variables of Worker Nodes (EC2 Instances)
  
 Use this block of variables to set up the type, number, and other parameters of your EC2 instances for the following node types:
@@ -57,7 +58,7 @@ We recommend, that at least 30% of your cluster consist of on-demand instances a
 
 **Spot Instances** 
 
-Spot instances are spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in an EKS cluster, the more risk for your cluster to suddenly become unavailable.  
+Spot instances are a spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in an EKS cluster, the more risk for your cluster to suddenly become unavailable.  
 
 **CPU Instances**
 
@@ -88,6 +89,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 |`on_demand_common_percentage_above_base_capacity `  | Controls the percentage of the add-on to the initial group that is made up of on-demand EC2 Instances versus the percentage that is made up of Spot Instances.|`0`
 |`on_demand_common_asg_recreate_on_change`        	| When true, recreates an ASG group if changes have been made. |`true`
 
+<a name="spotvars"></a>
 ### Variables of Spot EC2 Instances
 Spot instances have all the same variables as on-demand instances do, but have two more additional ones listed below. 
 
