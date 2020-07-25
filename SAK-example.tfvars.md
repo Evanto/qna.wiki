@@ -11,7 +11,7 @@ To configure your cluster with proper parameters before deployment, set variable
 |`aws_region`           | Name of your AWS region. Regions are physical locations where clusters of Amazon data centers are located. |`us-west-2`
 |`aws_private` 	        | Deployment in either private (`true`) or public (`false`) mode.|`false`
 |`availability_zones` 	| Unique name of AWS cluster or several clusters. Each group of logical AWS data centers is called Availability Zone. | `"us-west-2b", "us-west-2a", "us-west-2c"`
-|`cluster_name`   	| Unique name of your Kubernetes cluster. | `clustername`
+|`cluster_name`   	| Unique name of your Kubernetes cluster. | `yourclustername`
 |`environment`          | Environment name tag for convenient search and identification of objects across your clusters. | `dev`
 |`project`        	| Project name tag for convenient search and identification of objects across your clusters. |`yourprojectname`
 |`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically add NS and SOA records to the root domain.|`Z02149423PVQ0YMP19F13`
