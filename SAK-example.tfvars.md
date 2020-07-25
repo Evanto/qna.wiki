@@ -14,7 +14,8 @@ To configure your cluster with proper parameters before deployment, set variable
 |`cluster_name`   	| Unique name of your Kubernetes cluster. | `clustername`
 |`environment`          | Environment name tag for convenient search and identification of objects across your clusters. | `dev`
 |`project`        	| Project name tag for convenient search and identification of objects across your clusters. |`yourprojectname`
-|`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically add NS and SOA records for your root domain. |`Z02149423PVQ0YMP19F13`
+|`mainzoneid`        	| Main Route 53 domain zone ID to let Terraform automatically add NS and SOA records to the root domain.
+|`Z02149423PVQ0YMP19F13`
 |`domains`        	| Your domain name or an array of domain names with the first being the main Ingress FQDN (Fully Qualified Domain Name) to create Route53 hosting zone and Kubernetes Ingress. |`swiss-army.edu.provectus.io`
 |`config_path`        	| Unique path to the Kubernetes configuration file for working with your EKS clusters. The configuration file is located in the `swiss-army-kube/example` directory. |`kubeconfig_projectname`
 |`network`        	| Set a subnet your cluster will work in by providing a number to be as used "x" in the 10.X.0.0/16 CIDR template. Normally the default is enough, but you can change it once you have complex installations that require other subnets.  |`10`
