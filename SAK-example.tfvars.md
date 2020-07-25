@@ -39,7 +39,7 @@ Use these variables to set up the type, number, and other parameters of your EC2
 
 **On-Demand (Common) Instances**
 
-With On-Demand instances, you pay for instances that you launch per second, on a fixed-price basis. 
+With On-Demand instances, you pay for instances that you launch per hour or second, on a fixed-price basis. 
 Unlike Spots, on-demand instances are stable and won't disappear out of the blue. 
 We recommend, that at least 30% of your cluster consist of on-demand instances as the best practice. 
 
