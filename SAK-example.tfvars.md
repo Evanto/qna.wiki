@@ -56,7 +56,7 @@ Spot instances are spare capacity that AWS sells at up to 90% discount. Using th
 
 All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to.
 
-[Check all AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/)
+[Check all Amazon EC2 Instance Types.](https://aws.amazon.com/ec2/instance-types/)
 
 ### Variables of On-Demand EC2 Instances
 |Name               	|Description                    |Default / Example
