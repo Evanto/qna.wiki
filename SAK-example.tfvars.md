@@ -30,7 +30,8 @@ To configure your cluster with proper parameters before deployment, set variable
 
 ## Variables of Worker Nodes (EC2 Instances)
  
-Use these variables to set up the type, number, and other parameters of your EC2 instances. You can customize nodes of 4 types:
+Use this block of variables to set up the type, number, and other parameters of your EC2 instances for the following node types:
+
 1. Common - On-Demand EC2 instances (more expensive)
 2. Spot - EC2 instances (less expensive)
 3. CPU - CPU-focused EC2 instances 
