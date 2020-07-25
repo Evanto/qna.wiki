@@ -38,16 +38,22 @@ Use these variables to set up the type, number, and other parameters of your EC2
 
 
 **On-Demand (Common) Instances**
+With on-demand instances, you pay for instances that you launch per second, on a fixed-price basis. 
+Unlike Spots, on-demand instances are stable and won't disappear out of the blue. 
+We recommend, that at least 30% of your cluster consist of on-demand instances as the best practice. 
+
+[On-Demand Instances - Amazon Documentation.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)
+[Check EC2 On-Demand Pricing.](https://aws.amazon.com/ec2/pricing/on-demand/)
 
 **Spot Instances** 
 
 Spot instances are spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in an EKS cluster, the more risk for your cluster to suddenly become unavailable.  
 
-We recommend, that at least 30% of your cluster should consist of on-demand instances as the best practice. 
+
 
 All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to.
 
-[See all AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/)
+[Check all AWS EC2 instance types.](https://aws.amazon.com/ec2/instance-types/)
 
 ### Variables of On-Demand EC2 Instances
 |Name               	|Description                    |Default / Example
