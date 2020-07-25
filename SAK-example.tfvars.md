@@ -1,6 +1,6 @@
 # example.tfvars
 
-Table of contents
+Contents
 
 - [Variables](#Variables)
 - [Variables of Worker Nodes](#nodevars)
