@@ -31,7 +31,7 @@ To configure your cluster with proper parameters before deployment, set variable
 ## Variables of Worker Nodes (EC2 Instances)
  
 Use these variables to set up the type, number, and other parameters of your EC2 instances. You can customize nodes of 4 types:
-1. Common - on-demand EC2 instances (more expensive)
+1. Common - On-Demand EC2 instances (more expensive)
 2. Spot - EC2 instances (less expensive)
 3. CPU - CPU-focused EC2 instances 
 4. GPU - GPU-focused EC2 instances
@@ -39,7 +39,7 @@ Use these variables to set up the type, number, and other parameters of your EC2
 
 **On-Demand (Common) Instances**
 
-With on-demand instances, you pay for instances that you launch per second, on a fixed-price basis. 
+With On-Demand instances, you pay for instances that you launch per second, on a fixed-price basis. 
 Unlike Spots, on-demand instances are stable and won't disappear out of the blue. 
 We recommend, that at least 30% of your cluster consist of on-demand instances as the best practice. 
 
