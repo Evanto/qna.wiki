@@ -3,7 +3,7 @@
 Table of contents
 
 - [Variables](#Variables)
-- [Variables of Worker Nodes (EC2 Instances)](#Variables of Worker Nodes (EC2 Instances))
+- [Variables of Worker Nodes (EC2 Instances)](###Variables of Worker Nodes (EC2 Instances))
 - [Variables of Spot EC2 Instances](#Variables of Spot EC2 Instances)
 
 
