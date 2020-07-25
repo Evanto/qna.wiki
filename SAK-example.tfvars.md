@@ -36,10 +36,11 @@ Use these variables to set up the type, number, and other parameters of your EC2
 3. CPU - CPU-focused EC2 instances 
 4. GPU - GPU-focused EC2 instances
 
-### On-Demand (Common) Instances
+
+<em>On-Demand (Common) Instances</em> 
 
 
-### Spot Instances
+<em>Spot Instances</em> 
 
 Spot instances are spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in a EKS cluster, the more risk for your cluster to suddenly become unavailable.  
 
