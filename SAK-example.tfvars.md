@@ -3,8 +3,8 @@
 Table of contents
 
 - [Variables](#Variables)
-- [Variables of Worker Nodes (EC2 Instances)](###Variables of Worker Nodes (EC2 Instances))
-- [Variables of Spot EC2 Instances](#Variables of Spot EC2 Instances)
+- [Variables of On-Demand Instances](#ondemvars)
+- [Variables of Spot Instances](#spotvars)
 
 
 Terraform's `.tfvars` files are used to manage AWS environments. These variable definitions files use the same basic syntax as Terraform language files but consist only of variable name assignments and comments.
@@ -75,6 +75,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 
 [Check all Amazon EC2 Instance Types.](https://aws.amazon.com/ec2/instance-types/)
 
+<a name="ondemvars"></a>
 ### Variables of On-Demand EC2 Instances
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
