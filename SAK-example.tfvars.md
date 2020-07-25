@@ -33,7 +33,7 @@ To configure your cluster with proper parameters before deployment, set variable
 Use this block of variables to set up the type, number, and other parameters of your EC2 instances for the following node types:
 
 1. Common - On-Demand EC2 instances (stable, more expensive)
-2. Spot - EC2 instances (unstable, less expensive)
+2. Spot - Spot EC2 instances (unstable, less expensive)
 3. CPU - CPU-focused EC2 instances 
 4. GPU - GPU-focused EC2 instances
 
