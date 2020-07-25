@@ -1,5 +1,12 @@
 # example.tfvars
 
+Table of contents
+
+- [Variables](#Variables)
+- [Variables of Worker Nodes (EC2 Instances)](#Variables of Worker Nodes (EC2 Instances))
+- [Variables of Spot EC2 Instances](#Variables of Spot EC2 Instances)
+
+
 Terraform's `.tfvars` files are used to manage AWS environments. These variable definitions files use the same basic syntax as Terraform language files but consist only of variable name assignments and comments.
 
 To configure your cluster with proper parameters before deployment, set variables for your project in the [example.tfvars](https://github.com/provectus/swiss-army-kube/blob/master/example/example.tfvars) file. It contains variables for all modules in one place, making it easy to set up your configuration quickly and without having to work across multiple separate files for each module.
