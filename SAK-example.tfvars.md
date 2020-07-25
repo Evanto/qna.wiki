@@ -41,7 +41,9 @@ Use these variables to set up the type, number, and other parameters of your EC2
 
 **Spot Instances** 
 
-Spot instances are spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in a EKS cluster, the more risk for your cluster to suddenly become unavailable.  
+Spot instances are spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in an EKS cluster, the more risk for your cluster to suddenly become unavailable.  
+
+We recommend, that at least 30% of your cluster should consist of on-demand instances as the best practice. 
 
 All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to.
 
