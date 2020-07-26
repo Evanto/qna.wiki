@@ -105,8 +105,22 @@ terraform plan -var-file=example.tfvars -out plan
 terraform apply "plan"
 ```  
  
-- `mv example.tfvars terraform.tfvars`
-- Edit terraform.tfvars (for security reasons terraform.tfvars in .gitignore)
+The `` command tells Terraform to use the `example.tfvars` file to source variables from. If you want Terraform to use the proper file automatically, you need the following steps before running these 3 commands. 
+
+Rename `example.tfvars` to `terraform.tfvars` 
+
+```mv example.tfvars terraform.tfvars```
+
+Edit `terraform.tfvars` to set your deployment configuration. 
+Run 3 Terraform commands, where the 2nd one is changed: 
+
+``` 
+terraform init
+terraform plan -out plan
+terraform apply "plan"
+```  
+ 
+(for security reasons terraform.tfvars in .gitignore)
 
 #### Teardown and cleanup
 
