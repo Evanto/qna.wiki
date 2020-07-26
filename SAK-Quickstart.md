@@ -35,14 +35,17 @@ Next, you'll have to install:
 * [Kubeflow CLI (kfctl)](https://www.kubeflow.org/docs/aws/deploy/install-kubeflow/)
 * [Jq](https://stedolan.github.io/jq/)
 
-### Installing prerequisites on macOS
+### Installing Prerequisites on MacOS
 
 #### Automatic installation
 
-The [prerequisites_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/prerequisites_install.sh) script installs all required prerequisites automatically.
+This repository includes the [prerequisites_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/prerequisites_install.sh) script that will automatically install all the required prerequisites on your system if you're a MacOS user with this single command:  
+
 ``` 
 bash swiss-army-kube/prerequisites_install.sh
 ```  
+There is no version of this script for users of other operating systems yet. In this case, please check the links of each prerequisite and install everything by yourself following instructions.
+
 #### Manual installation
 
 Alternatively, you can install the prerequisites manually one by one using Homebrew Cask.
