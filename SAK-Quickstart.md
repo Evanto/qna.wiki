@@ -71,8 +71,8 @@ An installation script for Linux users is to be done. At the moment use official
 The high level step-by-step of using Swiss Army Kube is: 
 
 * Create an AWS account and user
-* Install prerequisites
 * Clone this repository
+* Install prerequisites with a script or manually
 * Treat the example directory as your project template 
 * Configure your deployment in the example.tfvars file
 * Add modules that you need for your project 
