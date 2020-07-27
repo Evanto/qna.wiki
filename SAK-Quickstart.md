@@ -70,7 +70,7 @@ An installation script for Linux users is to be done. At the moment use official
 
 ## Usage
 
-### High-level
+### Overview
 The high level step-by-step of using Swiss Army Kube is: 
 
 * Create an AWS account and user
@@ -83,7 +83,7 @@ The high level step-by-step of using Swiss Army Kube is:
 * Deploy your app
 * Expose, scale, update & manage your app
 
-###  Low-level
+### Quickstart
 
 Clone this repository. 
 
