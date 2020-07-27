@@ -85,19 +85,21 @@ The high level step-by-step of using Swiss Army Kube is:
 
 ### Quickstart
 
-Clone this repository. 
+1. Clone this repository (if you haven't done it yet). 
 
 ``` 
 git clone https://github.com/provectus/swiss-army-kube.git
 ``` 
-Go to the example directory. 
+2. Go to the example directory. 
 
 ``` 
 cd swiss-army-kube/example
 ```  
 The example directory contains the project structure. You can use it as is or rename it to your project/environment name for convenience. 
 
-Deploy your infrastructure in Amazon with Terraform commands: 
+3. Change variable in `example.tfvars` as you need.
+
+4. Deploy your infrastructure in Amazon with Terraform commands: 
 
 ``` 
 terraform init
