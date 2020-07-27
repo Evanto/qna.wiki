@@ -104,16 +104,18 @@ terraform init
 terraform plan -var-file=example.tfvars -out plan
 terraform apply "plan"
 ```  
+The `terraform plan -var-file=example.tfvars -out plan` command tells Terraform to use the `example.tfvars` file to source variables. 
+
 #### Making Terraform Automatically Recognize the Variables Definition File (Optional)
  
-The `terraform plan -var-file=example.tfvars -out plan` command tells Terraform to use the `example.tfvars` file to source variables from. If you want Terraform to use the proper file automatically, you need the following steps before running these 3 commands. 
+If you want Terraform to start recognizing and using the proper variables definition file automatically, rename the variables definition file to `terraform.tfvars` and each time you use the terraform plan command, run it as `terraform plan -out plan`. 
 
-Rename `example.tfvars` to `terraform.tfvars` 
+Rename the `example.tfvars` file to `terraform.tfvars` 
 
 ```mv example.tfvars terraform.tfvars```
 
 Edit `terraform.tfvars` to set your deployment configuration. 
-Run 3 Terraform commands, where the 2nd one is changed: 
+Run 3 Terraform commands, where the changed 2nd one: 
 
 ``` 
 terraform init
