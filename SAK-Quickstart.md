@@ -135,17 +135,17 @@ terraform destroy -var-file=example.tfvars
 
 The Swiss Army Kube repository has three main directories that provide a minimal set of resources allowing to comfortably start the development of a new IaC project: 
 
-`charts` - Local Helm repository for charts that could not be retrieved from public repositories.
-`example` - Example project, include some modules and variables to deploy AWS EKS and install charts. Use as a template.
-`modules` - Terraform modules.
+* `charts` - Local Helm repository for charts that could not be retrieved from public repositories.
+* `example` - Example project, include some modules and variables to deploy AWS EKS and install charts. Use as a template.
+* `modules` - Terraform modules.
 
 The `example` directory contains a set of `.tf` files 
 
-`main.tf` - data from modules
-`modules.tf` - a list of modules and their redefined values
-`providers.tf` - list of providers and their values
-`variables.tf` - definition of variables used in modules and their default values
-`example.tfvars` (which you can rename into `terraform.tfvars` for convenoence) - list of values for variables. Customize it for your project data!
+* `main.tf` - data from modules
+* `modules.tf` - a list of modules and their redefined values
+* `providers.tf` - list of providers and their values
+* `variables.tf` - definition of variables used in modules and their default values
+* `example.tfvars` (which you can rename into `terraform.tfvars` for convenoence) - list of values for variables. Customize it for your project data!
 
 
 ## Troubleshooting
