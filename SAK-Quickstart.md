@@ -120,7 +120,7 @@ By default, Terraform tries to find your variables in the file named `terraform.
 
 #### Teardown and cleanup
 
-To destroy cluster: 
+To destroy your EKS cluster: 
 ```  
 terraform destroy -var-file=example.tfvars
 ```  
