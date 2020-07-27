@@ -85,22 +85,22 @@ The high level step-by-step of using Swiss Army Kube is:
 
 ### Quickstart
 
-*1. Clone this repository (if you haven't done it yet).* 
+**1. Clone this repository (if you haven't done it yet).** 
 
 ``` 
 git clone https://github.com/provectus/swiss-army-kube.git
 ``` 
-*2. Go to the example directory.* 
+**2. Go to the example directory.**
 
 ``` 
 cd swiss-army-kube/example
 ```  
 The `example` directory contains the project structure. You can use it as is or rename it to your project/environment name for convenience. 
 
-*3. Change variables in `example.tfvars` as you need.*
+**3. Change variables in `example.tfvars` as you need.**
 Check the [example.tfvars](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) documentation to learn more about the file.
 
-4. Deploy your infrastructure in Amazon with Terraform commands: 
+**4. Deploy your infrastructure in Amazon with Terraform commands: **
 
 ``` 
 terraform init
@@ -111,9 +111,9 @@ terraform apply "plan"
 * `terraform plan` generates and shows an execution plan
 * `terraform apply` builds infrastructure or applies changes to it 
 
-Check [Terraform CLI Commands](https://www.terraform.io/docs/commands/index.html) for more info.
-
 The `terraform plan -var-file=example.tfvars -out plan` command tells Terraform to use the `example.tfvars` file to source variables. 
+
+Check [Terraform CLI Commands](https://www.terraform.io/docs/commands/index.html) for more info.
 
 #### Making Terraform Automatically Recognize the Variables Definition File (Optional)
 
