@@ -95,7 +95,7 @@ Go to the example directory.
 ``` 
 cd swiss-army-kube/example
 ```  
-The example directory contains the project structure. You can use it as is or rename it to your environment name for convenience. 
+The example directory contains the project structure. You can use it as is or rename it to your project/environment name for convenience. 
 
 Deploy your infrastructure in Amazon with Terraform commands: 
 
