@@ -116,9 +116,7 @@ The `terraform plan -var-file=example.tfvars -out plan` command tells Terraform 
 
 By default, Terraform tries to find your variables in the file named `terraform.tfvars`. However, in the Swiss Army Kube repository, you  have the `example.tfvars` file instead (because for security reasons, terraform.tfvars` is in `.gitignore`). That's why in the previous step, we explicitly pointed Terraform what file to use with the `-var-file=example.tfvars` part of the `terraform plan -var-file=example.tfvars -out plan` command. If you want Terraform to start recognizing and using the proper variables file automatically, do the steps below.  
 
-1. Rename the `example.tfvars` file to `terraform.tfvars` 
-
-```mv example.tfvars terraform.tfvars```
+1. Run `mv example.tfvars terraform.tfvars` to rename the `example.tfvars` file to `terraform.tfvars` 
 
 2. Each time you edit `terraform.tfvars` to set your deployment configuration, run `terraform plan -out plan` to apply it instead of `terraform plan -var-file=example.tfvars -out plan`.  
 
