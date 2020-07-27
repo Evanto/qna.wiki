@@ -5,9 +5,9 @@
 - [Introduction](#introduction)
 - [Features](#features)
 - [Prerequisites](#prerequisites)
-- [Usage](#Usage)
-- [Configuration](#configuration)
-
+- [Usage](#usage)
+- [Repository Structure](#repository_structure)
+- [Troubleshooting](#troubleshooting)
 
 ## Introduction
 
