@@ -44,7 +44,7 @@ For **MacOS** users this repository has the [prerequisites_install.sh](https://g
 ``` 
 bash swiss-army-kube/prerequisites_install.sh
 ```  
-There is no version of this script for users of other operating systems yet. Non-Mac users should check the links of each prerequisite and install everything manually following instructions.
+There is no version of this script for users of other operating systems yet. Non-Mac users should check the link of each prerequisite and install everything manually following instructions.
 
 #### Manual installation
 
