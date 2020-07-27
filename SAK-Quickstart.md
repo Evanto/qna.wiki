@@ -37,7 +37,7 @@ Next, you'll have to install:
 
 ### Installing Prerequisites on MacOS
 
-#### Automatic installation
+#### Automatic installation on MacOS
 
 For **MacOS** users this repository has the [prerequisites_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/prerequisites_install.sh) script that will automatically install all the required prerequisites. Clone the repo and run the script:   
 
@@ -46,7 +46,7 @@ bash swiss-army-kube/prerequisites_install.sh
 ```  
 There is no version of this script for users of other operating systems yet. Non-Mac users should check the link of each prerequisite and install everything manually following instructions.
 
-#### Manual installation
+#### Manual installation on MacOS
 
 Alternatively, you can install the prerequisites manually one by one using Homebrew Cask.
 
