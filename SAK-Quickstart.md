@@ -131,7 +131,35 @@ To destroy your EKS cluster:
 terraform destroy -var-file=example.tfvars
 ```  
 
-## Configuration
+## Repository Structure
+
+The Swiss Army Kube repository has three main directories that provide a minimal set of resources allowing to comfortably start the development of a new IaC project: 
+
+`charts` - Local Helm repository for charts that could not be retrieved from public repositories.
+`example` - Example project, include some modules and variables to deploy AWS EKS and install charts. Use as a template.
+`modules` - Terraform modules.
+
+The `example` directory contains a set of `.tf` files 
+
+`main.tf` - data from modules
+`modules.tf` - a list of modules and their redefined values
+`providers.tf` - list of providers and their values
+`variables.tf` - definition of variables used in modules and their default values
+`example.tfvars` (which you can rename into `terraform.tfvars` for convenoence) - list of values for variables. Customize it for your project data!
 
 
-## Useful links
+## Troubleshooting
+
+To enable terraform logs verbose
+``` export TF_LOG=trace```
+
+To remove corrupt state:
+```terraform state rm module.loki.helm_release.loki-stack```
+
+To refresh tfstate:
+```terraform refresh -var-file example.tfvars```
+
+To recreate resources:
+```terraform taint module.system.null_resource.helm_init```
+
+If `terraform destroy` command fails, run `destroy_fix.sh` and try `terraform destroy` again. After successful destroy process go to AWS console and delete argo-artifacts S3 bucket (if needed), also delete Route53 resources remaining from your deployment.
