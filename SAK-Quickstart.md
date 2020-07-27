@@ -108,7 +108,7 @@ terraform apply "plan"
 * `terraform plan` generates and shows an execution plan
 * `terraform apply` builds infrastructure or applies changes to it 
 
-More about Terraform commands: [Terraform CLI Commands](https://www.terraform.io/docs/commands/index.html).
+Check [Terraform CLI Commands](https://www.terraform.io/docs/commands/index.html) for more info.
 
 The `terraform plan -var-file=example.tfvars -out plan` command tells Terraform to use the `example.tfvars` file to source variables. 
 
