@@ -142,6 +142,8 @@ To destroy your EKS cluster with a script ignoring objects that can't be destroy
 
 ```bash swiss-army-kube/example/destroy.sh```
 
+It will ignore Route 53 zone, After running the script, destroy these objects manually one by one.
+
 ## Repository Structure
 
 The Swiss Army Kube repository has three main directories that provide a minimal set of resources allowing to comfortably start the development of a new IaC project: 
