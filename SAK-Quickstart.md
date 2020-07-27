@@ -131,8 +131,11 @@ By default, Terraform tries to find your variables in the file named `terraform.
 
 To destroy your EKS cluster: 
   
-terraform destroy -var-file=example.tfvars
+```terraform destroy -var-file=example.tfvars```
 
+To destroy any module: remove it `modules.tf` and run:
+
+```terraform plan -out plan && terraform apply plan```
 
 ## Repository Structure
 
