@@ -95,12 +95,14 @@ git clone https://github.com/provectus/swiss-army-kube.git
 ``` 
 cd swiss-army-kube/example
 ```  
-The `example` directory contains the project structure. You can use it as is or rename it to your project/environment name for convenience. 
+The `example` directory contains the project structure. 
+
+You can use it as is or rename it to your project/environment name for convenience. 
 
 **3. Change variables in `example.tfvars` as you need.**
 Check the [example.tfvars](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) documentation to learn more about the file.
 
-**4. Deploy your infrastructure in Amazon with Terraform commands: **
+**4. Deploy your infrastructure in Amazon with Terraform commands.**
 
 ``` 
 terraform init
