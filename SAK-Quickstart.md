@@ -142,7 +142,7 @@ To destroy your EKS cluster with a script ignoring objects that can't be destroy
 
 ```bash swiss-army-kube/example/destroy.sh```
 
-It will ignore Route 53 zone, After running the script, destroy these objects manually one by one.
+It will ignore Route 53 zone, Amazon RDS for Kubeflow. After running the script, destroy these objects manually one by one.
 
 ## Repository Structure
 
