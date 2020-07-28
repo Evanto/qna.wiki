@@ -1,4 +1,5 @@
 SAK is an open-source IaC solution to deploy your custom EKS cluster on Amazon. 
+SAK allows to easily configure and deploy your infrastructure on AWS. Stay focused on your project instead of the nitty-gritty of infrastructure deployment.  
 
 
 * Configure your EKS Cluster in minutes in a single config file and run on your AWS account. 
