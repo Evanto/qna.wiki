@@ -20,7 +20,7 @@ What ASGs do:
 * scale infrastructure up and down
 * automatically launch and terminate instances to meet your desired capacity
 * support multiple purchase options and instance configurations
-* one ASG can combine multiple purchase options and instance types
+* one ASG can combine multiple purchase options and instance types across several availability zones
 
 So in an ASG group you have: 
 
