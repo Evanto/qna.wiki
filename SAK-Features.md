@@ -11,3 +11,5 @@ SAK is an open-source IaC solution to deploy your custom EKS cluster on Amazon.
  
  
 
+В основном на амазон выкатывают прод версии, дев, тест или какие? 
+ 
