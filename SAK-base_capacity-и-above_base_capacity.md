@@ -1,3 +1,5 @@
+# base_capacity vs above_base_capacity
+
 `On_demand_base_capacity` - is a minimum number of on-demand instances in a cluster. (set in numbers)
 
 `On_demand_percentage_above_base_capacity` - is a percent of on-demand instances to use in a cluster after the on-demand base capacity has been met (was reached). (set in percent). When 0, it’s automatically reached.
