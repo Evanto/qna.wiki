@@ -24,9 +24,9 @@ above_base_capacity = 10
 
 ASG group capacity parameters: 
 
-* Minimum number of instances that can be in an ASG (in an EKS cluster)
-* Maximum number of instances that can be in an ASG (in an EKS cluster)
-* Your desired capacity
+* Minimum number of instances that can be in an ASG (in an EKS cluster) (necessary)
+* Maximum number of instances that can be in an ASG (in an EKS cluster) (necessary)
+* Your desired capacity (optional)
 * On-demand base capacity (how much on-demand instances)
 * On-demand above base capacity 
 
@@ -36,6 +36,8 @@ ASG group capacity parameters:
 [Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)
 
 [YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
+
+[Setting Capacity Limits for Your Auto Scaling Group](https://docs.aws.amazon.com/autoscaling/ec2/userguide/asg-capacity-limits.html)
 
 # How ASG (Auto Scaling Groups) Work
 
