@@ -9,6 +9,7 @@
 I you set like this: 
 
 `base_capacity = 5`
+
 `above_base_capacity = 10`
 
 
