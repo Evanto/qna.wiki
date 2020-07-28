@@ -97,9 +97,11 @@ cd swiss-army-kube/example
 ```  
 The `example` directory contains the project structure. You can use it as is or rename it to your project/environment name for convenience. 
 
-**3. Change variables in `example.tfvars` as you need.**
+**3. *Configure your EKS cluster.*
 
-Check the [example.tfvars](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) documentation to learn more about the file.
+Edit the `example.tfvars` to change variables as you need for your project.
+
+Check the [example.tfvars](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) documentation to learn more.
 
 **4. Deploy your pre-configured EKS cluster on Amazon with Terraform commands.**
 
