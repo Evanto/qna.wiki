@@ -22,7 +22,7 @@ above_base_capacity = 10
 * The operator node is always on-demand by default. 
 
 
-So in an ASG group you have: 
+ASG group capacity parameters: 
 
 * Minimum number of instances that can be in an ASG (in an EKS cluster)
 * Maximum number of instances that can be in an ASG (in an EKS cluster)
