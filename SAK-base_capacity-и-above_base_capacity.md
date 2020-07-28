@@ -36,6 +36,7 @@ above_base_capacity = 10
 
 ### Links: 
 **[Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)**
+
 **[Cortex - Spot Instances Configuration Example](https://docs.cortex.dev/cluster-management/spot-instances#example-spot-configuration)**
 
 [YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
