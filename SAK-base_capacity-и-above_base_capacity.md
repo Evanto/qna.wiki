@@ -6,11 +6,20 @@
 
 ## Example: 
 
-I you set like this: 
+I you set: 
 
-`base_capacity = 5`
+```
+base_capacity = 5
+above_base_capacity = 10
+```
 
-`above_base_capacity = 10`
+**Then:**
+
+* 5 is a number to aim for at the moment of cluster launch. Once it is launched, above_base_capacity dictates your desired percent of on-demand instances in a cluster that you want to maintain. 
+
+* This means that after base_capacity is reached (you have 5 Commons in a cluster), 10% of instances will be on-demand and 99% will be spot. 
+
+* The operator node is always on-demand by default. 
 
 
 ### Links: 
