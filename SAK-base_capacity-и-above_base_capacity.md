@@ -35,7 +35,8 @@ above_base_capacity = 10
 *Desired Capacity* [optional]: The desired number of Amazon EC2 instances that should be running in the group. Must be between the minimum and maximum size (greater than or equal to the minimum size and less than or equal to the maximum size specified for the ASG). When specified, that will be the total number of instances launched right after creating ASG. - Сколько всего инстансов я хочу запустить при старте ASG группы (желаемая цифра в пределах мин и макс значений). Мин и макс задают крайние пределы, а тут - желаемая цифра между ними. 
 
 ### Links: 
-[Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)
+**[Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)**
+**[Cortex - Spot Instances Configuration Example](https://docs.cortex.dev/cluster-management/spot-instances#example-spot-configuration)**
 
 [YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
 
