@@ -4,8 +4,17 @@
 
 `On_demand_percentage_above_base_capacity` - is a percent of on-demand instances to use in a cluster after the on-demand base capacity has been met (was reached). (set in percent). When 0, it’s automatically reached.
 
+## Example: 
 
-More info: 
+I you set like this: 
+
+`base_capacity = 5`
+`above_base_capacity = 10`
+
+
+### Links: 
+[Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)
+
 [YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
 
 # How ASG (Auto Scaling Groups) Work
