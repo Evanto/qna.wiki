@@ -1,0 +1,19 @@
+`On_demand_base_capacity` - is a minimum number of on-demand instances in a cluster. (set in numbers)
+
+`On_demand_percentage_above_base_capacity` - is a percent of on-demand instances to use in a cluster after the on-demand base capacity has been met (was reached). (set in percent). When 0, it’s automatically reached.
+
+
+More info: 
+[YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
+
+Other definitions: 
+ASG - auto scaling group. 
+Auto scaling group instances have multiple purchase options and instance types. 
+minimum and maximum are bound to the number of instances that can be in ASG. 
+What ASGs do: 
+* simple automatic capacity provision
+* replace unhealthy instances
+* balance capacity across availability zones 
+* scale infrastructure up and down
+* support multiple purchase options and instance configurations
+
