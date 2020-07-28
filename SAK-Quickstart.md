@@ -97,7 +97,7 @@ cd swiss-army-kube/example
 ```  
 The `example` directory contains the project structure. You can use it as is or rename it to your project/environment name for convenience. 
 
-**3. *Configure your EKS cluster.*
+**3. Configure your EKS cluster.**
 
 Edit the `example.tfvars` to change variables as you need for your project.
 
