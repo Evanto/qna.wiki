@@ -24,19 +24,15 @@ above_base_capacity = 10
 
 ### ASG group capacity parameters: 
 
-* Minimum number of instances that can be in an ASG (in an EKS cluster) (necessary)
-* Maximum number of instances that can be in an ASG (in an EKS cluster) (necessary)
+* Minimum count of instances that might be created inside of the ASG (in an EKS cluster) (required)
+* Maximum count of instances that might be created inside of the ASG (in an EKS cluster) (required)
 * Your desired capacity (optional)
 * On-demand base capacity (how much on-demand instances)
 * On-demand above base capacity 
 
 ### Definitions from [Auto Scailing](https://www.ecloudgate.com/Doc/AutoScaling)
 
-Minimum Size [required]: The minimum count of instances that should run inside the Auto Scaling group. This value can be overwritten by Desire Capacity (see below).
-
-Maximum Size [required]: The maximum count of instances that might be created inside of the Auto Scaling group. This property will be mostly applicable when you use schedule based on demand.
-
-Desired Capacity [optional]: The number of Amazon EC2 instances that should be running in the group. The desired capacity must be greater than or equal to the minimum size and less than or equal to the maximum size specified for the Auto Scaling group. When specified, that will be the total number of instances launched right after creating Auto Scaling group.
+*Desired Capacity* [optional]: The desired number of Amazon EC2 instances that should be running in the group. Must be between the minimum and maximum size (greater than or equal to the minimum size and less than or equal to the maximum size specified for the ASG). When specified, that will be the total number of instances launched right after creating ASG. - Сколько всего инстансов я хочу запустить при старте ASG группы (желаемая цифра в пределах мин и макс значений). Мин и макс задают крайние пределы, а тут - желаемая цифра между ними. 
 
 ### Links: 
 [Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)
