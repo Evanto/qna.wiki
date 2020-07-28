@@ -6,7 +6,7 @@
 More info: 
 [YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
 
-Other definitions: 
+# How ASG (Auto Scaling Groups) Work
 
 ASG - auto scaling group. 
 ASG is a logical group of instances for your service. 
