@@ -22,6 +22,16 @@ above_base_capacity = 10
 * The operator node is always on-demand by default. 
 
 
+So in an ASG group you have: 
+
+* Minimum number of instances that can be in an ASG (in an EKS cluster)
+* Maximum number of instances that can be in an ASG (in an EKS cluster)
+* Your desired capacity
+* On-demand base capacity (how much on-demand instances)
+* On-demand above base capacity 
+
+
+
 ### Links: 
 [Cortex Gitter](https://gitter.im/cortexlabs/cortex?at=5df2eb580616d6515e2c37e9)
 
