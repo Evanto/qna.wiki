@@ -1,0 +1,12 @@
+
+
+* Configure your EKS Cluster in minutes in a single config file and run on your AWS account. 
+* Configure your EKS cluster with a single file. 
+* Use any modules flexibly.
+* Quick and easy no-hassle IaC deployment. 
+* Customize your ASG group and rebuild your cluster easily.
+* Edit and rebuild your EKS cluster anytime. 
+* Destroy your cluster easily. 
+ 
+ 
+
