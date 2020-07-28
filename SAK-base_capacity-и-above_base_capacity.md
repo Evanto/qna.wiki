@@ -12,6 +12,7 @@ ASG - auto scaling group.
 ASG is a logical group of instances for your service. 
 Auto scaling group instances have multiple purchase options and instance types. 
 minimum and maximum are bound to the number of instances that can be in ASG. 
+
 What ASGs do: 
 * simple automatic capacity provision
 * replace unhealthy instances
@@ -19,6 +20,7 @@ What ASGs do:
 * scale infrastructure up and down
 * automatically launch and terminate instances to meet your desired capacity
 * support multiple purchase options and instance configurations
+* one ASG can combine multiple purchase options and instance types
 
 So in an ASG group you have: 
 
