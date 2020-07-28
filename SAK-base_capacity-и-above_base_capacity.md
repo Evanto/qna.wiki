@@ -27,6 +27,8 @@ So in an ASG group you have:
 * Minimum number of instances that can be in an ASG
 * Maximum number of instances that can be in an ASG
 * Your desired capacity
+* On-demand base capacity (how much on-demand instances)
+
 
 There are several types of Amazon EC2 Autoscaling: 
 
