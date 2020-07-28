@@ -7,7 +7,9 @@ More info:
 [YT: Leveraging Amazon EC2 Spot Best Practices Using the New Capacity Optimized Allocation Strategy](https://www.youtube.com/watch?v=whFb8YHjdFo&t=265s)
 
 Other definitions: 
+
 ASG - auto scaling group. 
+ASG is a logical group of instances for your service. 
 Auto scaling group instances have multiple purchase options and instance types. 
 minimum and maximum are bound to the number of instances that can be in ASG. 
 What ASGs do: 
@@ -15,5 +17,18 @@ What ASGs do:
 * replace unhealthy instances
 * balance capacity across availability zones 
 * scale infrastructure up and down
+* automatically launch and terminate instances to meet your desired capacity
 * support multiple purchase options and instance configurations
 
+So in an ASG group you have: 
+
+* Minimum number of instances that can be in an ASG
+* Maximum number of instances that can be in an ASG
+* Your desired capacity
+
+There are several types of Amazon EC2 Autoscaling: 
+
+* Manual Scaling
+* Scheduled Scaling
+* Dynamic Scaling
+* Predictive Scaling
