@@ -124,8 +124,12 @@ By default, Terraform tries to find your variables in the file named `terraform.
 
 2. Each time you edit `terraform.tfvars` to set your deployment configuration, run `terraform plan -out plan` to apply it instead of `terraform plan -var-file=example.tfvars -out plan`.  
 
- 
-**5. Work with your EKS cluster.**
+**5. Configure kubectl to manage your Kubernetes cluster.** 
+
+
+
+
+**6. Work with your EKS cluster.**
 
 #### Teardown and Cleanup
 
