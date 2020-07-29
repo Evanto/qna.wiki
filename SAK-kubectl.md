@@ -1,7 +1,7 @@
 
 ## Text
 
-### Configure kubectl
+### Configure kubectl to manage your cluster with Kubernetes
 
 In order to start interacting with your Kubernetes cluster, configure `kubectl` that you installed as a prerequisite earlier. 
 
