@@ -19,7 +19,7 @@ The `kubectl` CLI uses a **kubeconfig** file to configure and access your Kubern
 config_path = "kubeconfig_swiss-army"
 ```
 Kubernetes config file appears. We should either: 
-* copy it to home directory where there are .kube .config folders
+* copy it to home directory `$HOME/.kube/config`
 * import it with kubectl add cluster command
 
 Далее есть 2 способа - либо мы этот конфигурационный файл копируем в хоум директорию в скрытую папку .kube и config `$HOME/.kube/config`, либо мы его импортируем с помощью команд kubectl add cluster - посмотреть в оф. доке кубера параметры импорта нового конфигурационного файла.  
