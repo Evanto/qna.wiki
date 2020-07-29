@@ -2,6 +2,8 @@
 
 Deploys Kubernetes Cluster Leveraging EC2 Instances.
 
+creating a new Kubernetes cluster with nodes in Amazon EKS
+
 
 SAK is an open-source IaC solution to deploy your custom EKS cluster on Amazon using Terraform. 
 SAK allows to easily configure and deploy your infrastructure on AWS. Stay focused on your project instead of the nitty-gritty of infrastructure deployment.  
