@@ -68,7 +68,7 @@ Amazon EC2 C instances with high-performance processors. CPU instances are criti
  
 **GPU Instances** 
 
-Amazon EC2 P instances with high-performance processors. GPU instances use hardware accelerators, or co-processors, to perform functions more efficiently than is possible in software running on CPUs. They are often used by data scientists to calculate ML models, perform functions, process graphics, etc. 
+Amazon EC2 P instances with high-performance processors. GPU instances use hardware accelerators, or co-processors, to perform functions more efficiently than is possible in software running on CPUs. GPUs are often used by data scientists to calculate ML models, perform functions, process graphics, etc. 
 
 [Amazon EC2 Accelerated Computing Instances](https://aws.amazon.com/ec2/instance-types/#Compute_Optimized)
 
