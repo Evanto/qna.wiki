@@ -3,9 +3,11 @@
 
 ### Configure kubectl to manage your Kubernetes clusters
 
-You can interact with your deployed Kubernetes clusters via kubectl CLI. Kubectl uses a file named `config` to access Kubernetes clusters. This file stores cluster configurations.  
+You can interact with your deployed Kubernetes clusters via kubectl CLI. Kubectl uses a file named `config` to access Kubernetes clusters. It is referred to as kubeconfig and stores information about your cluster.   
 
-Once you deployed a Kubernetes cluster with Terraform, the `config` file is automatically generated for your RKE cluster in the `swiss-army-kube/example` directory. By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
+Once you deployed a Kubernetes cluster with Terraform, the `config` file is automatically generated for your RKE cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
+
+Alternatively, if you work with multiple clusters,  
 
 Alternatively, you can run:
 `export KUBECONFIG=$KUBECONFIG:$HOME/.kube/config` or
@@ -19,9 +21,17 @@ Configure kubectl to use your cluster.
 In order to start interacting with your Kubernetes cluster, configure kubectl. 
 
 
- 
- 
+To view your current cluster configuration:
+`kubectl config view` 
 
+To check that the deployment succeeded by listing the currently deployed pods:
+`kubectl get pods`
+
+
+
+ 
+To view information about each of the nodes that are in your cluster:
+`kubectl get nodes`
 
 ## Comments
 
