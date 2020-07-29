@@ -31,6 +31,12 @@ Kubernetes config file appears. We should either:
 `$HOME/.kube` и получаем `$HOME/.kube/config`, либо импортируем его с помощью команд kubectl add cluster - посмотреть в оф. доке кубера параметры импорта нового конфигурационного файла.  
 
 #### Links
+
+**[Configure Access to Multiple Clusters](https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/)**
+
+**[How to configure kubectl with cluster information from a .conf file?
+](https://stackoverflow.com/questions/40447295/how-to-configure-kubectl-with-cluster-information-from-a-conf-file)**
+
 **[Organizing Cluster Access Using kubeconfig Files](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/)**
 
 **[Kubeconfig File](https://rancher.com/docs/rke/latest/en/kubeconfig/)**
@@ -38,4 +44,4 @@ Kubernetes config file appears. We should either:
 
 [Install and Set Up kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/)
 
-[Configure Access to Multiple Clusters](https://kubernetes.io/docs/tasks/access-application-cluster/configure-access-multiple-clusters/)
+
