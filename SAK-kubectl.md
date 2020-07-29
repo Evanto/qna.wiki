@@ -1,3 +1,17 @@
+
+## Text
+
+### Configure kubectl
+
+In order to start interacting with your Kubernetes cluster, configure `kubectl` that you installed as a prerequisite earlier. 
+
+The `kubectl` CLI uses a **kubeconfig** file to configure and access your Kubernetes cluster. Once you deployed your Kubernetes cluster with Terraform, a **kubeconfig** file is automatically generated for your RKE cluster. By default, `kubectl` checks `~/.kube/config` for a kubeconfig file.
+
+
+
+
+## Comments
+
 В квикстарте не хватает инфы, как подключить kubectl - как вообще начать работать с кубером. То есть мы все задеплоили, у нас успешно отработал терраформ - что дальше? Мы его (kubectl) ставим на этапе пререков, разворачиваем кластер терраформом, и у нас в папке example появляется конфигурационный файл (мы к нему конфигурим путь в example.tfvars): 
 
 ```
