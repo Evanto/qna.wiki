@@ -6,7 +6,7 @@
 You further manage your Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
 `kubectl version --short`
 
-Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a Kubernetes cluster with Terraform, the `config` file is automatically generated for your RKE cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
+Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a Kubernetes cluster with Terraform, the `config` file is automatically generated for the cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
 
 
 
