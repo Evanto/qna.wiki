@@ -27,7 +27,8 @@ Kubernetes config file appears. We should either:
 * copy it to home directory `$HOME/.kube/config`
 * import it with kubectl add cluster command
 
-Далее есть 2 способа - либо мы этот конфигурационный файл копируем в хоум директорию в скрытую папку .kube и config `$HOME/.kube/config`, либо мы его импортируем с помощью команд kubectl add cluster - посмотреть в оф. доке кубера параметры импорта нового конфигурационного файла.  
+Далее есть 2 способа - либо мы этот конфигурационный файл копируем в хоум директорию в скрытую папку .kube:
+`$HOME/.kube` и получаем `$HOME/.kube/config`, либо импортируем его с помощью команд kubectl add cluster - посмотреть в оф. доке кубера параметры импорта нового конфигурационного файла.  
 
 #### Links
 **[Organizing Cluster Access Using kubeconfig Files](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/)**
