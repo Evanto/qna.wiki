@@ -141,7 +141,7 @@ Check that the deployment succeeded by listing currently deployed pods:
 `kubectl get pods`
 
 
-**6. Work with your Kubernetes cluster.**
+**6. Work with your EKS cluster.**
 
 #### Teardown and Cleanup
 
