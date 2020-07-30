@@ -23,6 +23,7 @@ The Kubernetes module is used to deploy the EKS cluster in Amazon. Also creates 
 * Customize your ASG group and rebuild your cluster easily.
 * Edit and rebuild your EKS cluster anytime. 
 * Destroy your cluster easily. 
+* Save time on deployment your infrastructure on Amazon
  
  
 
