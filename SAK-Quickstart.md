@@ -66,8 +66,6 @@ The [kfctl_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/
 
 An installation script for Linux users is to be done. At the moment use official guides linked above to install all prerequisites manually. You have to have them installed into the '/usr/local/bin' directory as a result.  
 
-### DNS requirements
-
 ## Usage
 
 ### Overview
