@@ -8,6 +8,8 @@ You further manage your Kubernetes cluster with kubectl CLI. Make sure that the 
 
 Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a Kubernetes cluster with Terraform, the `config` file is automatically generated for the cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
 
+Alternatively, use an environment variable: 
+`export KUBECONFIG=.config:$HOME/.kube/config`
 
 
 
@@ -39,6 +41,10 @@ To check that the deployment succeeded by listing the currently deployed pods:
  
 To view information about each of the nodes that are in your cluster:
 `kubectl get nodes`
+
+When you use KUBECONFIG environment variable you can only point it to one kubeconfig file and not to a series of kubeconfig files. You need to merge all the individual kubeconfig files into one kubeconfig file and store it as $HOME/.kube/config and then select a cluster using context flag of kubectl.
+
+[Kubernetes access multiple cluster with KUBECONFIG variable on Windows](https://stackoverflow.com/questions/59566030/kubernetes-access-multiple-cluster-with-kubeconfig-variable-on-windows)
 
 ## Comments
 
