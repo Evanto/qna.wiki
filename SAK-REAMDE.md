@@ -39,8 +39,6 @@ Implement your predictor in `predictor.py`, configure your deployment in `cortex
 
 Here's how to deploy GPT-2 as a scalable text generation API:
 
-![Demo](https://d1zqebknpdh033.cloudfront.net/demo/gif/v0.18.gif)
-
 <br>
 
 ## Get started
