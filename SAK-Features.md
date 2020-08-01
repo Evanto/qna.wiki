@@ -1,5 +1,8 @@
 ## General
 
+
+SAK makes deploying, scaling, and managing applications on AWS simple. We believe that developers in any organization should be able to deploy, manage, and scale their applications without having to worry about infrastructure.
+
 Deploys Kubernetes Cluster Leveraging EC2 Instances.
 
 creating a new Kubernetes cluster with nodes in Amazon EKS
@@ -8,7 +11,7 @@ creating a new Kubernetes cluster with nodes in Amazon EKS
 SAK is an open-source IaC solution to deploy your custom EKS cluster on Amazon using Terraform. 
 SAK allows to easily configure and deploy your infrastructure on AWS. Stay focused on your project instead of the nitty-gritty of infrastructure deployment.  
 
-Swiss Army Kube is an open-source IaC tool for quick, easy and controllable deployment and management of a EKS Kubernetes clusters for your projects. Swiss Army Kube deploys your project infrastructure on Amazon and provisions a Kubernetes cluster that you can manage via kubectl.  
+Swiss Army Kube is an open-source IaC tool for quick, easy, and controllable deployment and management of EKS Kubernetes clusters for your projects. Swiss Army Kube deploys your project infrastructure on Amazon and provisions a Kubernetes cluster that you can manage via kubectl.  
 
 The Kubernetes module is used to deploy the EKS cluster in Amazon. Also creates an autoscaling group in selected accessibility zones.
 
