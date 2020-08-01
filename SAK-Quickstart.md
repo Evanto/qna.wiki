@@ -125,7 +125,7 @@ By default, Terraform tries to find your variables in the file named `terraform.
 **5. Configure kubectl to manage your Kubernetes cluster.** 
 
 Manage your deployed Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
-`kubectl version --short`
+`kubectl version --short --client`
 
 Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a cluster with Terraform, the `config` file is automatically generated for the cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
 
