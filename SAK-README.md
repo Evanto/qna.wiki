@@ -35,9 +35,21 @@ Cortex makes deploying, scaling, and managing machine learning systems in produc
 
 ## How it works
 
-Implement your predictor in `predictor.py`, configure your deployment in `cortex.yaml`, and run `cortex deploy`.
+1. [Sign up for Amazon account](https:// )
+   + [Create IAM user](https:// )
+2. [Install Prerequisites](https:// )
+   + Clone this repository
+   + Install prerequisites via script (Mac users) or manually (other users)
+   + [Configure kubectl](https:// )
+3. [Configure your deployment](https:// )
+   + Fill in variables in the example.tfvars
+   + Add modules you need
+4. [Deploy your cluster with a couple of Terraform commands](https:// )
+5. [Manage your cluster](https:// )
 
-Here's how to deploy GPT-2 as a scalable text generation API:
+After installing prerequisites, configure your project with a set of desired modules and variables (`example.tfvars), deploy your infrastructure with simple Terraform commands, and manage it with Terraform and Kubernetes console commands or AWS interface.
+
+ 
 
 <br>
 
@@ -57,13 +69,6 @@ See our [installation guide](https://docs.cortex.dev/install), then deploy one o
 
 Check out our [docs](https://docs.cortex.dev) and join our [community](https://gitter.im/cortexlabs/cortex).
 
-Workflow 
+ 
 
-1. [Sign up for Amazon account](https:// )
-   + [Create IAM user](https:// )
-2. [Install Prerequisites](https:// )
-3. [Configure kubectl](https:// )
-4. [Configure your infrastructure deployment](https:// )
-   + Add modules you need
-5. [Manage your cluster](https:// )
 
