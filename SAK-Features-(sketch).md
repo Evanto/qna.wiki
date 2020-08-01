@@ -5,7 +5,7 @@ SAK makes deploying, scaling, and managing applications on AWS simple. We believ
 
 Provision a Kubernetes Cluster in Amazon EKS with SAK. Build Amazon EKS with Terraform commands. 
 
-SAK team uses Terraform - a declarative Infrastructure as Code (IaC) tool) to describe the resources that need to be provisioned (especially cloud computing resources such as Amazon Web Services) by means of code. We do so because manual provisioning is error-prone. What is not automated will come back and bite you, as experience has shown over and over again. Terraform describes the desired state of the system, creates and deploys AWS stacks behind the scenes, and also keeps track of that state. Using SAK contributes to the fault tolerance and scalability of your applications. 
+SAK team uses Terraform - a declarative Infrastructure as Code (IaC) tool) to describe the resources that need to be provisioned (especially cloud computing resources such as Amazon Web Services) by means of code. We do so because manual provisioning is error-prone. What is not automated will come back and bite you, as experience has shown over and over again. Terraform describes the desired state of the system, creates and deploys AWS stacks behind the scenes, and also keeps track of that state. Using SAK contributes to the fault tolerance and scalability of your applications and helps to take advantage of the AWS platform.
 
 Deploys Kubernetes Cluster Leveraging EC2 Instances.
 
