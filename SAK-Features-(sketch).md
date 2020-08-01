@@ -24,7 +24,7 @@ The Kubernetes module is used to deploy the EKS cluster in Amazon. Also creates 
 ## List
 
 * Provisions an AWS EKS cluster
-* Manage it with Terraform and Kubernetes commands via CLI
+* Manage it with Terraform and Kubernetes commands via CLI or in AWS panel
 * Configure your EKS Cluster in minutes in a single config file and run on your AWS account. 
 * Configure your EKS cluster with a single file. 
 * Use any modules flexibly.
