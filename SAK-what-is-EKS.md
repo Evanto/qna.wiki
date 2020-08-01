@@ -1,4 +1,8 @@
-Amazon released AWS EKS with primary objective being to run Kubernetes open source container management framework, at scale, on AWS.
+How EKS works (official illustration) 
+[Amazon Elastic Kubernetes Service](https://aws.amazon.com/eks/)
+
+
+Amazon released AWS EKS with the primary objective being to run Kubernetes open-source container management framework, at scale, on AWS.
 
 Why Amazon EKS?
 Amazon Elastic Kubernetes Service (Amazon EKS) is a managed service. 
@@ -11,6 +15,6 @@ Amazon Elastic Kubernetes Service (Amazon EKS) is a managed service.
 * Applications running on any standard Kubernetes environment are fully compatible and can be easily migrated to Amazon EKS.
 * Amazon EKS can also implement automatic patches
 
-With Amazon EKS, you can take advantage of all the performance, scale, reliability, and availability of the AWS platform, as well as integrations with AWS networking and security services, such as Application Load Balancers for load distribution, IAM for role based access control, and VPC for pod networking
+With Amazon EKS, you can take advantage of all the performance, scale, reliability, and availability of the AWS platform, as well as integrations with AWS networking and security services, such as Application Load Balancers for load distribution, IAM for role-based access control, and VPC for pod networking
 
 [More](https://blog.reactioncommerce.com/deploying-kubernetes-clusters-in-aws-eks-with-the-aws-cloud-development-kit/)
