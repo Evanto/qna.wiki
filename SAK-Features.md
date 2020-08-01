@@ -3,6 +3,10 @@
 
 SAK makes deploying, scaling, and managing applications on AWS simple. We believe that developers in any organization should be able to deploy, manage, and scale their applications without having to worry about infrastructure.
 
+Provision a Kubernetes Cluster in Amazon EKS with SAK. Build Amazon EKS with Terraform commands. 
+
+SAK team uses Infrastructure as Code (IaC) tooling (Terraform) to describe the resources that need to be provisioned (especially cloud computing resources such as Amazon Web Services) by means of code. We do so because manual provisioning is error-prone. What is not automated will come back and bite you, as experience has shown over and over again.
+
 Deploys Kubernetes Cluster Leveraging EC2 Instances.
 
 creating a new Kubernetes cluster with nodes in Amazon EKS
@@ -29,6 +33,15 @@ The Kubernetes module is used to deploy the EKS cluster in Amazon. Also creates 
 * Save time on deployment your infrastructure on Amazon
  
  
+Qs
 
-В основном на амазон выкатывают прод версии, дев, тест или какие? 
+* В основном на амазон выкатывают проекты в какой стадии - прод версии, дев, тест..?
+
+Links 
+
+* [Provision a Kubernetes Cluster in Amazon EKS with Weaveworks eksctl and AWS CDK](https://blog.reactioncommerce.com/deploying-kubernetes-clusters-in-aws-eks-with-the-aws-cloud-development-kit/) 
+
+[Provision an EKS Cluster (AWS)](https://learn.hashicorp.com/terraform/kubernetes/provision-eks-cluster)
+
+
  
