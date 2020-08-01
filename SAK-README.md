@@ -59,10 +59,11 @@ Check out our [docs](https://docs.cortex.dev) and join our [community](https://g
 
 Workflow 
 
-1. Sign up for Amazon account [Amazon account](https:// ).
-   + Create IAM user [IAM user](https:// )
-2. [Install Prerequisites](https:// ).
-3. [Configure kubectl] (https:// ).
-4. [Configure your infrastructure deployment](https:// ).
-5. [Manage your cluster](https:// ).
+1. [Sign up for Amazon account](https:// )
+   + [Create IAM user](https:// )
+2. [Install Prerequisites](https:// )
+3. [Configure kubectl](https:// )
+4. [Configure your infrastructure deployment](https:// )
+   + Add modules you need
+5. [Manage your cluster](https:// )
 
