@@ -125,16 +125,19 @@ By default, Terraform tries to find your variables in the file named `terraform.
 **5. Configure kubectl to manage your Kubernetes cluster.** 
 
 Manage your deployed Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
-`kubectl version --short --client`
-
+```
+kubectl version --short --client
+```
 Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a cluster with Terraform, the `config` file is automatically generated for the cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
 
 Alternatively, use an environment variable: 
-`export KUBECONFIG=.config:$HOME/.kube/config`
-
+```
+export KUBECONFIG=.config:$HOME/.kube/config
+```
 To view your current cluster configuration:
-`kubectl config view` 
-
+```
+kubectl config view 
+```
 Check that the deployment succeeded by listing currently deployed pods:
 `kubectl get pods`
 
@@ -146,15 +149,21 @@ Check that the deployment succeeded by listing currently deployed pods:
 
 To destroy any module: remove it from `modules.tf` and run:
 
-```terraform plan -out plan && terraform apply plan```
+```
+terraform plan -out plan && terraform apply plan
+```
 
 To destroy your EKS cluster: 
   
-```terraform destroy -var-file=example.tfvars```
+```
+terraform destroy -var-file=example.tfvars
+```
 
 To destroy your EKS cluster with a script ignoring objects that can't be destroyed automatically without manual cleanup (recommended): 
 
-```bash swiss-army-kube/example/destroy.sh```
+```
+bash swiss-army-kube/example/destroy.sh
+```
 
 It will ignore Route 53 zone resources, Amazon RDS for Kubeflow, argo-artifacts S3 bucket. Run the script, then destroy these objects manually one by one.
 
@@ -178,15 +187,23 @@ The `example` directory contains a set of `.tf` files
 ## Troubleshooting
 
 To enable terraform logs verbose:
-``` export TF_LOG=trace```
+``` 
+export TF_LOG=trace
+```
 
 To remove corrupt state:
-```terraform state rm module.loki.helm_release.loki-stack```
+```
+terraform state rm module.loki.helm_release.loki-stack
+```
 
 To refresh tfstate:
-```terraform refresh -var-file example.tfvars```
+```
+terraform refresh -var-file example.tfvars
+```
 
 To recreate resources:
-```terraform taint module.system.null_resource.helm_init```
+```
+terraform taint module.system.null_resource.helm_init
+```
 
 If `terraform destroy` command fails, run `destroy_fix.sh` and try `terraform destroy` again. After successful destroy process go to AWS console and delete argo-artifacts S3 bucket (if needed), also delete Route53 resources remaining from your deployment.
