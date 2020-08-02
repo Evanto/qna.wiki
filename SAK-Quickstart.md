@@ -171,7 +171,7 @@ The `example` directory contains a set of `.tf` files
 
 ## Troubleshooting
 
-To enable terraform logs verbose:
+To set Terraform logs to the verbose mode:
 ``` 
 export TF_LOG=trace
 ```
