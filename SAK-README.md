@@ -26,7 +26,7 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 * Easily edit, reconfigure, rerun or destroy resources
 * Use handy scripts that make your work faster 
 
-###Scale
+### Scale
 
 * Configure and deploy as many projects as you need fast and easy
 * Reduce your cloud infrastructure spend with spot instances 
