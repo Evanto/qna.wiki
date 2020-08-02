@@ -3,7 +3,7 @@
 
 <!-- Delete on release branches -->
 <!-- CORTEX_VERSION_README_MINOR -->
-[install](https://docs.cortex.dev/install) • [docs](https://docs.cortex.dev) • [examples](https://github.com/cortexlabs/cortex/tree/0.18/examples) • [we're hiring](https://angel.co/cortex-labs-inc/jobs) • [chat with us](https://gitter.im/cortexlabs/cortex)
+[Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) • [Modules](https://github.com/Evanto/qna/wiki/SAK-Modules) • [Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) • [Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting) • [Provectus](https://provectus.com/)
 
 # Swiss Army Kube
 
