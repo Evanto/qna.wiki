@@ -1,5 +1,7 @@
 ## General
 
+In AWS, Kubernetes manages clusters of EC2 instances and runs containers on those instances with processes for deployment, scaling, and maintenance.
+
 
 SAK makes deploying, scaling, and managing applications on AWS simple. We believe that developers in any organization should be able to deploy, manage, and scale their applications without having to worry about infrastructure.
 
