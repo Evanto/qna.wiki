@@ -15,21 +15,22 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 
 ### Deploy
 
-* Run Cortex locally or as a production cluster on your AWS account.
-* Deploy TensorFlow, PyTorch, scikit-learn, and other models as web APIs.
-* Define preprocessing and postprocessing steps in Python.
+* Provision an AWS EKS cluster in minutes
+* Use existing projects structure to set up your infrastructure
+* Configure your deployment in a single `.tfvars` file
+* Add and configure modules in a single `.tf` file 
 
 ### Manage
 
-* Update APIs with no downtime.
-* Stream logs from your APIs to your CLI.
-* Monitor API performance and track predictions.
+* Manage your cluster with Terraform and Kubernetes CLI commands
+* Easily edit, reconfigure, rerun or destroy resources
+* Use handy scripts that make your work faster 
 
-### Scale
+###Scale
 
-* Automatically scale APIs to handle production traffic.
-* Reduce your cloud infrastructure spend with spot instances.
-* Maximize resource utilization by deploying multiple models per API.
+* Configure and deploy as many projects as you need fast and easy
+* Reduce your cloud infrastructure spend with spot instances 
+* Maximize your workload cost-efficiency 
 
 <br>
 
