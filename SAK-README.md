@@ -49,9 +49,7 @@ After installing prerequisites, configure your project with desired modules and 
    + Add modules you need
 4. [Deploy your cluster with a couple of Terraform commands](https:// )
 5. [Manage your cluster](https:// )
-
 <br>
-
 ## Get started
 
 ### Install
