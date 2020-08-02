@@ -39,15 +39,15 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 
 1. [Sign up for Amazon account](https:// )
    + [Create IAM user](https:// )
-2. [Install Prerequisites](https:// )
+2. Install Prerequisites
    + Clone this repository
    + Install prerequisites via script (MacOS users) or manually (other users)
-   + [Configure kubectl](https:// )
-3. [Configure your EKS cluster deployment](https:// )
-   + Fill in variables in the example.tfvars
-   + Add modules you need
-4. [Deploy your EKS cluster with a couple of Terraform commands](https:// )
-5. [Manage your EKS cluster](https:// )
+   + Configure kubectl
+3. Configure your EKS cluster deployment
+   + Configure variables in `example.tfvars`
+   + Configured modules in `modules.tf`
+4. Deploy your EKS cluster with a couple of Terraform commands
+5. Manage your EKS cluster 
 <br>
 
 ## Get started
