@@ -1,4 +1,6 @@
-## General
+## General 
+
+IaC tool for quick EKS cluster deployment. 
 
 In AWS, Kubernetes manages clusters of EC2 instances and runs containers on those instances with processes for deployment, scaling, and maintenance.
 
