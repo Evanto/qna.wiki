@@ -5,7 +5,7 @@
 <!-- CORTEX_VERSION_README_MINOR -->
 [Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) • [Modules](https://github.com/Evanto/qna/wiki/SAK-Modules) • [Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) • [Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting) • [Provectus](https://provectus.com/)
 
-# Swiss Army Kube - IaC tool for easy EKS cluster deployment.  
+# Swiss Army Kube - IaC tool for easy EKS Kubernetes cluster deployment.  
 
 
 Swiss Army Kube makes deploying, scaling, and managing machine learning systems in production simple. We believe that developers in any organization should be able to add natural language processing, computer vision, and other machine learning capabilities to their applications without having to worry about infrastructure.
