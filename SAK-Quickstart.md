@@ -1,6 +1,6 @@
 # Quickstart
 
-## Table of contents
+## Contents
 
 - [Prerequisites](#prerequisites)
 - [Usage](#usage)
