@@ -68,19 +68,6 @@ An installation script for Linux users is to be done. At the moment use official
 
 ## Usage
 
-### Overview
-The high level step-by-step of using Swiss Army Kube is: 
-
-* Create an AWS account and user
-* Clone this repository
-* Install prerequisites with a script (MacOS) or manually (other systems)
-* Treat the example directory as your project template 
-* Configure your deployment in the example.tfvars file
-* Add modules that you need for your project 
-* Deploy and manage your cluster with Terraform commands
-* Deploy your app
-* Expose, scale, update & manage your app
-
 ### Quickstart
 
 **1. Clone this repository (if you haven't done it yet).** 
