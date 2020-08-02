@@ -38,7 +38,7 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 
 
 1. Sign up for Amazon account
-   + Create an IAM user
+   + Create and configure an IAM user
 2. Install Prerequisites
    + Clone this repository
    + Install prerequisites via script (MacOS users) or manually (other users)
