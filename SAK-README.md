@@ -35,16 +35,6 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 
 ## How it works
 
-After installing prerequisites, configure your project with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with simple Terraform commands:
-
-``` 
-terraform init
-terraform plan -var-file=example.tfvars -out plan
-terraform apply "plan"
-```  
-
-
-
 
 1. [Sign up for Amazon account](https:// )
    + [Create IAM user](https:// )
@@ -61,7 +51,17 @@ terraform apply "plan"
 
 ## Get started
 
+After installing prerequisites, configure your project with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with simple Terraform commands:
+
+``` 
+terraform init
+terraform plan -var-file=example.tfvars -out plan
+terraform apply "plan"
+```  
+
 Manage your cluster with Terraform and Kubernetes console commands or AWS management console.
+
+See our [installation guide](https://docs.cortex.dev/install), then deploy one of our [examples](https://github.com/cortexlabs/cortex/tree/0.18/examples) or bring your own models to build [custom APIs](https://docs.cortex.dev/deployments/exporting).
 
 ### Install
 
