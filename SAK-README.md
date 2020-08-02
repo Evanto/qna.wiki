@@ -44,11 +44,11 @@ After installing prerequisites, configure your project with desired modules and 
    + Clone this repository
    + Install prerequisites via script (MacOS users) or manually (other users)
    + [Configure kubectl](https:// )
-3. [Configure your cluster deployment](https:// )
+3. [Configure your EKS cluster deployment](https:// )
    + Fill in variables in the example.tfvars
    + Add modules you need
-4. [Deploy your cluster with a couple of Terraform commands](https:// )
-5. [Manage your cluster](https:// )
+4. [Deploy your EKS cluster with a couple of Terraform commands](https:// )
+5. [Manage your EKS cluster](https:// )
 <br>
 
 ## Get started
