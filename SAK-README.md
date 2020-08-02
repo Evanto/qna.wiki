@@ -42,7 +42,7 @@ After installing prerequisites, configure your project with desired modules and 
    + [Create IAM user](https:// )
 2. [Install Prerequisites](https:// )
    + Clone this repository
-   + Install prerequisites via script (Mac users) or manually (other users)
+   + Install prerequisites via script (MacOS users) or manually (other users)
    + [Configure kubectl](https:// )
 3. [Configure your deployment](https:// )
    + Fill in variables in the example.tfvars
