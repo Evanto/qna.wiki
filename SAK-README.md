@@ -52,7 +52,7 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 
 ## Get started
 
-After installing prerequisites, configure your project with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with simple Terraform commands:
+Install prerequisites, configure your project with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with simple Terraform commands:
 
 ``` 
 terraform init
