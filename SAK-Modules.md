@@ -1,4 +1,4 @@
-https://github.com/provectus/swiss-army-kube/tree/master/modules 
+The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) directory contains Terraform modules that you can or must deploy with your EKS cluster.  
 
 Папка modules 
 
@@ -12,6 +12,8 @@ https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes
 Network (тоже ядро) - это создание VPC.  (swiss-army-kube/modules/network). В main.tf здесь создаются зоны, сети, правила файервола. 
 
 опциональные вещи - все остальные модули (kuberflow, ingress, cicd, etc)? 
+
+В папке modules файл modules.tf писывает набор модулей, которые мы хотим использовать в проекте и параметров, которые мы передаем в эти модули. Это вынесено удобно в один файл, чтобы люди не лазили отдельно по всем модулям и не тратили лишнее время на отдельную настройку всего. По сути, мы тут модифицируем только подключение и отключение модулей. Закомменчиваем ненужные модули. Тут мы регулируем состав установки. Тут видно, какие модули у нас поставятся при запуске проекта. 
 
 
 Include some module in your project, set variables and deploy cluster.
