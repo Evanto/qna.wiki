@@ -35,7 +35,7 @@ Cortex makes deploying, scaling, and managing machine learning systems in produc
 
 ## How it works
 
-After installing prerequisites, configure your project with desired modules and variables (`example.tfvars), deploy your infrastructure with simple Terraform commands, and manage it with Terraform and Kubernetes console commands or AWS interface.
+After installing prerequisites, configure your project with desired modules and variables (`example.tfvars), deploy your infrastructure with simple Terraform commands, and manage it with Terraform and Kubernetes console commands or AWS management console.
 
 
 1. [Sign up for Amazon account](https:// )
