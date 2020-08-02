@@ -37,12 +37,12 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 ## How it works
 
 
-1. [Sign up for Amazon account](https:// )
-   + [Create IAM user](https:// )
+1. Sign up for Amazon account
+   + Create IAM user
 2. Install Prerequisites
    + Clone this repository
    + Install prerequisites via script (MacOS users) or manually (other users)
-   + Configure kubectl
+   + Configure `kubectl`
 3. Configure your EKS cluster deployment
    + Configure variables in `example.tfvars`
    + Configured modules in `modules.tf`
