@@ -68,8 +68,6 @@ An installation script for Linux users is to be done. At the moment use official
 
 ## Usage
 
-### Quickstart
-
 **1. Clone this repository (if you haven't done it yet).** 
 
 ``` 
