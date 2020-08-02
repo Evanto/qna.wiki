@@ -2,18 +2,10 @@
 
 ## Table of contents
 
-- [Introduction](#introduction)
-- [Features](#features)
 - [Prerequisites](#prerequisites)
 - [Usage](#usage)
 - [Repository Structure](#repository_structure)
-- [Troubleshooting](#troubleshooting)
-
-## Introduction
-
-This document walks you through setting up an Amazon Elastic Container Service for Kubernetes (Amazon EKS) cluster and installing the Bitnami Kubernetes Production Runtime (BKPR) on it.
-
-## Features
+ 
 
 ## Prerequisites
 
