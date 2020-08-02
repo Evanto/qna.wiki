@@ -60,10 +60,6 @@ terraform plan -var-file=example.tfvars -out plan
 terraform apply "plan"
 ```  
 
-Manage your cluster with Terraform and Kubernetes console commands or AWS management console.
+After deployment, manage your cluster with Terraform and Kubernetes CLI commands or AWS management console.
 
-See our [installation guide](https://docs.cortex.dev/install), then deploy one of our [examples](https://github.com/cortexlabs/cortex/tree/0.18/examples) or bring your own models to build [custom APIs](https://docs.cortex.dev/deployments/exporting).
-
- 
-
-
+See our [Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) to install prerequisites, configure and deploy your cluster. 
