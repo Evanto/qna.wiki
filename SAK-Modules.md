@@ -35,10 +35,10 @@ Network module is a VPC module for creating networks, load balancers, and gatewa
 
 ### Optional modules   
 
- 
+Other (non-core) modules are optional. You can include them in your project by uncommenting them in the `modules.tf` file and setting variables for them in the `example.tfvars` file. 
 
 
-Include some module in your project, set variables and deploy cluster.
+
 
 
 
