@@ -58,6 +58,26 @@ The [kfctl_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/
 
 An installation script for Linux users is to be done. At the moment use official guides linked above to install all prerequisites manually. You have to have them installed into the '/usr/local/bin' directory as a result.  
 
+### Configuring kubectl to manage your Kubernetes cluster.** 
+
+Manage your deployed Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
+```
+kubectl version --short --client
+```
+Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a cluster with Terraform, the `config` file is automatically generated for the cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
+
+Alternatively, use an environment variable: 
+```
+export KUBECONFIG=.config:$HOME/.kube/config
+```
+To view your current cluster configuration:
+```
+kubectl config view 
+```
+Check that the deployment succeeded by listing currently deployed pods:
+`kubectl get pods`
+
+
 ## Usage
 
 **1. Clone this repository (if you haven't done it yet).** 
@@ -98,27 +118,7 @@ By default, Terraform tries to find your variables in the file named `terraform.
 
 2. Each time you edit `terraform.tfvars` to set your deployment configuration, run `terraform plan -out plan` to apply it instead of `terraform plan -var-file=example.tfvars -out plan`.  
 
-**5. Configure kubectl to manage your Kubernetes cluster.** 
-
-Manage your deployed Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
-```
-kubectl version --short --client
-```
-Kubectl uses a file named `config` to access Kubernetes clusters. Once you deployed a cluster with Terraform, the `config` file is automatically generated for the cluster in your project directory (`swiss-army-kube/example`). By default, kubectl checks `$HOME/.kube` for the `config` file, so move it there.  
-
-Alternatively, use an environment variable: 
-```
-export KUBECONFIG=.config:$HOME/.kube/config
-```
-To view your current cluster configuration:
-```
-kubectl config view 
-```
-Check that the deployment succeeded by listing currently deployed pods:
-`kubectl get pods`
-
-
-**6. Work with your EKS cluster.**
+**5. Work with your EKS Kubernetes cluster.**
 
 #### Make changes to Deployment
 
