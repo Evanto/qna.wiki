@@ -55,7 +55,7 @@ Configure and deploy as many projects as you want.
 
 ## Get started
 
-Install prerequisites, configure your project with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with Terraform commands:
+Visit our [Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) to install and configure prerequisites, set up your project deployment with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with Terraform commands:
 
 ``` 
 terraform init
@@ -65,4 +65,4 @@ terraform apply "plan"
 
 After deployment, manage your cluster with Terraform and Kubernetes CLI commands or AWS management console.
 
-See our [Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) to install prerequisites, configure and deploy your cluster. 
+ 
