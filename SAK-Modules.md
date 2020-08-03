@@ -1,4 +1,4 @@
-The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) directory contains Terraform modules. Modules are components you deploy your EKS cluster with. There are core modules that you can't deploy any cluster without and other modules that are optional.
+The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) directory contains Terraform modules that you can use in your projects. Modules are components you deploy your EKS cluster with. There are core modules that you can't deploy any cluster without and other modules that are optional.
 
 1.  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
     + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)
@@ -21,15 +21,15 @@ The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) 
 
 ### Core modules
  
-#### Kubernetes 
+#### 1. Kubernetes 
 
 Kubernetes module is used to deploy the EKS cluster in Amazon. It creates an autoscaling group (ASG) in selected accessibility zones.
 
-#### System
+#### 2. System
 
 System module configures an EKS cluster.
 
-#### Network
+#### 3. Network
 
 Network module is a VPC module for creating networks, load balancers, and gateways.
 
