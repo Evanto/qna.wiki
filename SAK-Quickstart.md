@@ -159,9 +159,9 @@ It will ignore Route 53 zone resources, Amazon RDS for Kubeflow, argo-artifacts 
 
 The Swiss Army Kube repository has three main directories that provide a minimal set of resources allowing to comfortably start the development of a new IaC project: 
 
-* `charts` - Local Helm repository for charts that could not be retrieved from public repositories.
-* `example` - the directory to be used as a template for your projects. Example project, include some modules and variables to deploy AWS EKS and install charts. Use as a template.
-* `modules` - Terraform modules.
+* `charts`  - local Helm repository for Helm charts that can't be retrieved from public repositories.
+* `example` - directory to be used as a template for your projects that includes configuration files for modules and variables.
+* `modules` - Terraform modules (must-have and optional) to deploy your cluster with.
 
 ### Project Structure (Example Directory) 
 
