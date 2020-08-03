@@ -1,6 +1,6 @@
 # Modules 
 
-Include some modules in your project, set variables, and deploy your cluster.
+To use modules in your cluster, include some in your project by uncommenting in the `modules.tf` file, set variables for these modules in the `example.tfvars` file, and deploy your cluster.
 
 The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) directory contains Terraform modules that you can use in your projects. Modules are components you deploy your EKS cluster with. There are core modules that you can't deploy any cluster without and other modules that are optional.
 
