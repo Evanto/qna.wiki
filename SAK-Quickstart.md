@@ -160,16 +160,23 @@ It will ignore Route 53 zone resources, Amazon RDS for Kubeflow, argo-artifacts 
 The Swiss Army Kube repository has three main directories that provide a minimal set of resources allowing to comfortably start the development of a new IaC project: 
 
 * `charts` - Local Helm repository for charts that could not be retrieved from public repositories.
-* `example` - Example project, include some modules and variables to deploy AWS EKS and install charts. Use as a template.
+* `example` - the directory to be used as a template for your projects. Example project, include some modules and variables to deploy AWS EKS and install charts. Use as a template.
 * `modules` - Terraform modules.
 
-The `example` directory contains a set of `.tf` files 
+### Project Structure (Example Directory) 
 
-* `main.tf` - data from modules
-* `modules.tf` - a list of modules and their redefined values
-* `providers.tf` - list of providers and their values
-* `variables.tf` - definition of variables used in modules and their default values
-* `example.tfvars` (which you can rename into `terraform.tfvars` for convenoence) - list of values for variables. Customize it for your project data!
+The swiss-army-kube/example` directory is a boilerplate for your projects. Use it as a template. You can rename this directory to your project name for convenience. Make as many projects as you need by cloning and modifying this directory.  
+
+To configure your project cluster for deployment, just include modules that you need and set variables in the `.tfvars` file before deploying your EKS cluster with Terraform commands. 
+
+The example directory contains a set of `.tf` files: 
+
+* `main.tf`        - data from modules
+* `modules.tf`     - a list of modules and their redefined values
+* `output.tf`      - 
+* `providers.tf`   - list of providers and their values
+* `variables.tf`   - definition of variables used in modules and their default values
+* `example.tfvars` - (rename into `terraform.tfvars` for convenience) - list of values for variables that you modify. 
 
  
 
