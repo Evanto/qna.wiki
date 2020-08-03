@@ -121,6 +121,16 @@ Check that the deployment succeeded by listing currently deployed pods:
 
 **6. Work with your EKS cluster.**
 
+#### Make changes to Deployment
+
+Apply changes:
+
+```
+terraform plan -out plan
+terraform apply plan
+```
+
+
 #### Teardown and Cleanup
 
 
