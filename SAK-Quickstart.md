@@ -75,8 +75,9 @@ To view your current cluster configuration:
 kubectl config view 
 ```
 Check that the deployment succeeded by listing currently deployed pods:
-`kubectl get pods`
-
+```
+kubectl get pods
+```
 
 ## Usage
 
