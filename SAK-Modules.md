@@ -27,7 +27,7 @@ The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) 
  
 #### 1. Kubernetes 
 
-Kubernetes module is used to deploy the EKS cluster in Amazon. It creates an autoscaling group (ASG) in selected accessibility zones.
+Kubernetes module is used to deploy the EKS cluster in Amazon. It creates an autoscaling group (ASG) of EC2 instances in selected accessibility zones and runs containers on those instances, maintaining and scaling them. 
 
 #### 2. System
 
