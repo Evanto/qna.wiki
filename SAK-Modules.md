@@ -31,7 +31,7 @@ Kubernetes module is used to deploy the EKS cluster in Amazon. It creates an aut
 
 #### 2. System
 
-System module configures an EKS cluster.
+System module configures an EKS cluster with addons - cert-manager, external-dns, saled-secrets, kube-state-metrics.
 
 #### 3. Network
 
