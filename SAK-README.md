@@ -46,7 +46,7 @@ Configure and deploy as many projects as you want.
    + Install prerequisites via script (MacOS users) or manually (other users)
    + Rename `example.tfvars` to `terraform.tfvars`
    + Configure `kubectl` 
-3. Configure your EKS cluster deployment
+3. Configure your EKS cluster deployment using example directory as a project template
    + Configure modules 
    + Configure variables 
 4. Deploy your EKS Kubernetes cluster with Terraform commands
