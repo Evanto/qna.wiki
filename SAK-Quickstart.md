@@ -83,11 +83,10 @@ terraform init
 terraform plan -var-file=example.tfvars -out plan
 terraform apply "plan"
 ```  
-* `terraform init` initializes Terraform working directory 
-* `terraform plan` generates and shows an execution plan
-* `terraform apply` builds infrastructure or applies changes to it 
-
-The `terraform plan -var-file=example.tfvars -out plan` command tells Terraform to use the `example.tfvars` file to source variables. 
+* `terraform init` initializes Terraform working directory.
+* `terraform plan` generates and shows an execution plan.
+* `terraform apply` builds infrastructure or applies changes to it.
+* `terraform plan -var-file=example.tfvars -out plan` tells Terraform to use the `example.tfvars` file to source variables. 
 
 Check [Terraform CLI Commands](https://www.terraform.io/docs/commands/index.html) for more info.
 
