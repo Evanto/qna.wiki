@@ -29,14 +29,16 @@ The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) 
 
 Kubernetes module is used to deploy the EKS cluster in Amazon. It creates an autoscaling group (ASG) of EC2 instances in selected accessibility zones and runs containers on those instances, maintaining and scaling them. 
 
-#### 2. System
+#### 2. Network
+
+Network module is a VPC module for creating networks, load balancers, and gateways.
+
+#### 3. System
 
 System module configures an EKS cluster with addons and Helm charts - cert-manager (ExternalDNS), external-dns, saled-secrets, kube-state-metrics. Cert-manager is a native Kubernetes certificate management addon to automate issuing and management of TLS certificates. ExternalDNS addon makes Kubernetes resources discoverable via public DNS servers. kube-state-metrics Helm Chart listens to the Kubernetes API server and generates metrics about the state of the objects (deployments, nodes and pods). sealed-secrets manages secretes. 
 
 
-#### 3. Network
 
-Network module is a VPC module for creating networks, load balancers, and gateways.
 
 ### Optional modules   
 
