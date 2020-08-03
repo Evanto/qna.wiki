@@ -43,6 +43,7 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 2. Install Prerequisites
    + Clone this repository
    + Install prerequisites via script (MacOS users) or manually (other users)
+   + Rename `example.tfvars` to `terraform.tfvars`
    + Configure `kubectl` 
 3. Configure your EKS cluster deployment
    + Configure modules 
