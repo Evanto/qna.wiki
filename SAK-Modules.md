@@ -1,5 +1,24 @@
 The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) directory contains Terraform modules. Modules are components you deploy your EKS cluster with. There are core modules that you can't deploy any cluster without and other modules that are optional.
 
+1.  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
+    + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)
+    + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins)
+2.  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress)
+    + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx)
+3.  [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow)
+4.  [kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)
+5.  [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging)
+    + [efk](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/efk)
+    + [loki](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/loki)
+6.  [monitoring](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring)
+    + [prometheus](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring/prometheus)
+7.  [network](https://github.com/provectus/swiss-army-kube/tree/master/modules/network)
+8.  [scaling](https://github.com/provectus/swiss-army-kube/tree/master/modules/scaling)
+9.  [storage](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage)
+    + [efs](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/efs)
+    + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)
+10. [system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)
+
 ### Core modules
  
 #### Kubernetes 
@@ -21,22 +40,5 @@ Network module is a VPC module for creating networks, load balancers, and gatewa
 
 Include some module in your project, set variables and deploy cluster.
 
-1.  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
-    + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)
-    + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins)
-2.  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress)
-    + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx)
-3.  [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow)
-4.  [kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)
-5.  [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging)
-    + [efk](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/efk)
-    + [loki](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/loki)
-6.  [monitoring](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring)
-    + [prometheus](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring/prometheus)
-7.  [network](https://github.com/provectus/swiss-army-kube/tree/master/modules/network)
-8.  [scaling](https://github.com/provectus/swiss-army-kube/tree/master/modules/scaling)
-9.  [storage](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage)
-    + [efs](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/efs)
-    + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)
-10. [system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)
+
 
