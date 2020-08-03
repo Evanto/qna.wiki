@@ -58,7 +58,7 @@ The [kfctl_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/
 
 An installation script for Linux users is to be done. At the moment use official guides linked above to install all prerequisites manually. You have to have them installed into the '/usr/local/bin' directory as a result.  
 
-### Configuring kubectl to manage your Kubernetes cluster.** 
+### Configuring kubectl to manage your Kubernetes cluster 
 
 Manage your deployed Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
 ```
