@@ -37,6 +37,7 @@ Swiss Army Kube makes deploying, scaling, and managing machine learning systems 
 
 ## How it works
 
+Configure and deploy as many projects as you want. 
 
 1. Sign up for Amazon account
    + Create and configure an IAM user
