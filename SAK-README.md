@@ -11,7 +11,7 @@ Swiss Army Kube (SAK) is an open-source IaC (Infrastructure as Code) collection 
 
 Swiss Army Kube uses Terraform to describe the desired state of your infrastructure (resources that need to be provisioned like IAM roles, ASG, Route53, subnets, etc.) and build a Kubernetes cluster on AWS EC2 instances.   
 
-SAK provides an example directory that you can use as an easily modifiable template to set up cluster deployment in minutes. All you need is to edit a couple of files to include modules and set variables. This way you can provision multiple dedicated EKS Kubernetes clusters with different configurations of modules, variables, networks, and Kubernetes versions.
+SAK provides an example directory that you can use as an easily modifiable template to set up your cluster deployment configuration in minutes. All you need is to edit a couple of files to include modules and set variables. This way you can provision multiple dedicated EKS Kubernetes clusters with different configurations of modules, variables, networks, and Kubernetes versions.
 
 We believe that any developer or organization should be able to focus on their applications without having to worry too much about the nitty-gritty of infrastructure deployment.
 
