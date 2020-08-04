@@ -58,7 +58,7 @@ Configure and deploy as many projects as you want.
    + Configure modules 
    + Configure variables 
 4. Deploy your EKS Kubernetes cluster with Terraform commands
-5. Manage your EKS Kubernetes cluster 
+5. Manage your EKS Kubernetes cluster and deploy your containerized apps on it
 <br>
 
 ## Get started
