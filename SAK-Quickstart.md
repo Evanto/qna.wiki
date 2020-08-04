@@ -71,6 +71,11 @@ Alternatively, use an environment variable:
 ```
 export KUBECONFIG=.config:$HOME/.kube/config
 ```
+To view Kubernetes cluster details:
+```
+kubectl cluster-info
+``` 
+
 To view your current cluster configuration:
 ```
 kubectl config view 
