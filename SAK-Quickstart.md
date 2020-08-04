@@ -60,7 +60,8 @@ An installation script for Linux users is to be done. At the moment use official
 
 ### Configuring kubectl to manage your Kubernetes cluster 
 
-Manage your deployed Kubernetes cluster with kubectl CLI. Make sure that the kubectl version is within one minor version of your cluster's API server:
+kubectl is a CLI for Kubernetes cluster management. Make sure that the kubectl client version is within one minor version of your cluster's API server:
+
 ```
 kubectl version --short
 ```
