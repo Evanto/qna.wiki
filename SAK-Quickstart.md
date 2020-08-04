@@ -84,7 +84,7 @@ Check that the deployment succeeded by listing currently deployed pods:
 ```
 kubectl get pods
 ```
-To double-check successful deployment, open the URL you provided in `example.tfvars`.
+
 
 ## Usage
 
