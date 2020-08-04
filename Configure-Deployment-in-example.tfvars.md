@@ -1,4 +1,4 @@
-# example.tfvars
+# Configure Deployment in example.tfvars
 
 Contents
 
