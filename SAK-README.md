@@ -1,5 +1,5 @@
 <!-- Delete on release branches -->
-<img src='https://raw.githubusercontent.com/provectus/swiss-army-kube/master/logo-swiss-army.png?token=AE7LHFSQMII5MMFZPBYBR227GKEMC' height='104'>
+<img src='https://raw.githubusercontent.com/provectus/swiss-army-kube/master/logo-swiss-army.png?token=AE7LHFSQMII5MMFZPBYBR227GKEMC' height='114'>
 
 <!-- Delete on release branches -->
 <!-- CORTEX_VERSION_README_MINOR -->
