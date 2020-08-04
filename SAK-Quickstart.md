@@ -76,7 +76,7 @@ To view Kubernetes cluster details:
 kubectl cluster-info
 ``` 
 
-To view your current cluster configuration:
+To view your current cluster configuration (shows merged kubeconfig settings or a specified kubeconfig file):
 ```
 kubectl config view 
 ```
