@@ -130,7 +130,7 @@ By default, Terraform tries to find your variables in the file named `terraform.
 
 #### Make changes to Deployment
 
-Apply changes:
+Apply changes (run after every change of your infrastructure in `example.tfvars`):
 
 ```
 terraform plan -out plan
