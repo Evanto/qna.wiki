@@ -68,7 +68,7 @@ Visit our [Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) to ins
 
 ``` 
 terraform init
-terraform plan -var-file=example.tfvars -out plan
+terraform plan -out plan
 terraform apply "plan"
 ```  
 
