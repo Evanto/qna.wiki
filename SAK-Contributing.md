@@ -13,12 +13,12 @@ To get involved with documentation:
 
 Overview
 
-* Fork the SAK repo 
-* Make changes to your fork
-* Create a PR 
-* Wait for your PR to get reviewed 
-* Edit the PR to address the feedback (if any) 
-* See your PR getting merged
+* 1. Fork this repo 
+* 2. Make changes to your fork
+* 3. Create a PR 
+* 4. Wait for your PR to get reviewed 
+* 5. Edit the PR to address the feedback (if any) 
+* 6. See your PR getting merged
 
 You can click the Fork button in the upper-right area of the screen to create a copy of this repository in your GitHub account. This copy is called a fork. Make any changes you want in your fork, and when you are ready to send those changes to us, go to your fork and create a new pull request to let us know about it.
 
