@@ -9,18 +9,18 @@
 *  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress) (empty Readme)
     + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx) (has short annotation)
 *   [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow) (has short Readme)
-*   **[kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)**
-*   [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging)
-    + [efk](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/efk)
-    + [loki](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/loki)
-*   [monitoring](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring)
-    + [prometheus](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring/prometheus)
-*   **[network](https://github.com/provectus/swiss-army-kube/tree/master/modules/network)**
-*   [scaling](https://github.com/provectus/swiss-army-kube/tree/master/modules/scaling)
-*   [storage](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage)
-    + [efs](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/efs)
-    + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)
-*  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)** 
+*   **[kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)** (has short annotation)
+*   [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging) (empty Readme)
+    + [efk](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/efk) (empty Readme)
+    + [loki](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/loki) (empty Readme)
+*   [monitoring](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring) (empty Readme)
+    + [prometheus](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring/prometheus) (no Readme)
+*   **[network](https://github.com/provectus/swiss-army-kube/tree/master/modules/network)** (empty Readme)
+*   [scaling](https://github.com/provectus/swiss-army-kube/tree/master/modules/scaling) (no Readme)
+*   [storage](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage) (no Readme)
+    + [efs](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/efs) (empty Readme)
+    + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx) (no Readme)
+*  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)** (has short annotation)
 
 ## References
 
