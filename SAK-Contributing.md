@@ -23,11 +23,13 @@ Overview
 
 To fork this repository, click the Fork button in the upper-right area of the screen. This will create a fork - a copy of this repository in your GitHub account.  
 
-Work with the fork locally or right on GitHub. Make any changes you want in your fork. Once you're finished making changes and are ready to send them to us, go to your fork and create a pull request to let us know about it.
+Work with the fork. If your changes are larger than a few lines, work from a local fork. Make any changes you want in your fork. Once you're finished making changes and are ready to send them to us, go to your fork and create a pull request to let us know about it.
 
 Once your pull request is created, a Swiss Army Kube reviewer will take responsibility for providing clear, actionable feedback. Edit your pull request to address the feedback that has been provided to you by our reviewer. Note that you may get feedback from more than one reviewer.  
 
 Once the stream of back and forth of comments and edits of your PR has dried up, and your PR is approved by the reviewer, it gets accepted and merged with this repository. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time can vary based on circumstances.
+
+
 
 
 ## Current state of Modules documentation
