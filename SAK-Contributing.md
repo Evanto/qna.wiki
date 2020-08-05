@@ -3,11 +3,11 @@
 
 ## Contribute to Readmes of SAK Modules
 
-*  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
-    + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)
-    + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins)
-*  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress)
-    + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx)
+*  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd) (no Readme)
+    + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo) (no Readme)
+    + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins) (no Readme)
+*  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress) (empty Readme)
+    + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx) (has short annotation)
 *   [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow)
 *   **[kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)**
 *   [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging)
