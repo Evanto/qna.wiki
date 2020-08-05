@@ -1,6 +1,6 @@
 # Configure Deployment in example.tfvars
 
-Contents
+## Contents
 
 - [Variables](#Variables)
 - [Variables of Worker Nodes (Overview)](#nodevars)
