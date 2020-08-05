@@ -20,7 +20,6 @@ Overview
 5. Edit the PR to address the feedback (if any) 
 6. See your PR getting merged
 
-### Fork 
 
 To fork this repository, click the Fork button in the upper-right area of the screen. This will create a fork - a copy of this repository in your GitHub account.  
 
