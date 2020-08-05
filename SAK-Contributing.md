@@ -8,7 +8,7 @@
     + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins) (no Readme)
 *  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress) (empty Readme)
     + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx) (has short annotation)
-*   [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow)
+*   [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow) (has short Readme)
 *   **[kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)**
 *   [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging)
     + [efk](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/efk)
