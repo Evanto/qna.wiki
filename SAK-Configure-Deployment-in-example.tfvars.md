@@ -3,7 +3,7 @@
 Contents
 
 - [Variables](#Variables)
-- [Variables of Worker Nodes](#nodevars)
+- [Variables of Worker Nodes (Overview)](#nodevars)
 - [Variables of On-Demand Instances](#ondemvars)
 - [Variables of Spot Instances](#spotvars)
 
