@@ -13,12 +13,12 @@ To get involved with documentation:
 
 Overview
 
-* 1. Fork this repo 
-* 2. Make changes to your fork
-* 3. Create a PR 
-* 4. Wait for your PR to get reviewed 
-* 5. Edit the PR to address the feedback (if any) 
-* 6. See your PR getting merged
+1. Fork this repo 
+2. Make changes to your fork
+3. Create a PR 
+4. Wait for your PR to get reviewed 
+5. Edit the PR to address the feedback (if any) 
+6. See your PR getting merged
 
 - [x] See your PR getting merged
 
