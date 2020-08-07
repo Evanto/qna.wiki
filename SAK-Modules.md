@@ -27,7 +27,7 @@ Some of the modules are core modules that you can't deploy any cluster without. 
     + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)
 *  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)**
 
-### Core modules
+### Core Modules
  
 #### 1. Kubernetes 
 
@@ -44,18 +44,19 @@ System module configures an EKS cluster with addons and Helm charts - cert-manag
  
 
 
-### Optional modules   
+### Optional Modules   
 
 Other (non-core) modules are optional. You can include them in your project by uncommenting them in the `modules.tf` file and setting variables for them in the `example.tfvars` file. You can also add your own modules to include in your cluster deployments.
 
 
 #### CI/CD Stack
 #### Ingress Stack
+#### Kubeflow Stack
+#### Kubernetes Stack
 #### Logging Stack
 #### Monitoring Stack
-#### Network Stack
+#### Scaling Stack
+#### Storage Stack 
  
-kubeflow
-kubernetes
 
 
