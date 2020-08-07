@@ -49,8 +49,13 @@ System module configures an EKS cluster with addons and Helm charts - cert-manag
 Other (non-core) modules are optional. You can include them in your project by uncommenting them in the `modules.tf` file and setting variables for them in the `example.tfvars` file. You can also add your own modules to include in your cluster deployments.
 
 
-
-
-
+#### CI/CD Stack
+#### Ingress Stack
+#### Logging Stack
+#### Monitoring Stack
+#### Network Stack
+ 
+kubeflow
+kubernetes
 
 
