@@ -4,7 +4,7 @@
 
 ## Getting Started
 
-Swiss Army Kube documentation welcomes improvements from all contributors, new and experienced. Anyone can open an issue about documentation, or contribute a change with a pull request (PR) to the `github.com/provectus/swiss-army-kube` repository. All you need it being comfortable with GitHub and git to work effectively in the SAK community.
+Swiss Army Kube documentation welcomes improvements from all contributors, new and experienced. Anyone can open an issue about documentation, or contribute a change with a pull request (PR) to the `github.com/provectus/swiss-army-kube` repository. All you need is being comfortable with GitHub and git.
 
 To get involved with documentation:
 
@@ -20,17 +20,7 @@ To get involved with documentation:
 4. Wait for your PR to get reviewed 
 5. Edit the PR to address the feedback (if any) 
 6. See your PR getting merged
-
  
-Open a Pull Request
-
-1. Fork this repo 
-2. Make changes to your fork
-3. Create a PR 
-4. Wait for your PR to get reviewed 
-5. Edit the PR to address the feedback (if any) 
-6. See your PR getting merged
-
 To fork this repository, click the Fork button in the upper-right area of the screen. This will create a fork - a copy of this repository in your GitHub account.  
 
 Work with the fork. If your changes are larger than a few lines, work from a local fork (install git, create a local clone, and set the upstream). Make any changes you want in your fork. Once you're finished making changes and are ready to send them to us, go to your fork and create a pull request to let us know about it.
