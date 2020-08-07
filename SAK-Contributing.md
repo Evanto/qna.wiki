@@ -13,7 +13,7 @@ To get involved with documentation:
 1. Fork this repo 
 2. Clone it to your local machine (`git clone`)  
 3. Create a branch against master (`git checkout -b featurename`) 
-4. Make changes 
+4. Make changes in the branch
 5. Commit your changes (`git commit -am 'Added a feature'`) 
 6. Push your changes to GitHub (`git push origin feature`)  
 7. Open a Pull Request 
