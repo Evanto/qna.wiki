@@ -10,7 +10,7 @@ add your current user to the 'docker' group:
 ```
 exec su -l $USER
 ```
-Check that your user is now added to the 'docker' group:
+Check that your user belongs to the 'docker' group now:
 ```
 groups
 ```
