@@ -16,5 +16,8 @@ groups
 ```
 The 'docker' group should be now listed in the output among other groups your current user belongs to. 
 
+Links: 
+* [Can't add user to docker group](https://stackoverflow.com/questions/56305613/cant-add-user-to-docker-group)
+
 ```
 ```
