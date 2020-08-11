@@ -17,13 +17,17 @@ groups
 The 'docker' group should be now listed in the output among other groups your current user belongs to. 
 
 NB:
-There are many ways of adding the current user to a group. Most of them require to reload your shell in order for the change to take effect. We use a command that doesn't need that to avoid starting a new shell. It creates a new subshell with loaded changes and replaces your current shell with it. One more command that does the same thing is: 
+There are many ways of adding the current user to a group. Most of them require you to reload (close and open again) your shell (terminal) in order for the change to take effect. We use a command that doesn't need that to avoid starting a new shell. It creates a new subshell with loaded changes and replaces your current shell with it. One more command that does the same thing is:
+
 ```
 newgrp docker
+```
+
+Example of a command that does the same but requires shell reloading: 
+```
+sudo gpasswd -a username docker
 ```
 
 Links: 
 * [Can't add user to docker group](https://stackoverflow.com/questions/56305613/cant-add-user-to-docker-group)
 
-```
-```
