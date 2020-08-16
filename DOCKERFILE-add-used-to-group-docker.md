@@ -23,7 +23,7 @@ There are many ways of adding the current user to a group. Most of them require 
 newgrp docker
 ```
 
-Example of a command that does the same but requires shell reloading: 
+Example of a command that does the same but requires shell reloading after: 
 ```
 sudo gpasswd -a username docker
 ```
