@@ -133,7 +133,7 @@ kubectl get pods
 
 **6. Work with your EKS Kubernetes cluster.**
 
-#### Make changes to Deployment
+#### Making changes to Deployment
 
 Apply changes (run after every change of your infrastructure in `example.tfvars`):
 
