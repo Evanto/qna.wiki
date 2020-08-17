@@ -67,7 +67,7 @@ An installation script for Linux users is to be done. At the moment use official
 
 ### 1. Clone this repository 
 
-Clone this repo if you haven't done this before. 
+Clone this repo if you haven't done it yet: 
 
 ``` 
 git clone https://github.com/provectus/swiss-army-kube.git
