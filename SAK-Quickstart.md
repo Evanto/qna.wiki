@@ -65,7 +65,9 @@ An installation script for Linux users is to be done. At the moment use official
 
 ## Usage
 
-### 1. Clone this repository (if you haven't done it yet) 
+### 1. Clone this repository 
+
+Clone this repo if you haven't done this before. 
 
 ``` 
 git clone https://github.com/provectus/swiss-army-kube.git
