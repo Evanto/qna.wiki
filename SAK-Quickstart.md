@@ -81,7 +81,7 @@ The `example` directory contains the project structure. You can use it as is or 
 
 ### 3. Configure your EKS cluster 
 
-Edit the `example.tfvars` to set variables according to your project requirements. Check the [example.tfvars](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) documentation to learn more.
+Edit the `example.tfvars` to set variables according to your project requirements. Check the [example.tfvars](https://github.com/Evanto/qna/wiki/SAK-example.tfvars) page to learn more.
 
 ### 4. Deploy your pre-configured EKS cluster on Amazon with Terraform commands 
 
