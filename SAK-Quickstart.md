@@ -4,7 +4,7 @@
 
 - [Prerequisites](#prerequisites)
 - [Usage](#usage)
-- [Repository Structure](#repository_structure)
+- [Repository Structure](#repostructure)
  
 
 ## Prerequisites
@@ -166,6 +166,7 @@ bash swiss-army-kube/example/destroy.sh
 
 It will ignore Route 53 zone resources, Amazon RDS for Kubeflow, argo-artifacts S3 bucket. Run the script, then destroy these objects manually one by one.
 
+<a name="repostructure"></a>
 ## Repository Structure
 
 The Swiss Army Kube repository has three main directories that provide a minimal set of resources allowing to comfortably start the development of a new IaC project: 
