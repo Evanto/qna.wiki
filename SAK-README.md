@@ -53,12 +53,12 @@ Configure and deploy as many projects as you want.
    + Clone this repository
    + Install prerequisites via script (MacOS users) or manually (other users)
    + Rename `example.tfvars` to `terraform.tfvars`
-   + Configure `kubectl` 
 3. Configure your EKS cluster deployment using example directory as a project template
    + Configure modules 
    + Configure variables 
 4. Deploy your EKS Kubernetes cluster with Terraform commands
-5. Manage your EKS Kubernetes cluster and deploy your containerized apps on it
+5. Configure `kubectl` to manage your Kubernetes cluster 
+6. Manage your EKS Kubernetes cluster and deploy your containerized apps on it
 <br>
 
 ## Get started
