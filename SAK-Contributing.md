@@ -16,6 +16,7 @@ All you need is being comfortable with GitHub and git.
 
 ## Contributing Issues
 ## Contributing Pull Requests (PRs)
+The step-by-step workflow of contributing a PR is this:
 
 1. Fork this repo 
 2. Clone it to your local machine (`git clone`)  
