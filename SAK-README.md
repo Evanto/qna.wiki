@@ -3,7 +3,7 @@
 
 <!-- Delete on release branches -->
 <!-- Swiss-Army-Kube_README -->
-[Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) • [Modules](https://github.com/Evanto/qna/wiki/SAK-Modules) • [Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-Configure-Deployment-in-example.tfvars) • [Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting) • [Provectus](https://provectus.com/)
+[Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) • [Modules](https://github.com/Evanto/qna/wiki/SAK-Modules) • [Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-Configure-Deployment-in-example.tfvars) • [Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting) • [Contribute](https://github.com/Evanto/qna/wiki/SAK-Contributing) • [Provectus](https://provectus.com/)
 
 # Swiss Army Kube - free IaC tool for easy EKS Kubernetes cluster deployment.  
 
