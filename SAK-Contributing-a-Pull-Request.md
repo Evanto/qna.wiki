@@ -6,16 +6,15 @@ This guide is written for contributing to documentation and doesn't contain any 
 
 Step-by-step Workflow:
 
-1. Fork this repo 
-2. Clone it to your local machine (`git clone`)  
-3. Create a branch against master (`git checkout -b featurename`) 
-4. Make changes in the branch
+1. Fork and clone this repo (`git clone`)  
+2. Create a branch against master (`git checkout -b featurename`) 
+3. Make changes in the branch
+4.
 5. Commit your changes (`git commit -am 'Added a feature'`) 
 6. Push your changes to GitHub (`git push origin feature`)  
-7. Open a Pull Request 
-4. Wait for your PR to get reviewed 
-5. Edit the PR to address the feedback (if any) 
-6. See your PR getting merged
+7. Open a Pull Request and wait for your PR to get reviewed 
+8. Edit the PR to address the feedback (if any) 
+9. See your PR getting merged
 
 ### Fork and Clone this Repository
 
