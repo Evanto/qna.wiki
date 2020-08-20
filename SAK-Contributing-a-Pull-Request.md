@@ -16,10 +16,19 @@ Step-by-step Workflow:
 8. Edit the PR to address the feedback (if any) 
 9. See your PR getting merged
 
-### Fork and Clone this Repository
+### 1. Fork and Clone this Repository
 
 1. Fork this GitHub repository: on GitHub, navigate to the main page of the repository and click the Fork button in the upper-right area of the screen. This will create a fork (a copy of this repository in your GitHub account). 
 2. Clone the fork by running in your terminal:
 ```
 git clone https://github.com/your-username/your-forked-repository
 ```
+
+### 2. Create a New Branch
+### 3. Make Changes
+### 4. Use Linter for Correct Syntax & Formatting
+### 5. Commit Changes
+### 6. Push Changes to GitHub
+### 7. Open Pull Request
+### 8. Address Feedback
+### 9. Get Your PR Merged
