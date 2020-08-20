@@ -9,7 +9,7 @@ Step-by-step Workflow:
 1. Fork and clone this repo (`git clone`)  
 2. Create a branch against master (`git checkout -b featurename`) 
 3. Make changes in the branch
-4.
+4. Use Linter to ensure accuracy
 5. Commit your changes (`git commit -am 'Added a feature'`) 
 6. Push your changes to GitHub (`git push origin feature`)  
 7. Open a Pull Request and wait for your PR to get reviewed 
