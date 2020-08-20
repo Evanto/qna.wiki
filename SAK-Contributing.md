@@ -1,6 +1,6 @@
 Надо какую то рыбу или спеку. Обязательно описание, пример конфигурации и может ещё что
 
-# Contributing
+# Contributing Guide
 
 ## What You Can Help With
 
