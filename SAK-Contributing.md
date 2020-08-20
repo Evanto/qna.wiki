@@ -61,7 +61,7 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
     + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)                  (no Readme)
 *  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)**                   (has short annotation)
 
-## Structure of README.md Files for Modules
+## Structure of a Module's README.md File
 
 Approximate structure of a README.md document should be like this:
 
