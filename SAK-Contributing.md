@@ -14,8 +14,7 @@ Swiss Army Kube documentation welcomes improvements from all contributors, new a
 
 All you need is being comfortable with GitHub and git.
 
-To get involved with documentation:
-
+## Contributing Issues
 ## Contributing Pull Requests (PRs)
 
 1. Fork this repo 
