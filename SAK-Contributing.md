@@ -40,7 +40,7 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
 
 
 
-## Current state of Modules documentation
+## Current state of Modules Documentation
 
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)                           (no Readme)
     + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)                   (no Readme)
@@ -60,6 +60,18 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
     + [efs](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/efs)                  (empty Readme)
     + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)                  (no Readme)
 *  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)**                   (has short annotation)
+
+## Structure of README.md Files for Modules
+
+Approximate structure of a README.md document should be like this:
+
+* Module Description
+* Implementation
+* Usage
+* Configuration
+* Overrides
+
+You can add subsections to this structure. In some cases, modules won't need some of these sections or require additional ones.   
 
 #### Examples of Contribute docs
 
