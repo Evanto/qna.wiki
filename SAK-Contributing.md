@@ -2,6 +2,10 @@
 
 # Contribute to Readmes of SAK Modules
 
+## Things You Can Help With
+
+Currently, we accept contributions to the documentation of modules, specifically README.md files of each module. 
+
 ## Getting Started
 
 Swiss Army Kube documentation welcomes improvements from all contributors, new and experienced. Anyone can open an issue about documentation, or contribute a change with a pull request (PR) to the `github.com/provectus/swiss-army-kube` repository. All you need is being comfortable with GitHub and git.
