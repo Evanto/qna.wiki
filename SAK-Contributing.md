@@ -1,6 +1,6 @@
 Надо какую то рыбу или спеку. Обязательно описание, пример конфигурации и может ещё что
 
-# Contribute to Readmes of SAK Modules
+# Contributing
 
 ## Things You Can Help With
 
