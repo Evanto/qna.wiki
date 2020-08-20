@@ -15,7 +15,7 @@ SAK provides an example directory that you can use as an easily modifiable templ
 
 We believe that any developer or organization should be able to focus on their applications without having to worry too much about the nitty-gritty of infrastructure deployment.
 
-Currently, Swiss Army Kube is available for the [Amazon EKS (Elastic Container Service) for Kubernetes](https://aws.amazon.com/eks/) cluster only. We plan to expand to other platforms soon. 
+Currently, Swiss Army Kube is available for the [Amazon EKS (Elastic Kubernetes Service) for Kubernetes](https://aws.amazon.com/eks/) cluster only. We plan to expand to other platforms soon. 
 
 <br>
 
