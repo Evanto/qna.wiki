@@ -63,7 +63,7 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
 
 ## Structure of a Module's README.md File
 
-Approximate structure of a README.md document should be like this:
+Approximate structure of a README.md document should be:
 
 * Module Description
 * Implementation
