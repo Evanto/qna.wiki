@@ -73,4 +73,9 @@ terraform apply "plan"
 
 After deployment, manage your cluster with Terraform and Kubernetes CLI commands or AWS management console.
 
+## Contributing
+
+Contributing to Swiss Army Kube is very welcome. Currently, we're looking for contributions to the documentation of Modules. 
+[Contribute](https://github.com/Evanto/qna/wiki/SAK-Contributing)
+
  
