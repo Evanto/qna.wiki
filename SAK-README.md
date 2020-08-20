@@ -37,7 +37,7 @@ Currently, Swiss Army Kube is available for the [Amazon EKS (Elastic Kubernetes 
 ### Scale
 
 * Configure and deploy as many projects as you need fast and easy
-* Scale the deployment by adding new modules
+* Scale deployments by adding new modules
 * Reduce your cloud infrastructure spend with spot instances 
 * Maximize your workload cost-efficiency 
 
