@@ -42,6 +42,8 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
 
 ## Current state of Modules Documentation
 
+Please select a module to contribute:
+
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)                           (no Readme)
     + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)                   (no Readme)
     + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins)             (no Readme)
