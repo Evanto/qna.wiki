@@ -9,7 +9,7 @@ Currently, we accept contributions to the documentation of modules, specifically
 ## Getting Started
 
 Swiss Army Kube documentation welcomes improvements from all contributors, new and experienced. Anyone can contribute to the `github.com/provectus/swiss-army-kube` repository in these two ways: 
-1. Open an issue about documentation
+1. Open an issue about the documentation
 2. Propose a change with a pull request (PR) 
 
 All you need is being comfortable with GitHub and git.
