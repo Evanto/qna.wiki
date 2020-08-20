@@ -15,6 +15,9 @@ Swiss Army Kube documentation welcomes improvements from all contributors, new a
 All you need is being comfortable with GitHub and git.
 
 ## Contributing Issues
+
+Find an [issue](https://github.com/provectus/swiss-army-kube/issues) to work on or create your own. If you are a new contributor take a look at issues marked with good first issue.
+
 ## Contributing Pull Requests (PRs)
 The step-by-step workflow of contributing a PR is this:
 
