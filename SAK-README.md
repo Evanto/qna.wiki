@@ -24,7 +24,7 @@ Currently, Swiss Army Kube is available for the [Amazon EKS (Elastic Kubernetes 
 ### Deploy
 
 * Provision an AWS EKS cluster in minutes
-* Use existing projects structure to set up your infrastructure
+* Use existing project structure to set up your infrastructure
 * Configure your deployment in a single `.tfvars` file
 * Add and configure modules in a single `.tf` file 
 
