@@ -57,7 +57,7 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
     + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)                  (no Readme)
 *  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)**                   (has short annotation)
 
-## References
+#### Examples of Contribute docs
 
 * [Terraform](https://www.terraform.io/docs/extend/community/contributing.html)
 * [Kubernetes](https://kubernetes.io/docs/contribute/)
