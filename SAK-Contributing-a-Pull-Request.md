@@ -32,3 +32,5 @@ git clone https://github.com/your-username/your-forked-repository
 ### 7. Open Pull Request
 ### 8. Address Feedback
 ### 9. Get Your PR Merged
+
+Once your PR got accepted by one of the repository owners, it gets merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release. 
