@@ -17,9 +17,7 @@ Swiss Army Kube documentation welcomes improvements from all contributors, new a
 
 All you need is being comfortable with GitHub and Git.
 
-If you want to contribute minor changes like fixing typos or adding a couple of sentences, you can use GitHub only and do your edits from your local fork. Fork this repository, make changes to existing README files right in the browser, and open a pull request. 
-
-However, for more complex changes create a local clone of your fork and work locally before committing and pushing your changes. 
+If you want to contribute minor changes like fixing typos or adding a couple of sentences, you can use GitHub only and do your edits from your local fork. Fork this repository, make changes to existing README files right in the browser, and open a pull request. However, for more complex changes create a local clone of your fork and work locally before committing and pushing your changes. 
 
 ## Contributing Issues
 
@@ -41,14 +39,9 @@ Step-by-step Workflow:
 8. Edit the PR to address the feedback (if any) 
 9. See your PR getting merged
  
- 
-Work with the fork. If your changes are larger than a few lines, work from a local fork (install git, create a local clone, and set the upstream). Make any changes you want in your fork. Once you're finished making changes and are ready to send them to us, go to your fork and create a pull request to let us know about it.
-
 Once your pull request is created, a Swiss Army Kube reviewer will take responsibility for providing clear, actionable feedback. Edit your pull request to address the feedback that has been provided to you by our reviewer. Note that you may get feedback from more than one reviewer.  
 
 Once the stream of back and forth of comments and edits of your PR has dried up, and your PR is approved by the reviewer, it gets accepted and merged with this repository. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time can vary based on circumstances.
-
-
 
 
 ## Select a Module to Contribute
