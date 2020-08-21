@@ -34,7 +34,19 @@ git clone https://github.com/provectus/swiss-army-kube.git
 
 ### 2. Create a New Branch
 It is important to make all your changes in a separate branch created off the master branch. 
-Before any modifications of the repository, you've just cloned, create a new branch off of the master branch. Give it a descriptive name. 
+Before any modifications to the repository that you've just cloned, create a new branch off of the master branch. 
+#### Brunch Naming Conventions
+Give it a descriptive name so that others working on the project understand what you are working on. The name must include the name of the module that you're contributing to. 
+
+```
+cd swiss-army-kube
+
+```
+Create a new brunch off of the current one and switch to it:
+```
+git checkout -b yournewbranchname
+
+```
 
 ### 3. Make Changes
 ### 4. Use Linter for Correct Syntax & Formatting
