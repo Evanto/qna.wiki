@@ -41,7 +41,7 @@ Once your PR got accepted by one of the repository owners, it gets merged with t
 #### Links to example contributing guides
 * [Setting guidelines for repository contributors](https://docs.github.com/en/github/building-a-strong-community/setting-guidelines-for-repository-contributors)
 * [Cloning a repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
-* []()
+* [How To Create a Pull Request on GitHub](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github)
 * []()
 * []()
 * []()
