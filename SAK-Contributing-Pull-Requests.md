@@ -56,15 +56,16 @@ This way you can switch between multiple branches when you work on multiple feat
 
 ### 3. Make Changes
 
-Make all changes you want to propose locally in dedicated branches. Commit changes often. 
+Make all changes you want to propose locally in dedicated branches. 
+### 4. Use Linter for Correct Syntax & Formatting
+### 5. Commit Changes
+Commit changes often. 
 
 ```
 git add .
 git status
 git commit -m "Added description"
 ```
-### 4. Use Linter for Correct Syntax & Formatting
-### 5. Commit Changes
 ### 6. Push Changes to GitHub
 ### 7. Open Pull Request
 ### 8. Address Feedback
