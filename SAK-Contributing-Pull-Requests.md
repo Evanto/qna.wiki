@@ -27,9 +27,10 @@ Step-by-step Workflow:
 In order to contribute to an open-source project, you need to make your own copy of the repository you're going to contribute to. You do this by forking the repository to your GitHub account and then cloning the fork to your local machine. 
 
 1. Fork this GitHub repository: on GitHub, navigate to the [main page of the repository](https://github.com/provectus/swiss-army-kube) and click the Fork button in the upper-right area of the screen. This will create a fork (a copy of this repository in your GitHub account). 
-2. Clone the fork by running in your terminal:
+2. Clone the fork and switch to the project directory by running in your terminal:
 ```
 git clone https://github.com/provectus/swiss-army-kube.git
+cd swiss-army-kube
 ```
 
 ### 2. Create a New Branch
@@ -38,15 +39,12 @@ Before any modifications to the repository that you've just cloned, create a new
 #### Brunch Naming Conventions
 Give it a descriptive name so that others working on the project understand what you are working on. The name must include the name of the module that you're contributing to. 
 
-```
-cd swiss-army-kube
-
-```
 Create a new brunch off of the current one and switch to it:
 ```
 git checkout -b yournewbranchname
 
 ```
+
 
 ### 3. Make Changes
 ### 4. Use Linter for Correct Syntax & Formatting
