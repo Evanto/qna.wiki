@@ -1,6 +1,12 @@
 # SAK Contributing Pull Requests
 
-This guide is written for contributing to documentation and doesn't contain any instructions on installing software prerequisites. To install Swiss Army Kube or any of its modules, please refer to their respective official documentation. Еhis guide assumes that you have git installed on your machine and you have a GitHub account. 
+This guide is written for contributing to documentation and doesn't contain any instructions on installing software prerequisites. To install Swiss Army Kube or any of its modules, please refer to their respective official documentation. 
+
+## Prerequisites
+* Git installed on your local machine
+* GitHub account 
+
+This guide assumes that you have Git installed on your machine and you have a GitHub account. 
 
 ## Contribution Workflow
 
