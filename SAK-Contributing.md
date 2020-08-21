@@ -22,6 +22,9 @@ All you need is being comfortable with GitHub and git.
 Find an [issue](https://github.com/provectus/swiss-army-kube/issues) to work on or create your own. If you are a new contributor take a look at issues marked with `good first issue`.
 
 ## Contributing Pull Requests (PRs)
+
+* [Contributing Pull Requests](https://github.com/Evanto/qna/wiki/SAK-Contributing-Pull-Requests)
+
 The step-by-step workflow of contributing a PR is this:
 
 1. Fork this repo 
