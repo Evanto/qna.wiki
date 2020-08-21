@@ -59,6 +59,11 @@ This way you can switch between multiple branches when you work on multiple feat
 
 Make changes you want to propose. Make sure you do this is dedicated branches based on the master branch. 
 ### 4. Use Linter for Correct Syntax & Formatting
+
+When applicable, use linters for Terraform to ensure proper formatting before you push your changes:
+* **tflint** - to ensure the correctness of Terraform syntax. 
+* 
+
 ### 5. Commit Changes
 Commit changes often. 
 
