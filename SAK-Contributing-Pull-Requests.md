@@ -39,10 +39,15 @@ Before any modifications to the repository that you've just cloned, create a new
 #### Brunch Naming Conventions
 Give it a descriptive name so that others working on the project understand what you are working on. The name must include the name of the module that you're contributing to. 
 
-Create a new brunch off of the current one and switch to it:
+Create a new branch off of the current one and switch to it:
 ```
-git checkout -b yournewbranchname
+git checkout -b newbranchname
 ```
+To check that you're on the correct branch: 
+```
+git branch
+```
+
 To switch between branches, use the same command without the `-b` flag. For example, to switch back to the master branch: 
 ```
 git checkout master
