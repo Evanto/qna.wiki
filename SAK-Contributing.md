@@ -25,18 +25,17 @@ Find an [issue](https://github.com/provectus/swiss-army-kube/issues) to work on 
 
 * [Contributing Pull Requests](https://github.com/Evanto/qna/wiki/SAK-Contributing-Pull-Requests)
 
-The step-by-step workflow of contributing a PR is this:
+Step-by-step Workflow:
 
-1. Fork this repo 
-2. Clone it to your local machine (`git clone`)  
-3. Create a branch against master (`git checkout -b featurename`) 
-4. Make changes in the branch
+1. Fork and clone this repo (`git clone`)  
+2. Create a branch against master (`git checkout -b featurename`) 
+3. Make changes in the branch
+4. Use Linter to ensure correct syntax and formatting (`terraform fmt`, `pre-commit run -a`)
 5. Commit your changes (`git commit -am 'Added a feature'`) 
 6. Push your changes to GitHub (`git push origin feature`)  
-7. Open a Pull Request 
-4. Wait for your PR to get reviewed 
-5. Edit the PR to address the feedback (if any) 
-6. See your PR getting merged
+7. Open a Pull Request and wait for your PR to get reviewed 
+8. Edit the PR to address the feedback (if any) 
+9. See your PR getting merged
  
 To fork this repository, click the Fork button in the upper-right area of the screen. This will create a fork - a copy of this repository in your GitHub account.  
 
