@@ -4,7 +4,7 @@
 <!-- Swiss-Army-Kube_README -->
 **[Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart)** • **[Modules](https://github.com/Evanto/qna/wiki/SAK-Modules)** • **[Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-Configure-Deployment-in-example.tfvars)** • **[Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting)** • **[Contribute](https://github.com/Evanto/qna/wiki/SAK-Contributing)** • **[Provectus](https://provectus.com/)**
 
-# Swiss Army Kube - free IaC tool for easy EKS Kubernetes cluster deployment.  
+# Swiss Army Kube - Free IaC Tool for Easy EKS Kubernetes Cluster Deployment.  
 
 Swiss Army Kube (SAK) is an open-source IaC (Infrastructure as Code) collection of services for quick, easy, and controllable deployment of EKS Kubernetes clusters on Amazon for your projects. With Swiss Army Kube, cluster configuration and provisioning takes just a fraction of time normally spent on manual deployment via AWS management console. SAK automates deployments, making them repeatable, consistent, and less error-prone.
 
