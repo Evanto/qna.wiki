@@ -89,13 +89,11 @@ Navigate to your fork on GitHub. Press the "New pull request" button in the uppe
 
 ### 8. Address Feedback
 
-After you submit the PR, the maintainers will review it and decide whether to accept it as is or ask you to modify it. In the first case, you will see your PR getting merged. In the second case, one of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your pull request to address the feedback. Note that you may get feedback from more than one reviewer and that it may take some time.
+After you submit the PR, the maintainers will review it and decide whether to accept it as is or ask you to modify it. In the first case, you will see your PR getting merged. In the second case, one of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your pull request to address the feedback. You may get feedback from more than one reviewer. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
 
 ### 9. Your PR Gets Merged
 
-Once the stream of back and forth of comments and edits of your PR has dried up, and your PR is approved by the reviewer, it gets accepted and merged with this repository. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time can vary based on circumstances.
-
-Once your PR got accepted by one of the repository owners, it gets merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release. 
+Once your PR is approved by the reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release. 
 
 ## Workflow Example
 ```
