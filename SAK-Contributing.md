@@ -39,11 +39,6 @@ Step-by-step Workflow:
 8. Edit the PR to address the feedback (if any) 
 9. See your PR getting merged
  
-Once your pull request is created, a Swiss Army Kube reviewer will take responsibility for providing clear, actionable feedback. Edit your pull request to address the feedback that has been provided to you by our reviewer. Note that you may get feedback from more than one reviewer.  
-
-Once the stream of back and forth of comments and edits of your PR has dried up, and your PR is approved by the reviewer, it gets accepted and merged with this repository. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time can vary based on circumstances.
-
-
 ## Select a Module to Contribute
 
 The of all Swiss Army Kube modules below includes information on the current state of documentation for each Module. 
