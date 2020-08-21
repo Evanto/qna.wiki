@@ -94,12 +94,21 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
 
 Once your PR got accepted by one of the repository owners, it gets merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release. 
 
+## Workflow Example
+```
+git clone https://github.com/provectus/swiss-army-kube.git
+cd swiss-army-kube
+git checkout -b Mod-agro
+git status
+git commit -am "Added description"
+git push origin Mod-argo
+```
 
 
 #### Links to example contributing guides
 * [Setting guidelines for repository contributors](https://docs.github.com/en/github/building-a-strong-community/setting-guidelines-for-repository-contributors)
 * [Cloning a repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
 * [How To Create a Pull Request on GitHub](https://www.digitalocean.com/community/tutorials/how-to-create-a-pull-request-on-github)
-* []()
+* [git commit -m vs. git commit -am](https://stackoverflow.com/questions/19877818/git-commit-m-vs-git-commit-am)
 * []()
 * []()
