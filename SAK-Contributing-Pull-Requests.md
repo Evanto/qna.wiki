@@ -41,7 +41,7 @@ Give it a descriptive name so that others working on the project understand what
 
 Create a new branch off of the current one and switch to it:
 ```
-git checkout -b newbranchname
+git checkout -b <yor-branch-name>
 ```
 To check that you're on the correct branch: 
 ```
@@ -67,6 +67,16 @@ git status
 git commit -m "Added description"
 ```
 ### 6. Push Changes to GitHub
+
+Push your changes to your fork. 
+```
+git push <repo-name> <branch-name>
+```
+For example, if your remote repository is called origin and you want to push a branch named Mod-argo: 
+```
+git push origin Mod-argo
+```
+
 ### 7. Open Pull Request
 ### 8. Address Feedback
 ### 9. Your PR Gets Merged
