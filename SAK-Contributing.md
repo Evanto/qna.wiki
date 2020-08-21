@@ -48,8 +48,9 @@ Once the stream of back and forth of comments and edits of your PR has dried up,
 
 
 
-## Current state of Modules Documentation
+## Select a Module to Contribute
 
+The of all Swiss Army Kube modules below includes information on the current state of documentation for each Module. 
 Please select a module to contribute:
 
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)                           (no Readme)
