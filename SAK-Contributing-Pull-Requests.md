@@ -62,7 +62,7 @@ Make changes you want to propose. Make sure you do this is dedicated branches ba
 
 When applicable, use linters for Terraform to ensure proper formatting before you push your changes:
 * **tflint** - to ensure the correctness of Terraform syntax. 
-* 
+* **pre-commit-terraform** - collection of git hooks for Terraform to be used with pre-commit framework
 
 ### 5. Commit Changes
 Commit changes often. 
