@@ -42,7 +42,7 @@ Give it a descriptive name so that others working on the project understand what
 
 Create a new branch off of the current one and switch to it:
 ```
-git checkout -b <yor-branch-name>
+git checkout -b <your-branch-name>
 ```
 To check that you're on the correct branch: 
 ```
