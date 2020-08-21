@@ -64,8 +64,11 @@ Commit changes often.
 
 ```
 git add .
-git status
-git commit -m "Added description"
+git commit -m "Add description"
+```
+Or add and commit all changed files with one command:
+```
+git commit -am "Add description"
 ```
 ### 6. Push Changes to GitHub
 
