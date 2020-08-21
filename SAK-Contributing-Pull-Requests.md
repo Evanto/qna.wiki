@@ -1,4 +1,4 @@
-# SAK Contributing Pull Requests
+# Contributing Pull Requests  
 
 This guide is written for contributing to documentation and doesn't contain any instructions on installing software prerequisites. To install Swiss Army Kube or any of its modules, please refer to their respective official documentation. 
 
