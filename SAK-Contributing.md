@@ -15,7 +15,11 @@ Swiss Army Kube documentation welcomes improvements from all contributors, new a
 1. Open an issue about the documentation
 2. Propose a change with a pull request (PR) 
 
-All you need is being comfortable with GitHub and git.
+All you need is being comfortable with GitHub and Git.
+
+If you want to contribute minor changes like fixing typos or adding a couple of sentences, you can use GitHub only and do your edits from your local fork. Fork this repository, make changes to existing README files right in the browser, and open a pull request. 
+
+However, for more complex changes create a local clone of your fork and work locally before committing and pushing your changes. 
 
 ## Contributing Issues
 
