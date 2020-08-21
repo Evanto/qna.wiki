@@ -37,8 +37,7 @@ Step-by-step Workflow:
 8. Edit the PR to address the feedback (if any) 
 9. See your PR getting merged
  
-To fork this repository, click the Fork button in the upper-right area of the screen. This will create a fork - a copy of this repository in your GitHub account.  
-
+ 
 Work with the fork. If your changes are larger than a few lines, work from a local fork (install git, create a local clone, and set the upstream). Make any changes you want in your fork. Once you're finished making changes and are ready to send them to us, go to your fork and create a pull request to let us know about it.
 
 Once your pull request is created, a Swiss Army Kube reviewer will take responsibility for providing clear, actionable feedback. Edit your pull request to address the feedback that has been provided to you by our reviewer. Note that you may get feedback from more than one reviewer.  
