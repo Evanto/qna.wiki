@@ -8,7 +8,7 @@ This guide is written for contributing to documentation and doesn't contain any 
 
 This guide assumes that you have Git installed on your machine and you have a GitHub account. 
 
-## Contribution Workflow
+## PR Contribution Workflow
 
 Step-by-step Workflow:
 
