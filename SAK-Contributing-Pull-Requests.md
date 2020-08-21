@@ -57,7 +57,7 @@ This way you can switch between multiple branches when you work on multiple feat
 
 ### 3. Make Changes
 
-Make all changes you want to propose locally in dedicated branches. 
+Make changes you want to propose. Make sure you do this is dedicated branches based on the master branch. 
 ### 4. Use Linter for Correct Syntax & Formatting
 ### 5. Commit Changes
 Commit changes often. 
