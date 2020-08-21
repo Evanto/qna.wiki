@@ -47,6 +47,7 @@ To switch between branches, use the same command without the `-b` flag. For exam
 ```
 git checkout master
 ```
+This way you can switch between multiple branches when you work on multiple features at once.
 
 ### 3. Make Changes
 ### 4. Use Linter for Correct Syntax & Formatting
