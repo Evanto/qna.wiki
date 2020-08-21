@@ -61,7 +61,7 @@ Make all changes you want to propose locally in dedicated branches. Commit chang
 ```
 git add .
 git status
-git commit -m "Added module descriptions"
+git commit -m "Added description"
 ```
 ### 4. Use Linter for Correct Syntax & Formatting
 ### 5. Commit Changes
