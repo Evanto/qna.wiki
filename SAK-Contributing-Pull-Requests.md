@@ -103,7 +103,7 @@ git clone https://github.com/provectus/swiss-army-kube.git
 cd swiss-army-kube
 git checkout -b Mod-agro
 git status
-git commit -am "Added description"
+git commit -am "Add description"
 git push origin Mod-argo
 ```
 
