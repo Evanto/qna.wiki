@@ -42,9 +42,11 @@ Give it a descriptive name so that others working on the project understand what
 Create a new brunch off of the current one and switch to it:
 ```
 git checkout -b yournewbranchname
-
 ```
-
+To switch between branches, use the same command without the `-b` flag. For example, to switch back to the master branch: 
+```
+git checkout master
+```
 
 ### 3. Make Changes
 ### 4. Use Linter for Correct Syntax & Formatting
