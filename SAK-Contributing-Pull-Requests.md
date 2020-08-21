@@ -44,11 +44,6 @@ Create a new branch off of the current one and switch to it:
 ```
 git checkout -b <your-branch-name>
 ```
-To check that you're on the correct branch: 
-```
-git branch
-```
-
 To switch between branches, use the same command without the `-b` flag. For example, to switch back to the master branch: 
 ```
 git checkout master
