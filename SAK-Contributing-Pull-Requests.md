@@ -24,7 +24,7 @@ Step-by-step Workflow:
 
 ### 1. Fork and Clone this Repository
 
-In order to contribute to an open-source project, you need to make your own copy of the repository you're going to contribute to. You do this by forking the repository and then cloning the fork so that you have a local working copy.
+In order to contribute to an open-source project, you need to make your own copy of the repository you're going to contribute to. You do this by forking the repository to your GitHub account and then cloning the fork to your local machine. 
 
 1. Fork this GitHub repository: on GitHub, navigate to the [main page of the repository](https://github.com/provectus/swiss-army-kube) and click the Fork button in the upper-right area of the screen. This will create a fork (a copy of this repository in your GitHub account). 
 2. Clone the fork by running in your terminal:
