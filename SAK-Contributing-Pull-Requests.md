@@ -50,6 +50,14 @@ git checkout master
 This way you can switch between multiple branches when you work on multiple features at once.
 
 ### 3. Make Changes
+
+Make all changes you want to propose locally in dedicated branches. Commit changes often. 
+
+```
+git add .
+git status
+git commit -m "Added module descriptions"
+```
 ### 4. Use Linter for Correct Syntax & Formatting
 ### 5. Commit Changes
 ### 6. Push Changes to GitHub
