@@ -185,7 +185,7 @@ The example directory contains a set of `.tf` files:
 
 * `main.tf`        - data from modules
 * `modules.tf`     - a list of modules and their redefined values
-* `output.tf`      - 
+* `output.tf`      - contains ouput definitions for your modules
 * `providers.tf`   - list of providers and their values
 * `variables.tf`   - definition of variables used in modules and their default values
 * `example.tfvars` - (rename into `terraform.tfvars` for convenience) - list of values for variables that you modify. 
