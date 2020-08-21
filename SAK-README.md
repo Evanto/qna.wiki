@@ -1,7 +1,6 @@
-<!-- Delete on release branches -->
+ 
 <img src='https://raw.githubusercontent.com/provectus/swiss-army-kube/master/logo-swiss-army.png?token=AE7LHFSQMII5MMFZPBYBR227GKEMC' height='114'>
 
-<!-- Delete on release branches -->
 <!-- Swiss-Army-Kube_README -->
 **[Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart)** • **[Modules](https://github.com/Evanto/qna/wiki/SAK-Modules)** • **[Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-Configure-Deployment-in-example.tfvars)** • **[Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting)** • **[Contribute](https://github.com/Evanto/qna/wiki/SAK-Contributing)** • **[Provectus](https://provectus.com/)**
 
@@ -72,11 +71,15 @@ terraform apply "plan"
 ```  
 
 After deployment, manage your cluster with Terraform and Kubernetes CLI commands or AWS management console.
+<br>
+
 
 ## Contributing
 
 Contributing to Swiss Army Kube is very welcome. Currently, we're looking for contributions to the documentation of Modules. All you need is being comfortable with GitHub and git. To get involved with documentation, please read our
 [Contributing Guide](https://github.com/Evanto/qna/wiki/SAK-Contributing).
+<br>
+
 
 ## License
  
