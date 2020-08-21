@@ -17,7 +17,7 @@ Step-by-step Workflow:
 2. Create a branch against master (`git checkout -b featurename`) 
 3. Make changes in the branch
 4. Use Linter to ensure correct syntax and formatting (`terraform fmt`, `pre-commit run -a`)
-5. Commit your changes (`git commit -am 'Added a feature'`) 
+5. Commit your changes (`git commit -am 'Add a feature'`) 
 6. Push your changes to GitHub (`git push origin feature`)  
 7. Open a Pull Request and wait for your PR to get reviewed 
 8. Edit the PR to address the feedback (if any) 
