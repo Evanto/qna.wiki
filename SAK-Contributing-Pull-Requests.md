@@ -15,7 +15,7 @@ Step-by-step Workflow:
 
 1. Fork and clone this repository (`git clone`)  
 2. Create a branch against master (`git checkout -b featurename`) 
-3. Make changes in the branch
+3. Make changes in the feature branch
 4. Use Linter to ensure correct syntax and formatting (`terraform fmt`, `pre-commit run -a`)
 5. Commit your changes (`git commit -am "Add a feature"`) 
 6. Push your changes to GitHub (`git push origin feature`)  
