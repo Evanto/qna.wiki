@@ -95,7 +95,7 @@ After you submit the PR, the maintainers will review it and decide whether to ac
 
 Once your PR is approved by the reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release. 
 
-## Workflow Example
+## Basic Workflow Example
 ```
 git clone https://github.com/provectus/swiss-army-kube.git
 cd swiss-army-kube
