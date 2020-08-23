@@ -11,8 +11,6 @@ This guide assumes that you have Git installed on your machine and you have a Gi
 
 ## PR Contribution Workflow
 
-Step-by-step Workflow:
-
 1. Fork and clone this repository (`git clone`)  
 2. Create a feature branch against master (`git checkout -b featurename`) 
 3. Make changes in the feature branch
