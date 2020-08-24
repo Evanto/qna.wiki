@@ -4,6 +4,7 @@
 This is the simplest way to contribute, suitable for cases when you want to contribute non-code changes to README.md files of the project. All you heed is to have a GitHub account and be logged in. 
 
 Workflow: 
+
 1. Navigate to a README.md you want to contribute to
 2. Click "Edit Page" button
 3. Edit README.md in markdown
@@ -12,7 +13,8 @@ Workflow:
 6. Click the "Propose file change" button to 
 7. Click the "Create pull request" button to submit a PR
 
-1. 
+## 1. Edit a README
+Find a README.md file you want to contribute to. Navigate to it on GitHub and click the "Edit" button to the right. 
 ![1](https://user-images.githubusercontent.com/20886422/91044937-c1059f80-e61e-11ea-96c6-b654ce47fd1e.jpg)
 ![2](https://user-images.githubusercontent.com/20886422/91044941-c236cc80-e61e-11ea-9067-218331ab1a3d.jpg)
 ![3](https://user-images.githubusercontent.com/20886422/91044946-c236cc80-e61e-11ea-8868-0baf81b9b13f.jpg)
