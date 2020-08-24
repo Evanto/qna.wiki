@@ -2,11 +2,11 @@
 
 ## Contents
 
--1. [Variables](#Variables)
--2. [Variables of Worker Nodes (Overview)](#nodevars)
--3. [Variables of On-Demand Instances](#ondemvars)
--4. [Variables of Spot Instances](#spotvars)
--5. [Using GPU Instances](#gpunodes)
+1. [Variables](#Variables)
+2. [Variables of Worker Nodes (Overview)](#nodevars)
+3. [Variables of On-Demand Instances](#ondemvars)
+4. [Variables of Spot Instances](#spotvars)
+5. [Using GPU Instances](#gpunodes)
 
 Terraform's `.tfvars` files are used to manage AWS environments. While variables are defined in the `.tf` files, their inputs are provided in the `.tfvars` variable definitions file that uses the same basic syntax as Terraform language files but consists only of variable name assignments and comments.
 
