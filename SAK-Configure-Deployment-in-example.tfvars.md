@@ -6,7 +6,7 @@
 - [Variables of Worker Nodes (Overview)](#nodevars)
 - [Variables of On-Demand Instances](#ondemvars)
 - [Variables of Spot Instances](#spotvars)
-
+- [Using GPU Instances](#gpunodes)
 
 Terraform's `.tfvars` files are used to manage AWS environments. While variables are defined in the `.tf` files, their inputs are provided in the `.tfvars` variable definitions file that uses the same basic syntax as Terraform language files but consists only of variable name assignments and comments.
 
@@ -98,4 +98,26 @@ Spot instances have all the same variables as on-demand instances do, but have t
 |`spot_instance_pools` | Number of Spot pools per availability zone to allocate capacity. EC2 Auto Scaling selects the cheapest Spot pools and evenly allocates Spot capacity across the number of Spot pools that you specify. |`10`
 |`spot_max_price` | Maximum price per unit hour that the user is willing to pay for the Spot instances. Default: an empty string which means the on-demand price. |` `
 
+<a name="gpunodes"></a>
+## Using GPU Instances 
 
+NVIDIA GPUs can now be consumed via container level resource requirements using the resource name nvidia.com/gpu:
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: gpu-pod
+spec:
+  containers:
+    - name: cuda-container
+      image: nvidia/cuda:9.0-devel
+      resources:
+        limits:
+          nvidia.com/gpu: 2 # requesting 2 GPUs
+    - name: digits-container
+      image: nvidia/digits:6.0
+      resources:
+        limits:
+          nvidia.com/gpu: 2 # requesting 2 GPUs
+```
+WARNING: if you don't request GPUs when using the device plugin with NVIDIA images all the GPUs on the machine will be exposed inside your container.
