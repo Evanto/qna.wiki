@@ -1,4 +1,4 @@
-# Contributing on GitHub 
+# Contributing on GitHub without Cloning
 
 * [Contributing on GitHub](https://github.com/wsargent/docker-cheat-sheet/blob/master/README.md#contributing)
 This is the simplest way to contribute, suitable for cases when you want to contribute non-code changes to README.md files of the project. All you heed is to have a GitHub account and be logged in. 
