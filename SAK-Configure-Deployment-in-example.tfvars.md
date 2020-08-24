@@ -57,7 +57,7 @@ We recommend, that at least 30% of your cluster consist of on-demand instances a
 
 **Spot Instances** 
 
-Spot instances are a spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. However, the downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in an EKS cluster, the more risk for your cluster to suddenly become unavailable.  
+Spot instances are a spare capacity that AWS sells at up to 90% discount. Using them allows you to save money by optimizing workload costs. The downside is that Spots are not guaranteed to stay available and can be recalled by AWS at any time. The more spots you use in an EKS cluster, the more risk for your cluster to suddenly become unavailable.  
 
 **CPU Instances**
 
