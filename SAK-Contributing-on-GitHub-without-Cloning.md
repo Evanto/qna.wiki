@@ -12,7 +12,7 @@ Workflow:
 6. Click the "Propose file change" button to 
 7. Click the "Create pull request" button to submit a PR
 
-
+1. 
 ![1](https://user-images.githubusercontent.com/20886422/91044937-c1059f80-e61e-11ea-96c6-b654ce47fd1e.jpg)
 ![2](https://user-images.githubusercontent.com/20886422/91044941-c236cc80-e61e-11ea-9067-218331ab1a3d.jpg)
 ![3](https://user-images.githubusercontent.com/20886422/91044946-c236cc80-e61e-11ea-8868-0baf81b9b13f.jpg)
