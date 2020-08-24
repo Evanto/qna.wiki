@@ -52,8 +52,8 @@ With On-Demand instances, you pay for instances that you launch per hour or seco
 Unlike Spots, on-demand instances are stable and won't disappear out of the blue. 
 We recommend, that at least 30% of your cluster consist of on-demand instances as the best practice. 
 
-* [On-Demand Instances - Amazon Documentation.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)
-* [Amazon EC2 On-Demand Pricing.](https://aws.amazon.com/ec2/pricing/on-demand/)
+* [On-Demand Instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)
+* [Amazon EC2 On-Demand Pricing](https://aws.amazon.com/ec2/pricing/on-demand/)
 
 **Spot Instances** 
 
