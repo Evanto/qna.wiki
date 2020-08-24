@@ -52,9 +52,8 @@ With On-Demand instances, you pay for instances that you launch per hour or seco
 Unlike Spots, on-demand instances are stable and won't disappear out of the blue. 
 We recommend, that at least 30% of your cluster consist of on-demand instances as the best practice. 
 
-[On-Demand Instances - Amazon Documentation.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)
-
-[Amazon EC2 On-Demand Pricing.](https://aws.amazon.com/ec2/pricing/on-demand/)
+* [On-Demand Instances - Amazon Documentation.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html)
+* [Amazon EC2 On-Demand Pricing.](https://aws.amazon.com/ec2/pricing/on-demand/)
 
 **Spot Instances** 
 
@@ -64,17 +63,17 @@ Spot instances are a spare capacity that AWS sells at up to 90% discount. Using 
 
 Amazon EC2 C instances with high-performance processors. CPU instances are critical for resource-intensive tasks like scientific modeling, machine learning inference, and other compute-intensive apps.  
 
-[Amazon EC2 Compute Optimized Instances](https://aws.amazon.com/ec2/instance-types/#Compute_Optimized)
+* [Amazon EC2 Compute Optimized Instances](https://aws.amazon.com/ec2/instance-types/#Compute_Optimized)
  
 **GPU Instances** 
 
 Amazon EC2 P instances with high-performance processors. GPU instances use hardware accelerators, or co-processors, to perform functions more efficiently than is possible in software running on CPUs. GPUs are often used by data scientists to calculate ML models, perform functions, process graphics, etc. 
 
-[Amazon EC2 Accelerated Computing Instances](https://aws.amazon.com/ec2/instance-types/#Compute_Optimized)
+* [Amazon EC2 Accelerated Computing Instances](https://aws.amazon.com/ec2/instance-types/#Compute_Optimized)
 
 All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When you deploy an app, you can use Kubernetes tools to specify which group of nodes to deploy this particular app to.
 
-[Check all Amazon EC2 Instance Types.](https://aws.amazon.com/ec2/instance-types/)
+* [Check all Amazon EC2 Instance Types.](https://aws.amazon.com/ec2/instance-types/)
 
 <a name="ondemvars"></a>
 ### Variables of On-Demand EC2 Instances
