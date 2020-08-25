@@ -75,13 +75,3 @@ Approximate structure of a README.md document should be:
 
 You can add subsections to this structure. In some cases, modules won't need some of these sections or require additional ones.   
 
-#### Examples of Contribute docs
-
-* [Terraform](https://www.terraform.io/docs/extend/community/contributing.html)
-* [Kubernetes](https://kubernetes.io/docs/contribute/)
-* [BKPR Components (Modules)](https://github.com/bitnami/kube-prod-runtime/blob/master/docs/components.md#nginx-ingress-controller)
-* []()
-* []()
-* []()
-* []()
-* []()
