@@ -1,12 +1,14 @@
 # Modules 
 
-To use modules in your cluster, include some in your project by uncommenting in the `modules.tf` file, set variables for these modules in the `example.tfvars` file, and deploy your cluster.
-
 The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) directory contains Terraform modules that you can use in your projects. Modules are a collection of services that you can deploy on top of your EKS Kubernetes cluster to enable logging, monitoring, certificate management, automatic discovery of Kubernetes resources via public DNS servers, and other common infrastructure needs.
 
-Some of the modules are core modules that you can't deploy any cluster without. Other modules that are optional.
+## Using SAK Modules
 
+To use modules in your cluster, include some in your project by uncommenting in the `modules.tf` file, set variables for these modules in the `example.tfvars` file, and deploy your cluster.
 
+## List of All SAK Modules
+
+Some of the modules are core modules that you can't deploy any cluster without. They are marked with bold in the list below. Other modules are optional.
 
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
     + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)
@@ -40,9 +42,6 @@ Network module is a VPC module for creating networks, load balancers, and gatewa
 #### 3. System
 
 System module configures an EKS cluster with addons and Helm charts - cert-manager (ExternalDNS), external-dns, saled-secrets, kube-state-metrics. Cert-manager is a native Kubernetes certificate management addon to automate issuance and management of TLS certificates. ExternalDNS addon makes Kubernetes resources discoverable via public DNS servers. kube-state-metrics Helm Chart listens to the Kubernetes API server and generates metrics about the state of the objects (deployments, nodes and pods). sealed-secrets manages secretes. 
-
- 
-
 
 ### Optional Modules   
 
