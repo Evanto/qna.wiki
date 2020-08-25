@@ -9,13 +9,15 @@ To use modules in your cluster, include some in your project by uncommenting the
 ## List of All SAK Modules
 
 Some of the modules are core modules that you can't deploy any cluster without. They are marked with bold in the list below. Other modules are optional.
-
+*  [airflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/airflow) 
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
     + [argo](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/argo)
     + [jenkins](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd/jenkins)
 *  [ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress)
+    + [alb-ingress](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/alb-ingress)
     + [nginx](https://github.com/provectus/swiss-army-kube/tree/master/modules/ingress/nginx)
 *   [kubeflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow)
+    + [sak_kustomize](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubeflow/sak_kustomize)
 *   **[kubernetes](https://github.com/provectus/swiss-army-kube/tree/master/modules/kubernetes)**
 *   [logging](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging)
     + [efk](https://github.com/provectus/swiss-army-kube/tree/master/modules/logging/efk)
@@ -23,6 +25,7 @@ Some of the modules are core modules that you can't deploy any cluster without. 
 *   [monitoring](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring)
     + [prometheus](https://github.com/provectus/swiss-army-kube/tree/master/modules/monitoring/prometheus)
 *   **[network](https://github.com/provectus/swiss-army-kube/tree/master/modules/network)**
+*   [rds](https://github.com/provectus/swiss-army-kube/tree/master/modules/rds) 
 *   [scaling](https://github.com/provectus/swiss-army-kube/tree/master/modules/scaling)
 *   [storage](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage)
     + [efs](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/efs)
