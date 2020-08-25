@@ -18,8 +18,6 @@ Swiss Army Kube documentation welcomes improvements from all contributors, new a
 
 All you need is being comfortable with GitHub and Git.
 
-If you want to contribute minor changes like fixing typos or adding a couple of sentences, you can use GitHub only and do your edits from your local fork. Fork this repository, make changes to existing README files right in the browser, and open a pull request. However, for more complex changes create a local clone of your fork and work locally before committing and pushing your changes. 
-
 ## Contributing Issues
 
 Find an [issue](https://github.com/provectus/swiss-army-kube/issues) to work on or create your own. If you are a new contributor take a look at issues marked with `good first issue`.
