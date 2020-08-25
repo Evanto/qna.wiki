@@ -24,20 +24,9 @@ Find an [issue](https://github.com/provectus/swiss-army-kube/issues) to work on 
 
 ## Contributing Pull Requests (PRs)
 
+Please check out our guide on how to contribute with PRs:
 * [Contributing Pull Requests](https://github.com/Evanto/qna/wiki/SAK-Contributing-Pull-Requests)
 
-Step-by-step Workflow:
-
-1. Fork and clone this repo (`git clone`)  
-2. Create a branch against master (`git checkout -b featurename`) 
-3. Make changes in the branch
-4. Use Linter to ensure correct syntax and formatting (`terraform fmt`, `pre-commit run -a`)
-5. Commit your changes (`git commit -am 'Added a feature'`) 
-6. Push your changes to GitHub (`git push origin feature`)  
-7. Open a Pull Request and wait for your PR to get reviewed 
-8. Edit the PR to address the feedback (if any) 
-9. See your PR getting merged
- 
 ## Select a Module to Contribute
 
 The of all Swiss Army Kube modules below includes information on the current state of documentation for each Module. 
