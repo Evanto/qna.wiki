@@ -97,7 +97,7 @@ Once your PR is approved by the reviewer, it gets accepted and merged with the m
 ```
 git clone https://github.com/provectus/swiss-army-kube.git
 cd swiss-army-kube
-git checkout -b Mod-agro
+git checkout -b Mod-argo
 git status
 git commit -am "Add description"
 git push origin Mod-argo
