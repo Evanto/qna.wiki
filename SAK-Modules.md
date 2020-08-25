@@ -4,7 +4,7 @@ The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) 
 
 ## Using SAK Modules
 
-To use modules in your cluster, include some in your project by uncommenting in the `modules.tf` file, set variables for these modules in the `example.tfvars` file, and deploy your cluster.
+To use modules in your cluster, include some in your project by uncommenting them in the `modules.tf` file, set variables for these modules in the `example.tfvars` file, and deploy your cluster.
 
 ## List of All SAK Modules
 
