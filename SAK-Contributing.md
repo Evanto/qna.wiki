@@ -53,7 +53,7 @@ Please select a module to contribute:
 
 ## Structure of a Module's README.md File
 
-Approximate structure of a README.md document should be:
+Approximate structure of a README.md document:
 
 * Module Description
 * Implementation
@@ -61,5 +61,5 @@ Approximate structure of a README.md document should be:
 * Configuration
 * Overrides
 
-You can add subsections to this structure. In some cases, modules won't need some of these sections or require additional ones.   
+In some cases, modules won't need some of these sections or require additional ones. Change it according to a particular module.    
 
