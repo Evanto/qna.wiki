@@ -5,7 +5,7 @@
 - [Prerequisites](#prerequisites)
 - [Usage](#usage)
 - [Repository Structure](#repostructure)
-- [Adding developers to Kubernetes Cluster](#adddevs)
+- [Adding developers to the Kubernetes Cluster](#adddevs)
  
 
 ## Prerequisites
