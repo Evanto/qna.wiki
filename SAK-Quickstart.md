@@ -194,4 +194,28 @@ The example directory contains a set of `.tf` files:
 <a name="adddevs"></a>
 ## Adding developers to Kubernetes Cluster
  
+### DevOps engineer steps
 
+1. Add an IAM user in AWS Console for developer with programmatic access
+2. Add user ARN and name to `user_arns` variable with group `system:developers` in `terraform.tfvars` file
+3. Run `terraform plan -out=plan` and review
+4. Run `terraform apply plan`
+5. Send `kubeconfig_internal-projects` config and IAM user tokens to the developer
+
+NOTE: To change developers permissions on Kubernetes cluster manipulate `cluster_roles` variable in the `terraform.tfvars` file.
+### Developer steps
+1. Configure the AWS CLI with received tokens from DevOps engineer:
+ ```
+ aws configure --profile your_profile_name
+ ```
+ NOTE: To use your profile in console run:
+ ```
+ export AWS_PROFILE=your_profile_name
+ ```
+2. Use received `kubeconfig_internal-projects` config for running `kubectl` commands
+ 
+ Command examples:
+ ```
+ kubectl --kubeconfig=kubeconfig_internal-projects get pods --all-namespaces
+ kubectl --kubeconfig=kubeconfig_internal-projects port-forward jenkins-xxxx-xxxx 5000:8080 -n jenkins
+ ```
