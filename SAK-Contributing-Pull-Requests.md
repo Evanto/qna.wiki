@@ -57,7 +57,7 @@ Make changes you want to propose. Make sure you do this is dedicated branches ba
 ### 4. Use Linter for Correct Syntax & Formatting
 
 When applicable, use linters for Terraform to ensure proper formatting before committing and pushing your changes. Check your repository with one of them:
-* **[Terraform formatting tools](https://www.terraform.io/docs/commands/fmt.html)** - run `terraform fmt && tflint` 
+* **[Terraform formatting](https://www.terraform.io/docs/commands/fmt.html)** - run `terraform fmt && tflint` 
 * **[pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform)** - run `pre-commit run -a` after installing and configuring the tool. 
 
 <a name="commit"></a>
