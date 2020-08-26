@@ -53,7 +53,7 @@ Please select a module to contribute:
     + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)                       (no Readme)
 *  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)**                        (has short annotation)
 
-## Structure of a Module's README.md File
+## Structure of a Module's README
 
 Approximate structure of a README.md document:
 
