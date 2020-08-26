@@ -23,7 +23,7 @@ Find an [issue](https://github.com/provectus/swiss-army-kube/issues) to work on 
 
 ## Contributing Pull Requests (PRs)
 
-Please check out our guide on how to contribute with PRs:
+Please check our guide on how to contribute with PRs:
 * [Contributing Pull Requests](https://github.com/Evanto/qna/wiki/SAK-Contributing-Pull-Requests)
 
 ## Select a Module to Contribute
