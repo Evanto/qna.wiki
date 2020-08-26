@@ -57,7 +57,7 @@ When applicable, use linters for Terraform to ensure proper formatting before co
 * **[pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform)** - run `pre-commit run -a` after installing and configuring the tool. 
 
 ### 5. Commit Changes
-Commit changes often. 
+Commit changes often to avoid accidental data loss. 
 
 ```
 git add .
