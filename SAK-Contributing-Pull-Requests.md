@@ -69,7 +69,7 @@ git commit -am "Add description"
 ```
 ### 6. Push Changes to GitHub
 
-Push your changes to your fork. 
+Push your local changes to your fork on GitHub. 
 ```
 git push <repo-name> <branch-name>
 ```
