@@ -32,7 +32,7 @@ Next, you have to install:
 
 #### Automatic installation on MacOS
 
-For **MacOS** users this repository has the [prerequisites_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/prerequisites_install.sh) script that will automatically install all the required prerequisites. Clone the repo and run the script:   
+For MacOS users this repository has the [prerequisites_install.sh](https://github.com/provectus/swiss-army-kube/blob/master/prerequisites_install.sh) script that will automatically install all the required prerequisites. Clone the repo and run the script:   
 
 ``` 
 bash swiss-army-kube/prerequisites_install.sh
