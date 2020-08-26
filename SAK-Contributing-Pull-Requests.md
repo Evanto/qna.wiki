@@ -80,17 +80,15 @@ git push origin Mod-argo
 
 ### 7. Open a Pull Request
 
-Navigate to your fork on GitHub. Press the "New pull request" button in the upper-left part of the page. Add a title and a comment. Once you press the "Create pull request" button, the maintainers of this repository will receive your PR.  
-
- the maintainers of the original repository will decide whether or not to accept your pull request. They may ask for you to edit or revise your code prior to accepting the pull request.
+Navigate to your fork on GitHub. Press the "New pull request" button in the upper-left part of the page. Add a title and a comment. Once you press the "Create pull request" button, the maintainers of this repository will receive your PR. 
 
 ### 8. Address Feedback
 
-After you submit the PR, the maintainers will review it and decide whether to accept it as is or ask you to modify it. In the first case, you will see your PR getting merged. In the second case, one of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your pull request to address the feedback. You may get feedback from more than one reviewer. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
+After you submit the PR, one or several of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your PR to address all of the comments. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
 
 ### 9. Your PR Gets Merged
 
-Once your PR is approved by the reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release. 
+Once your PR is approved by the reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
 
 ## Basic Workflow Example
 ```
