@@ -5,6 +5,7 @@
 - [Prerequisites](#prerequisites)
 - [Usage](#usage)
 - [Repository Structure](#repostructure)
+- [Adding developers to Kubernetes Cluster](#adddevs)
  
 
 ## Prerequisites
@@ -190,5 +191,7 @@ The example directory contains a set of `.tf` files:
 * `variables.tf`   - definition of variables used in modules and their default values
 * `example.tfvars` - (rename into `terraform.tfvars` for convenience) - list of values for variables that you modify. 
 
+<a name="adddevs"></a>
+## Adding developers to Kubernetes Cluster
  
 
