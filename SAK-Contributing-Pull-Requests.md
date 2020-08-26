@@ -33,13 +33,14 @@ cd swiss-army-kube
 ### 2. Create a New Branch
 It is important to make all your changes in a separate branch created off the master branch. 
 Before any modifications to the repository that you've just cloned, create a new branch off of the master branch. 
-#### Brunch Naming Conventions
-Give it a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
 
 Create a new branch off of the current one and switch to it:
 ```
 git checkout -b <your-branch-name>
 ```
+#### Brunch Naming Conventions
+Give your branch a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
+
 To switch between branches, use the same command without the `-b` flag. For example, to switch back to the master branch: 
 ```
 git checkout master
