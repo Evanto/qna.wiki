@@ -9,16 +9,17 @@ This guide is written for contributing to documentation. It doesn't contain any 
 
 ## PR Contribution Workflow
 
-1. Fork and clone this repository (`git clone`)  
-2. Create a feature branch against master (`git checkout -b featurename`) 
-3. Make changes in the feature branch
-4. Use Linter to ensure correct syntax and formatting (`terraform fmt`, `pre-commit run -a`)
-5. Commit your changes (`git commit -am "Add a feature"`) 
-6. Push your changes to GitHub (`git push origin feature`)  
-7. Open a Pull Request and wait for your PR to get reviewed 
-8. Edit your PR to address feedback (if any) 
-9. See your PR getting merged
+1. [Fork and clone this repository (`git clone`)](#clonerepo)  
+2. [Create a feature branch against master (`git checkout -b featurename`)](#checkout)   
+3. [Make changes in the feature branch](#editdoc)  
+4. [Use Linter to ensure correct syntax and formatting (`terraform fmt`, `pre-commit run -a`)](#lintit)  
+5. [Commit your changes (`git commit -am "Add a feature"`)](#commit)   
+6. [Push your changes to GitHub (`git push origin feature`)](#push)    
+7. [Open a Pull Request and wait for your PR to get reviewed](#openPR)   
+8. [Edit your PR to address feedback (if any)](#modifyPR)   
+9. [See your PR getting merged](#merged)  
 
+<a name="clonerepo"></a>
 ### 1. Fork and Clone this Repository
 
 In order to contribute, you need to make your own copy of the repository you're going to contribute to. You do this by forking the repository to your GitHub account and then cloning the fork to your local machine. 
@@ -29,7 +30,7 @@ In order to contribute, you need to make your own copy of the repository you're 
 git clone https://github.com/provectus/swiss-army-kube.git
 cd swiss-army-kube
 ```
-
+<a name="checkout"></a>
 ### 2. Create a New Branch
 It is important to make all your changes in a separate branch created off the master branch. 
 Before any modifications to the repository that you've just cloned, create a new branch off of the master branch. 
@@ -47,15 +48,19 @@ This way you can switch between multiple branches when you work on multiple feat
 #### Brunch Naming Conventions
 Give your branch a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
 
+<a name="editdoc"></a>
 ### 3. Make Changes
 
 Make changes you want to propose. Make sure you do this is dedicated branches based on the master branch. 
+
+<a name="lintit"></a>
 ### 4. Use Linter for Correct Syntax & Formatting
 
 When applicable, use linters for Terraform to ensure proper formatting before committing and pushing your changes. Check your repository with one of them:
 * **[Terraform formatting tools](https://www.terraform.io/docs/commands/fmt.html)** - run `terraform fmt && tflint` 
 * **[pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform)** - run `pre-commit run -a` after installing and configuring the tool. 
 
+<a name="commit"></a>
 ### 5. Commit Changes
 Commit changes often to avoid accidental data loss. Make sure to provide your commits with descriptive comments.  
 
@@ -67,6 +72,8 @@ Or add and commit all changed files with one command:
 ```
 git commit -am "Add description"
 ```
+
+<a name="push"></a>
 ### 6. Push Changes to GitHub
 
 Push your local changes to your fork on GitHub. 
@@ -77,15 +84,17 @@ For example, if your remote repository is called origin and you want to push a b
 ```
 git push origin Mod-argo
 ```
-
+<a name="openPR"></a>
 ### 7. Open a Pull Request
 
 Navigate to your fork on GitHub. Press the "New pull request" button in the upper-left part of the page. Add a title and a comment. Once you press the "Create pull request" button, the maintainers of this repository will receive your PR. 
 
+<a name="modifyPR"></a>
 ### 8. Address Feedback
 
 After you submit the PR, one or several of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your PR to address all of the comments. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
 
+<a name="merge"></a>
 ### 9. Your PR Gets Merged
 
 Once your PR is approved by the reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
