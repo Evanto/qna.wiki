@@ -5,7 +5,6 @@
 Currently, we accept contributions to the documentation of modules, specifically README.md files of each module. You can contribute in the following ways: 
 * Create a new Readme that is currently missing, add structure and write it in full or in part 
 * Add missing sections, paragraphs, and information to existing READMEs 
-* Propose text and formatting enhancements
 * Correct typos and formatting issues
 * Add/propose graphics to illustrate documentation
 
