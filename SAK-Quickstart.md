@@ -178,7 +178,7 @@ The Swiss Army Kube repository has three main directories that provide a minimal
 
 ### Project Structure (Example Directory) 
 
-The `swiss-army-kube/example` directory is a boilerplate for your projects. Use it as a template. You can rename this directory to your project name for convenience. Make as many projects as you need by cloning and modifying this directory.  
+The `swiss-army-kube/example` directory is a boilerplate for your projects. Use it as a template. You can rename it to your project name for convenience. Make as many projects as you need by cloning and modifying this directory.  
 
 To configure your project cluster for deployment, just [include modules](https://github.com/Evanto/qna/wiki/SAK-Modules) that you need and [set variables](https://github.com/Evanto/qna/wiki/SAK-Configure-Deployment-in-example.tfvars) in the `.tfvars` file before deploying your EKS cluster with Terraform commands. 
 
