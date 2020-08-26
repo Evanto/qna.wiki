@@ -78,7 +78,7 @@ For example, if your remote repository is called origin and you want to push a b
 git push origin Mod-argo
 ```
 
-### 7. Open Pull Request
+### 7. Open a Pull Request
 
 Navigate to your fork on GitHub. Press the "New pull request" button in the upper-left part of the page. Add a title and a comment. Once you press the "Create pull request" button and the maintainers of this repository will receive your PR.  
 
