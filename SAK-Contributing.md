@@ -15,7 +15,7 @@ Swiss Army Kube documentation welcomes improvements from all contributors, new a
 2. Propose a change with a pull request (PR) 
 3. Propose minor text/formatting edits right on GitHub without cloning
 
-All you need is being comfortable with GitHub and Git.
+All you need is being comfortable with Git and GitHub.
 
 ## Contributing Issues
 
