@@ -34,7 +34,7 @@ cd swiss-army-kube
 It is important to make all your changes in a separate branch created off the master branch. 
 Before any modifications to the repository that you've just cloned, create a new branch off of the master branch. 
 #### Brunch Naming Conventions
-Give it a descriptive name so that others working on the project understand what you are working on. The name must include the name of the module that you're contributing to. 
+Give it a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
 
 Create a new branch off of the current one and switch to it:
 ```
