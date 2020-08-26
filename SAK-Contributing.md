@@ -28,7 +28,7 @@ Please check our guide on how to contribute to Swiss Army Kube with PRs:
 
 ## Select a Module to Contribute
 
-The of all Swiss Army Kube modules below includes information on the current state of documentation for each Module. 
+The list of all Swiss Army Kube modules below includes information on the current state of documentation for each Module. 
 Please select a module to contribute:
 *  [airflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/airflow)                          (has short annotation)
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)                                (no Readme)
