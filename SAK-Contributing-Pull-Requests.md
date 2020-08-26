@@ -97,7 +97,7 @@ After you submit the PR, one or several of the Swiss Army Kube reviewers will pr
 <a name="merge"></a>
 ### 9. Your PR Gets Merged
 
-Once your PR is approved by the reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
+Once your PR is approved by a reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
 
 ## Basic Workflow Example
 ```
