@@ -38,14 +38,14 @@ Create a new branch off of the current one and switch to it:
 ```
 git checkout -b <your-branch-name>
 ```
-#### Brunch Naming Conventions
-Give your branch a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
-
 To switch between branches, use the same command without the `-b` flag. For example, to switch back to the master branch: 
 ```
 git checkout master
 ```
 This way you can switch between multiple branches when you work on multiple features at once.
+
+#### Brunch Naming Conventions
+Give your branch a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
 
 ### 3. Make Changes
 
