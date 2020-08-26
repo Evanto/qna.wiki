@@ -7,8 +7,6 @@ This guide is written for contributing to documentation. It doesn't contain any 
 * Git installed on your local machine
 * GitHub account 
 
-This guide assumes that you have Git installed on your machine and you have a GitHub account. 
-
 ## PR Contribution Workflow
 
 1. Fork and clone this repository (`git clone`)  
