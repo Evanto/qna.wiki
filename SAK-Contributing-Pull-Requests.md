@@ -136,7 +136,7 @@ A PR title should describe what has changed. A PR comment should describe why an
 
 PR title example:
 ```
-Kubernetes: added 2 sections and notification. Ingress: added 
+Kubernetes: added 2 sections and notification. System: new structure, description, minor fixes. 
 ```
 
 PR comment example:  
