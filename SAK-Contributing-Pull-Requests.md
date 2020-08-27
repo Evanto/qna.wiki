@@ -1,12 +1,17 @@
 # Contributing Pull Requests  
 
 This guide is written for contributing to documentation. It doesn't contain any instructions on installing software prerequisites. If your intended contribution requires any software installations, please refer to their respective official documentation.
-
+## Contents
+1. [Prerequisites](#Prerequisites)  
+2. [PR Contribution Workflow](#workflow)   
+3. [Basic Workflow Example](#example)  
+4. [PR Acceptance policy](#accept)  
 
 ## Prerequisites
 * Git installed on your local machine
 * GitHub account 
 
+<a name="workflow"></a>
 ## PR Contribution Workflow
 
 1. [Fork and clone this repository (`git clone`)](#clonerepo)  
@@ -99,6 +104,7 @@ After you submit the PR, one or several of the Swiss Army Kube reviewers will pr
 
 Once your PR is approved by a reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
 
+<a name="example"></a>
 ## Basic Workflow Example
 ```
 git clone https://github.com/provectus/swiss-army-kube.git
@@ -109,5 +115,5 @@ terraform fmt
 git commit -am "Add description"
 git push origin Mod-argo
 ```
-
-
+<a name="acceptance"></a>
+## PR Acceptance Policy
