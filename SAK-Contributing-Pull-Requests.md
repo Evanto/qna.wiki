@@ -129,6 +129,7 @@ What will make your PR more likely to get accepted:
 * PR comment describing why it changed
 * For Terraform code snippets: linter checks
 
-
+В PR как бест практик надо указывать тип feature/осмысленное что-то (например add_nginx_module) или bug/fix_autoscaling
+будем ставить labels вида bug/enhancement/chore  для автоформирования релиз патч ноутов
 
 Minor edits (typos, spelling, formatting, adding small text pieces) may get waved through. More substantial changes normally require more time, reviewers, and back-and-forths, and you might get asked for a PR resubmission or dividing changes into more that one PR. Usually, PRs are getting merged right after the approval.  
