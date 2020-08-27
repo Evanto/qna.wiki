@@ -116,5 +116,5 @@ terraform fmt
 git commit -am "Add description"
 git push origin Mod-argo
 ```
-<a name="acceptance"></a>
+<a name="accept"></a>
 ## PR Acceptance Policy
