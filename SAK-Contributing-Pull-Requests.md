@@ -132,7 +132,12 @@ What will make your PR more likely to get accepted:
 
 ### PR Title and Comment Conventions
 
-PR title should describe what has changed. PR comment should describe why and what/where. If your changes relate to a particular issue, a PR comment should contain an issue number. Please keep PR comments below 80 characters for readability. 
+A PR title should describe what has changed. A PR comment should describe why and what/where. If your changes relate to a particular issue, a PR comment should contain an issue number. Please keep PR comments below 80 characters for readability. 
+
+PR title example:
+```
+Kubernetes: added 2 sections and notification. Ingress: added 
+```
 
 PR comment example:  
 
@@ -141,6 +146,10 @@ Kubernetes: added sections: "Requirements", "How to update SAK module Kubeflow".
 Added version table showing the compatibility of Kubernetes and Kubeflow versions.  
 Added notification about changes to what files will trigger Kubeflow terraform 
 resources recreation.
+
+System: rearranged file structure according to best practice. Finished the module 
+description section. Added a warning about using GPUs and a container. Fixed typos
+and formatting throughout the whole file. 
 
 Issue #42
 ```
