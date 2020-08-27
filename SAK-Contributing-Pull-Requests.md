@@ -1,7 +1,7 @@
 # Contributing Pull Requests  
 
 This guide is written for contributing to documentation. It doesn't contain any instructions on installing software prerequisites. If your intended contribution requires any software installations, please refer to their respective official documentation.
-## Contents
+**Contents**
 1. [Prerequisites](#Prerequisites)  
 2. [PR Contribution Workflow](#workflow)   
 3. [Basic Workflow Example](#example)  
