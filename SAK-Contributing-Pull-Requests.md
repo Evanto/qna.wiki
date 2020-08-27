@@ -129,6 +129,12 @@ What will make your PR more likely to get accepted:
 * PR comment describing why it changed
 * For Terraform code snippets: linter checks
 
+### PR Title and Comment Conventions
+
+PR title should describe what has changed, and a PR comment should describe why. If your changes relate to a particular issue, a PR comment should contain an issue name/number. Please keep PR comments bellow 80 characters for readability.   
+
+
+
 В PR как бест практик надо указывать тип feature/осмысленное что-то (например add_nginx_module) или bug/fix_autoscaling
 будем ставить labels вида bug/enhancement/chore  для автоформирования релиз патч ноутов
 
