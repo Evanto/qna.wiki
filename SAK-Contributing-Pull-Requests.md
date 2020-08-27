@@ -2,16 +2,15 @@
 
 This guide is written for contributing to documentation. It doesn't contain any instructions on installing software prerequisites. If your intended contribution requires any software installations, please refer to their respective official documentation.
 
+**Prerequisites**
+* Git installed on your local machine
+* GitHub account 
+
 **Contents**
 
-1. [Prerequisites](#Prerequisites)  
 2. [PR Contribution Workflow](#workflow)   
 3. [Basic Workflow Example](#example)  
 4. [PR Acceptance policy](#accept)  
-
-## Prerequisites
-* Git installed on your local machine
-* GitHub account 
 
 <a name="workflow"></a>
 ## PR Contribution Workflow
