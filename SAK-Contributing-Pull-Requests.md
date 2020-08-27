@@ -119,3 +119,12 @@ git push origin Mod-argo
 ```
 <a name="accept"></a>
 ## PR Acceptance Policy
+
+What will make your PR more likely to get accepted:
+
+* Having your fixes on a dedicated branch 
+* Proper branch naming
+* Good commit messages
+* PR Title describing what changed
+* PR comment describing why it changed
+* For Terraform files: linter check
