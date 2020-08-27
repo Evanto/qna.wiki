@@ -101,7 +101,7 @@ Navigate to your fork on GitHub. Press the "New pull request" button in the uppe
 
 After you submit the PR, one or several of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your PR to address all of the comments. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
 
-<a name="merge"></a>
+<a name="merged"></a>
 ### 9. Your PR Gets Merged
 
 Once your PR is approved by a reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
