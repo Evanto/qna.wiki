@@ -127,4 +127,4 @@ What will make your PR more likely to get accepted:
 * Good commit messages
 * PR Title describing what changed
 * PR comment describing why it changed
-* For Terraform files: linter check
+* For Terraform code snippets: linter checks
