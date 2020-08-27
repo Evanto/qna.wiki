@@ -124,16 +124,26 @@ What will make your PR more likely to get accepted:
 
 * Having your fixes on a dedicated branch 
 * Proper branch naming
-* Good commit messages
-* PR Title describing what changed
-* PR comment describing why it changed
-* For Terraform code snippets: linter checks
+* Descriptive commit messages
+* PR Title describing what changed 
+* PR comment describing why it changed in <80 chars
+* Texts checked for spelling and typos (you can use Grammarly)
+* Terraform code snippets checked with linters (when applicable)  
 
 ### PR Title and Comment Conventions
 
-PR title should describe what has changed. PR comment should describe why and what/where. If your changes relate to a particular issue, a PR comment should contain an issue name/number. Please keep PR comments bellow 80 characters for readability.   
+PR title should describe what has changed. PR comment should describe why and what/where. If your changes relate to a particular issue, a PR comment should contain an issue number. Please keep PR comments below 80 characters for readability. 
 
+PR comment example:  
 
+```
+Kubernetes: added sections: "Requirements", "How to update SAK module Kubeflow". 
+Added version table showing the compatibility of Kubernetes and Kubeflow versions.  
+Added notification about changes to what files will trigger Kubeflow terraform 
+resources recreation.
+
+Issue #42
+```
 
 В PR как бест практик надо указывать тип feature/осмысленное что-то (например add_nginx_module) или bug/fix_autoscaling
 будем ставить labels вида bug/enhancement/chore  для автоформирования релиз патч ноутов
