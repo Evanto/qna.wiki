@@ -131,7 +131,7 @@ What will make your PR more likely to get accepted:
 
 ### PR Title and Comment Conventions
 
-PR title should describe what has changed, and a PR comment should describe why. If your changes relate to a particular issue, a PR comment should contain an issue name/number. Please keep PR comments bellow 80 characters for readability.   
+PR title should describe what has changed. PR comment should describe why and what/where. If your changes relate to a particular issue, a PR comment should contain an issue name/number. Please keep PR comments bellow 80 characters for readability.   
 
 
 
