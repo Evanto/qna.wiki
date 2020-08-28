@@ -90,7 +90,7 @@ All nodes of a cluster are labeled with node type (Common, Spot, GPU, CPU). When
 
 <a name="spotvars"></a>
 ### Variables of Spot EC2 Instances
-Spot instances have all the same variables as on-demand instances do, but have two more additional ones listed below. 
+Spot instances have all the same variables as on-demand instances do, but also have two more additional ones listed below. 
 
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
