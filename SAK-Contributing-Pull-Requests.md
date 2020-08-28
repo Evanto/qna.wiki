@@ -51,8 +51,8 @@ git checkout master
 ```
 This way you can switch between multiple branches when you work on multiple features at once.
 
-#### Brunch Naming Conventions
-Give your branch a descriptive name so that others working on the project understand what you are working on. Brunch name should include the name of the module that you're contributing to. 
+#### Branch Naming Conventions
+Give your branch a descriptive name so that others working on the project understand what you are working on. Branch name should include the name of the module that you're contributing to. 
 
 <a name="editdoc"></a>
 ### 3. Make Changes
