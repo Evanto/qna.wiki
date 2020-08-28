@@ -125,7 +125,7 @@ What will make your PR more likely to get accepted:
 * Having your fixes on a dedicated branch 
 * Proper branch naming
 * Descriptive commit messages
-* PR Title describing what changed 
+* PR title describing what changed 
 * PR comment describing why it changed in <80 chars
 * Texts checked for spelling and typos (you can use Grammarly)
 * Terraform code snippets checked with linters (when applicable)  
