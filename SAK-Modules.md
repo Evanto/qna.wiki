@@ -8,6 +8,11 @@ To use modules in your cluster, include some in your project by uncommenting the
 
 ## List of All SAK Modules
 
+SAK Module types: 
+
+* [Core Modules](#core)
+* [Optional Modules](#optional)
+
 Some of the modules are core modules that you can't deploy any cluster without. They are marked with bold in the list below. Other modules are optional.
 *  [airflow](https://github.com/provectus/swiss-army-kube/tree/master/modules/airflow) 
 *  [cicd](https://github.com/provectus/swiss-army-kube/tree/master/modules/cicd)
@@ -32,6 +37,7 @@ Some of the modules are core modules that you can't deploy any cluster without. 
     + [fsx](https://github.com/provectus/swiss-army-kube/tree/master/modules/storage/fsx)
 *  **[system](https://github.com/provectus/swiss-army-kube/tree/master/modules/system)**
 
+<a name="core"></a>
 ### Core Modules
  
 #### 1. Kubernetes 
@@ -46,6 +52,7 @@ Network module is a VPC module for creating networks, load balancers, and gatewa
 
 System module configures an EKS cluster with addons and Helm charts - cert-manager (ExternalDNS), external-dns, saled-secrets, kube-state-metrics. Cert-manager is a native Kubernetes certificate management addon to automate issuance and management of TLS certificates. ExternalDNS addon makes Kubernetes resources discoverable via public DNS servers. kube-state-metrics Helm Chart listens to the Kubernetes API server and generates metrics about the state of the objects (deployments, nodes and pods). sealed-secrets manages secretes. 
 
+<a name="optional"></a>
 ### Optional Modules   
 
 Other (non-core) modules are optional. You can include them in your project by uncommenting them in the `modules.tf` file and setting variables for them in the `example.tfvars` file. You can also add your own modules to include in your cluster deployments.
