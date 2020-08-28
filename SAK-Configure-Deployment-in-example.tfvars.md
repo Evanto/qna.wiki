@@ -100,7 +100,7 @@ Spot instances have all the same variables as on-demand instances do, but also h
 <a name="gpunodes"></a>
 ## Using GPU Instances 
 
-NVIDIA GPUs can now be consumed via container level resource requirements using the resource name nvidia.com/gpu:
+NVIDIA GPUs can now be consumed via container level resource requirements using the resource name `nvidia.com/gpu`:
 ```
 apiVersion: v1
 kind: Pod
