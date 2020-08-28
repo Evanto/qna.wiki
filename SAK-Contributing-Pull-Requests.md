@@ -126,7 +126,7 @@ What will make your PR more likely to get accepted:
 * Proper branch naming
 * Descriptive commit messages
 * PR title describing what changed 
-* PR comment describing why it changed in <80 chars
+* PR comment describing why/where it changed in <80 chars
 * Texts checked for spelling and typos (you can use Grammarly)
 * Terraform code snippets checked with linters (when applicable)  
 
