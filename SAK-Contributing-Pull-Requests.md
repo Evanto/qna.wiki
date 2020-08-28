@@ -52,7 +52,13 @@ git checkout master
 This way you can switch between multiple branches when you work on multiple features at once.
 
 #### Branch Naming Conventions
-Give your branch a descriptive name so that others working on the project understand what you are working on. Branch name should include the name of the module that you're contributing to. 
+
+Give your branch a descriptive name so that others working on the project understand what you are working on. The branch name should include the name of the module that you're contributing to. 
+
+Name your branch according to the following template, replacing `nginx` with the name of the module you're contributing to: 
+```
+feature/docs_nginx
+```
 
 <a name="editdoc"></a>
 ### 3. Make Changes
