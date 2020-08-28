@@ -43,7 +43,7 @@ Currently, Swiss Army Kube is available for the [Amazon EKS (Elastic Kubernetes 
 
 <br>
 
-## How it works
+## How it Works
 
 Configure and deploy as many projects as you want. 
 
@@ -61,7 +61,7 @@ Configure and deploy as many projects as you want.
 6. Manage your EKS Kubernetes cluster and deploy your containerized apps on it
 <br>
 
-## Get started
+## Get Started
 
 Visit our [Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart) to install and configure prerequisites, set up your project deployment with desired modules in `modules.tf` and variables in `example.tfvars`, and deploy your infrastructure with Terraform commands:
 
