@@ -57,7 +57,7 @@ Give your branch a descriptive name so that others working on the project unders
 <a name="editdoc"></a>
 ### 3. Make Changes
 
-Make changes you want to propose. Make sure you do this is dedicated branches based on the master branch. 
+Make changes you want to propose. Make sure you do this in a dedicated branch based on the master branch. 
 
 <a name="lintit"></a>
 ### 4. Use Linter for Correct Syntax & Formatting
