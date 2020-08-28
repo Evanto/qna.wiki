@@ -2,7 +2,7 @@
 
 ## Contents
 
-1. [Variables](#Variables)
+1. [Common Variables](#Variables)
 2. [Variables of Worker Nodes (Overview)](#nodevars)
 3. [Variables of On-Demand Instances](#ondemvars)
 4. [Variables of Spot Instances](#spotvars)
@@ -12,7 +12,7 @@ Terraform's `.tfvars` files are used to manage AWS environments. While variables
 
 To configure your cluster with proper parameters before deployment, set variables for your project in the [example.tfvars](https://github.com/provectus/swiss-army-kube/blob/master/example/example.tfvars) file. It contains variables for all modules in one place, making it easy to set up your configuration quickly and without having to work across multiple separate files for each module.
 
-## Variables
+## Common Variables
 
 |Name               	|Description                    |Default / Example
 |-----------------------|-------------------------------|-------------------------------
