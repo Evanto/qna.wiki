@@ -1,13 +1,11 @@
  
 <img src='https://raw.githubusercontent.com/provectus/swiss-army-kube/master/logo-swiss-army.png?token=AE7LHFSQMII5MMFZPBYBR227GKEMC' height='114'>
 
+[![Maintenance](https://img.shields.io/maintenance/yes/2020?style=for-the-badge)]()
 [![Apache2](https://img.shields.io/badge/license-Apache2-green.svg?style=for-the-badge)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Contributors](https://img.shields.io/github/contributors/provectus/head.svg?style=for-the-badge)](https://github.com/provectus/swiss-army-kube/graphs/contributors) 
-
-
 [![Contributors](https://img.shields.io/github/contributors/joshbuchea/head.svg?style=for-the-badge)](https://github.com/joshbuchea/HEAD/graphs/contributors)
 
-[![Maintenance](https://img.shields.io/maintenance/yes/2020?style=for-the-badge)]()
 
 
 <!-- Swiss-Army-Kube_README -->
