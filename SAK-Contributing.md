@@ -65,3 +65,4 @@ Approximate structure of a README.md document:
 
 In some cases, modules won't need some of these sections or require additional ones. Change it according to a particular module.    
 
+<a href="#top">Back to top</a>
