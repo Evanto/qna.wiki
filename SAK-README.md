@@ -88,4 +88,5 @@ Contributing to Swiss Army Kube is very welcome. Currently, we're looking for co
 
 
 ## License
- 
+
+Swiss Army Kube is licensed under the Apache 2.0 License.
