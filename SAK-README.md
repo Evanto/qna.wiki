@@ -1,7 +1,7 @@
 [![Maintenance](https://img.shields.io/maintenance/yes/2020?style=for-the-badge)]()
 [![Apache2](https://img.shields.io/badge/license-Apache2-green.svg?style=for-the-badge)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Contributors](https://img.shields.io/github/contributors/provectus/head.svg?style=for-the-badge)](https://github.com/provectus/swiss-army-kube/graphs/contributors) 
-<br>
+<br>&nbsp;
 <img src="https://user-images.githubusercontent.com/20886422/91975571-9639dc00-eced-11ea-9c93-c485aa6636d2.jpg" width="400px" alt="logo"/>&nbsp;
 
 
