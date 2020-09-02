@@ -9,7 +9,7 @@
 
 # Swiss Army Kube - Free IaC Tool for Easy EKS Kubernetes Cluster Deployment.  
 
-<br>&nbsp;
+
 <img src="https://user-images.githubusercontent.com/20886422/91975571-9639dc00-eced-11ea-9c93-c485aa6636d2.jpg" width="400px" alt="logo"/>&nbsp;
 
 Swiss Army Kube (SAK) is an open-source IaC (Infrastructure as Code) collection of services for quick, easy, and controllable deployment of EKS Kubernetes clusters on Amazon for your projects. With Swiss Army Kube, cluster configuration and provisioning takes just a fraction of time normally spent on manual deployment via AWS management console. SAK automates deployments, making them repeatable, consistent, and less error-prone.
