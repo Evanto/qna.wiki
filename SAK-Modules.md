@@ -5,7 +5,10 @@ The [Modules](https://github.com/provectus/swiss-army-kube/tree/master/modules) 
 ## Using SAK Modules
 
 To use modules in your cluster, include some in your project by uncommenting them in the `modules.tf` file, set variables for these modules in the `example.tfvars` file, and deploy your cluster.
-
+To add or destroy a module, add/remove it in the modules.tf file and run: 
+```
+terraform plan -out plan && terraform apply plan
+```
 ## All SAK Modules
 
 SAK Modules: 
