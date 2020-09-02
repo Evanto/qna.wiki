@@ -6,6 +6,8 @@
 [![Contributors](https://img.shields.io/github/contributors/provectus/head.svg?style=for-the-badge)](https://github.com/provectus/swiss-army-kube/graphs/contributors) 
 
 
+![swiss-arky-kube-logo](https://user-images.githubusercontent.com/20886422/91975571-9639dc00-eced-11ea-9c93-c485aa6636d2.jpg)
+
 <!-- Swiss-Army-Kube_README -->
 **[Quickstart](https://github.com/Evanto/qna/wiki/SAK-Quickstart)** • **[Modules](https://github.com/Evanto/qna/wiki/SAK-Modules)** • **[Configure Deployment](https://github.com/Evanto/qna/wiki/SAK-Configure-Deployment-in-example.tfvars)** • **[Troubleshooting](https://github.com/Evanto/qna/wiki/SAK-Troubleshooting)** • **[Contribute](https://github.com/Evanto/qna/wiki/SAK-Contributing)** • **[Provectus](https://provectus.com/)**
 
