@@ -4,7 +4,7 @@ Sometimes public IP address appears in blacklist of some services (e.g https://i
 To avoid that - is good to prevent abuse such services using artifact caching servers such as Nexus, Artifactory, etc (if they have their own public IP)
 If there is still need to have direct access - it's time to just recreate IP.
 
-In `swiss-army-kube/example` (or `swiss-army-kube/<environment name>`):
+In `swiss-army-kube/example` (or `swiss-army-kube/<environment name>`) run:
 
 ```shell
 terraform destroy -target 'module.network.module.vpc.aws_eip.nat[0]'
