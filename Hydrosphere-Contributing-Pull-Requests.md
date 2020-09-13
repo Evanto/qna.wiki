@@ -30,11 +30,11 @@ This guide is written for contributing to documentation. It doesn't contain any 
 
 In order to contribute, you need to make your own copy of the repository you're going to contribute to. You do this by forking the repository to your GitHub account and then cloning the fork to your local machine. 
 
-1. Fork this GitHub repository: on GitHub, navigate to the [main page of the repository](https://github.com/provectus/swiss-army-kube) and click the Fork button in the upper-right area of the screen. This will create a fork (a copy of this repository in your GitHub account). 
+1. Fork this GitHub repository: on GitHub, navigate to the [main page of the repository](https://github.com/Hydrospheredata/hydro-serving) and click the Fork button in the upper-right area of the screen. This will create a fork (a copy of this repository in your GitHub account). 
 2. Clone the fork and switch to the project directory by running in your terminal:
 ```
-git clone https://github.com/provectus/swiss-army-kube.git
-cd swiss-army-kube
+git clone https://github.com/Hydrospheredata/hydro-serving.git
+cd hydro-serving
 ```
 <a name="checkout"></a>
 ### 2. Create a New Branch
@@ -105,18 +105,18 @@ Navigate to your fork on GitHub. Press the "New pull request" button in the uppe
 <a name="modifyPR"></a>
 ### 8. Address Feedback
 
-After you submit the PR, one or several of the Swiss Army Kube reviewers will provide you with actionable feedback. Edit your PR to address all of the comments. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
+After you submit the PR, one or several of the Hydrosphere repository reviewers will provide you with actionable feedback. Edit your PR to address all of the comments. Reviewers do their best to provide feedback and approval in a timely fashion but note that response time may vary based on circumstances. 
 
 <a name="merged"></a>
 ### 9. Your PR Gets Merged
 
-Once your PR is approved by a reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Swiss Army Kube release.  
+Once your PR is approved by a reviewer, it gets accepted and merged with the main repository. Merged PRs will get included in the next Hydrosphere release.  
 
 <a name="example"></a>
 ## Basic Workflow Example
 ```
-git clone https://github.com/provectus/swiss-army-kube.git
-cd swiss-army-kube
+git clone https://github.com/Hydrospheredata/hydro-serving.git
+cd hydro-serving
 git checkout -b Mod-argo
 git status
 terraform fmt
