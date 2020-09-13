@@ -142,20 +142,17 @@ A PR title should describe what has changed. A PR comment should describe why an
 
 PR title example:
 ```
-Kubernetes: added 2 sections and notification. System: new structure, description, minor fixes. 
+Updated docs: README.md and CONTRIBUTING.md. 
 ```
 
 PR comment example:  
 
 ```
-Kubernetes: added sections: "Requirements", "How to update SAK module Kubeflow". 
-Added version table showing the compatibility of Kubernetes and Kubeflow versions.  
-Added notification about changes to what files will trigger Kubeflow terraform 
-resources recreation.
-
-System: rearranged file structure according to best practice. Finished the module 
-description section. Added a warning about using GPUs and a container. Fixed typos
-and formatting throughout the whole file. 
+Updated README.md (minor changes, fixed all typos). 
+Updated CONTRIBUTING.md (added a paragraph about 
+using linters, added sections: 
+"Use Linter to ensure correct syntax and formatting", 
+"Push your changes to GitHub" to close issue 42. 
 
 Issue #42
 ```
