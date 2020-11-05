@@ -34,15 +34,15 @@ First, fork and clone this repository. Next, create/install the following prereq
 
 ### Create as AWS Account and IAM User
 
-If you don't have an AWS account and IAM user yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html).
+- If you don't have an AWS account and IAM user yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html).
 
 ### Install AWS CLI
 
-Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html). 
+- Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html). 
 
 ### Install Terrafrom
 
-Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
+- Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
 
 <br>
 
