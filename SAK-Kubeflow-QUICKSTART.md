@@ -15,8 +15,6 @@ Kubeflow SAK repository is a template of a cluster structure for your projects. 
 
 SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus/swiss-army-kube) repository and is its modification for the Kubeflow setup based on SAK's collection of modules. 
 
-<br>
-
 ## Quickstart Contents
 
 1. [Prerequisites](#prerequisites)
