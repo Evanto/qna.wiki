@@ -7,15 +7,13 @@
 **[Quickstart](./QUICKSTART.md)** • **[Provectus](https://provectus.com/)**
 
 
-# Kubeflow Swiss Army Kube - Deploy Kubeflow Kubernetes EKS Cluster on AWS with Terraform 
-
-Free IaC Tool to deploy a Kubernetes EKS cluster with Kubeflow inside.   
+# Swiss Army Kube Kubeflow - Deploy Kubeflow Kubernetes EKS Cluster on AWS with Terraform 
 
 
 <img src="./images/swiss-arky-kube-logo.jpg" width="300px" alt="logo"/>&nbsp;
 
 
-SAK Kubeflow is a free IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. It allows you to start using Kubeflow on AWS in just a fraction of time it normally took before and create a handy GitOps workflow.   
+SAK Kubeflow is a free open source IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. It allows you to start using Kubeflow on AWS in just a fraction of time it normally took before and create a handy GitOps workflow.   
 
 SAK Kubeflow uses Terraform for cluster configuration and deployment, ArgoCD to manage all Kubernetes resources (including ArgoCD itself), and Cognito to manage user authentication with user pools. 
 
