@@ -30,7 +30,7 @@ SAK Kubeflow is based on the main [Swiss Army Kube](https://github.com/provectus
 
 ## 1. Prerequisites
 
-### Fork and clone this repository
+First, fork and clone this repository. Next, install the following prerequisites. 
 
 ### AWS Account
 
