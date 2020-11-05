@@ -74,7 +74,7 @@ Configure and deploy as many ML-ready clusters as you want.
 
 ## Get Started
 
-Visit our [Quickstart](./QUICKSTART.md) to get ready with prerequisites, configure your project deployment in the `.tfvars` file, and deploy your infrastructure with Terraform commands:
+Please visit our [Quickstart](./QUICKSTART.md) to get ready with prerequisites, configure your project deployment, and deploy your infrastructure with Terraform commands:
 
 ``` 
 terraform init --backend-config backend.hcl
@@ -82,7 +82,7 @@ terraform apply
 aws --region <region> eks update-kubeconfig --name <cluster-name>
 ```  
 
-After deployment, manage your cluster with Terraform and Kubernetes CLI commands, AWS management console, and ArgoCD UI or CLI.
+After deployment, manage your Kubernetes cluster with with Kubernetes CLI or Argocd CLI/UI, and your AWS cluster with AWS CLI or Terraform. 
 
 <br>
 
