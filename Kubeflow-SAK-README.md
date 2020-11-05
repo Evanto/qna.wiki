@@ -86,10 +86,11 @@ After deployment, manage your cluster with Terraform and Kubernetes CLI commands
 
 <br>
 
-
 ## License
 
 Swiss Army Kube is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
+
+<br>
 
 ## We Love Your Feedback!
 
