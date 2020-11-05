@@ -1,95 +1,154 @@
-[![Maintenance](https://img.shields.io/maintenance/yes/2020?style=for-the-badge)]()
-[![Apache2](https://img.shields.io/badge/license-Apache2-green.svg?style=for-the-badge)](https://www.apache.org/licenses/LICENSE-2.0)
+# Swiss Army Kube for Kubeflow: an open-source tool for easy setup and deployment of AWS EKS Kubeflow Kubernetes clusters with Terraform
+
 [![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://join.slack.com/t/swiss-army-kube/shared_invite/)
 
+<!-- Swiss-Army-Kube-Kubeflow_README -->
+**[README](./README.md)** • **[Provectus](https://provectus.com/)**
 
-<!-- Swiss-Army-Kube_README -->
-**[Quickstart](./QUICKSTART.md)** • **[Provectus](https://provectus.com/)**
+## Overview
 
-
-# Swiss Army Kube Kubeflow - Deploy Kubeflow Kubernetes EKS Cluster on AWS with Terraform 
-
-
-<img src="./images/swiss-arky-kube-logo.jpg" width="300px" alt="logo"/>&nbsp;
-
-
-SAK Kubeflow is a free open source IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. It allows you to start using Kubeflow on AWS in just a fraction of time it normally took before and create a handy GitOps workflow.   
+SAK Kubeflow is a free IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. With SAK Kubeflow you get your production-ready Kubeflow cluster up and running on AWS in just a fraction of time it normally takes. In the process you also create a GitOps workflow.   
 
 SAK Kubeflow uses Terraform for cluster configuration and deployment, ArgoCD to manage all Kubernetes resources (including ArgoCD itself), and Cognito to manage user authentication with user pools. 
 
-Kubeflow SAK repository is a cluster structure template for your projects. Modify the .tfvars template to set up your cluster, then deploy it on AWS with a couple of Terraform commands. This simple yet powerful workflow allows to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time.
+Kubeflow SAK repository is a template of a cluster structure for your projects. Modify the .tfvars template to set up your cluster, deploy it on AWS with a couple of Terraform commands, and manage with ArgoCD UI/CLI. This simple yet powerful workflow allows you to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time. 
 
-We believe that any organization or engineer using ML should be able to focus on their applications without having to worry too much about the nitty-gritty of infrastructure deployment.
+SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus/swiss-army-kube) repository and is it's modification for the Kubeflow setup based on SAK's collection of modules. 
 
-Kubeflow SAK is available for the [Amazon EKS](https://aws.amazon.com/eks/) (Elastic Kubernetes Service) Kubernetes cluster. We plan to expand to other platforms soon. 
- 
+## Quickstart Contents
 
-<br>
+1. [Prerequisites](#prerequisites)
+    + [AWS Account](#awsacc)
+    + [IAM User](#iamuser)
+    + [AWS CLI](#awscli) 
+    + [Terraform ](#terraform) 
+2. [Cluster Configuration](#clusterconfig)
+3. [Cluster Deployment](#clusterserve)
+4. [Cluster Access and Management](#clusteraccess)
 
-## Key Features
 
-### Deploy
+## 1. Prerequisites
 
-* Provision an AWS EKS cluster with Kubeflow inside in minutes
-* Use existing project structure to set up your ML infrastructure
-* Configure your deployment in a single `.tfvars` file
-* Deploy with a couple of Terraform commands
-
-### Manage
-
-* Manage your cluster with Terraform and Kubernetes CLI commands or ArgoCD CLI/UI
-* Easily edit, reconfigure, rerun, or destroy resources
-* Build your own ML training pipelines
-
-### Scale
-
-* Configure and deploy as many ML projects as you need fast and easy
-* Scale deployments by adding new modules
-* Reduce your cloud infrastructure spend with spot instances 
-* Maximize your workload cost-efficiency 
-
-<br>
-
-## How it Works
-
-Configure and deploy as many ML-ready clusters as you want. 
-
-1. Prerequisites
-   + Sign up for an Amazon account
-   + Create and configure an IAM user
    + Fork and clone this repository
    + Install Terraform
    + Install AWS CLI
-2. Configure your EKS cluster before deployment using the repo as a template
-   + Configure backend.hcl 
-   + Configure variables in `terraform.tfvars` 
-3. Deploy your Kubeflow Kubernetes EKS cluster with Terraform commands
-4. Commit and push the repository
-5. Manage your Kubernetes cluster with ArgoCD (or configure `kubectl`) and deploy your ML apps to it.  
+
+### AWS Account
+
+You should have and Amazon AWS account and a configured IAM user. If you don't have that yet, please use these guides: 
+Setting up Amazon account
+Creating and configuring IAM user
+
+### Install AWS CLI
+
+Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html). 
 
 
-<br>
+### Install Terrafrom
 
-## Get Started
+Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
 
-Please visit our [Quickstart](./QUICKSTART.md) to get ready with prerequisites, configure your project deployment, and deploy your infrastructure with Terraform commands:
+## 2. Configuring Your Cluster 
 
-``` 
+To set up your cluster, modify these two configuration files as you need: 
+
+- `backend.hcl`
+- `terraform.tfvars`
+
+### Configure `backend.hcl`
+
+Example configuration: 
+
+``` hcl
+bucket         = "bucket-with-terraform-states"
+key            = "some-key/kubeflow-sandbox"
+region         = "region-where-bucket-placed"
+dynamodb_table = "dynamodb-table-for-locks"
+```
+
+This is a backend configuration file that stores Terraform state. 
+
+### Configure `terraform.tfvars`
+
+Exaple configuration: 
+
+``` hcl
+# Main route53 zone id if exist.
+mainzoneid = "id-of-route53-zone"
+
+# Name of domains aimed for endpoints
+domains = ["sandbox.some.domain.local"]
+
+# ARNs of users who will have admin permissions.
+admin_arns = [
+  {
+    userarn  = "arn:aws:iam::<aws-account-id>:user/<username>"
+    username = "<username>"
+    groups   = ["system:masters"]
+  }
+]
+
+# Email that would be used for LetsEncrypt notifications
+cert_manager_email = "info@some.domain.local"
+
+# An optional list of users for Cognito Pool
+cognito_users = [
+  {
+    email    = "qa@some.domain.local"
+    username = "qa"
+    group    = "masters"
+  },
+  {
+    email    = "developer@some.domain.local"
+    username = "developer"
+  }
+]
+```
+
+In most cases, you'll also need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
+
+
+## 3. Cluster Deployment to AWS 
+
+Deploy your configured cluster with the next three terraform commands. 
+
+Initialize Terraform with the backend file (this command will download all remote dependencies): 
+
+``` bash
 terraform init --backend-config backend.hcl
+```
+
+Create the cluster (this command will create all required AWS resources like IAM roles, ASGs, S# buckets, a clean EKS): 
+ 
+``` bash
 terraform apply
+```
+ 
+To access your newly created EKS cluster in the current context and start using it, update your local kubefconfig file:
+
+``` bash 
 aws --region <region> eks update-kubeconfig --name <cluster-name>
-```  
+```
 
-After deployment, manage your Kubernetes cluster with with Kubernetes CLI or Argocd CLI/UI, and your AWS cluster with AWS CLI or Terraform. 
+After that you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl` (install and configure it to manage cluster with `kubectl` commands).
 
-<br>
 
-## License
+## 4. Cluster Access and Management 
 
-Swiss Army Kube is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
+### Prepare to start using your cluster
 
-<br>
+Terraform commands will generate a few files in the default `apps` folder of the repository. You need to commit them in Git and push to your Github repository to start deploying services to your EKS Kubernetes cluster. 
 
-## We Love Your Feedback!
+Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in that folder get created.
 
-We are always happy to hear your thoughts about SAK Kubeflow. Please join our Slack to chat. 
+
+### Access Kubeflow and ArgoCD
+
+By default, two endpoints for accessing services will be created:
+- ArgoCD   `https://argocd.some.domain.local`
+- Kubeflow `https://kubeflow.some.domain.local`
+
+To access these URLs, configure Cognito User Pool with the name that matches your cluster name.
+
+![kubeflow](images/kubeflow.png)
+![argocd](images/argocd.png)
