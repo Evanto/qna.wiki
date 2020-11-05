@@ -109,25 +109,20 @@ In most cases, you'll also need to override variables related to the GitHub repo
 
 ## 3. Deploying Cluster Cluster Deployment to AWS 
 
-Deploy your configured cluster with the next three terraform commands. 
+Deploy your configured cluster with the next three terraform commands: 
 
-Initialize Terraform with the backend file (this command will download all remote dependencies): 
 
 ``` bash
 terraform init --backend-config backend.hcl
-```
-
-Create the cluster (this command will create all required AWS resources like IAM roles, ASGs, S# buckets, a clean EKS): 
- 
-``` bash
 terraform apply
-```
- 
-To access your newly created EKS cluster in the current context and start using it, update your local kubefconfig file:
-
-``` bash 
 aws --region <region> eks update-kubeconfig --name <cluster-name>
 ```
+
+These commands: 
+- Initialize Terraform with the backend file and download all remote dependencies 
+- Create a cluster and a clean EKS with all required AWS resources (IAM roles, ASGs, S3 buckets, etc.) 
+- Update your local `kubeconfig` file to access your newly created EKS cluster in the configured context 
+ 
 
 After that you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl` (install and configure it to manage cluster with `kubectl` commands).
 
