@@ -107,7 +107,7 @@ In most cases, you'll also need to override variables related to the GitHub repo
 
 <br>
 
-## 3. Deploying Cluster Cluster Deployment to AWS 
+## 3. Cluster Deployment to AWS 
 
 Deploy your configured cluster with the next three terraform commands: 
 
