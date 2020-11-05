@@ -35,9 +35,8 @@ SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus
 
 ### AWS Account
 
-You should have and Amazon AWS account and a configured IAM user. If you don't have that yet, please use these guides: 
-Setting up Amazon account
-Creating and configuring IAM user
+You should have and Amazon AWS account and a configured IAM user. 
+If you don't have that yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html)
 
 ### Install AWS CLI
 
@@ -48,7 +47,7 @@ Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/late
 
 Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
 
-## 2. Cluster Setup with Configuration Files 
+## 2. Configuring Your Cluster 
 
 To set up your cluster, modify these two configuration files as you need: 
 
@@ -108,27 +107,22 @@ cognito_users = [
 In most cases, you'll also need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
 
 
-## 3. Cluster Deployment to AWS 
+## 3. Deploying Cluster Cluster Deployment to AWS 
 
-Deploy your configured cluster with the next three terraform commands. 
+Deploy your configured cluster with the next three terraform commands: 
 
-Initialize Terraform with the backend file (this command will download all remote dependencies): 
 
 ``` bash
 terraform init --backend-config backend.hcl
-```
-
-Create the cluster (this command will create all required AWS resources like IAM roles, ASGs, S# buckets, a clean EKS): 
- 
-``` bash
 terraform apply
-```
- 
-To access your newly created EKS cluster in the current context and start using it, update your local kubefconfig file:
-
-``` bash 
 aws --region <region> eks update-kubeconfig --name <cluster-name>
 ```
+
+These commands: 
+- Initialize Terraform with the backend file and download all remote dependencies 
+- Create a cluster and a clean EKS with all required AWS resources (IAM roles, ASGs, S3 buckets, etc.) 
+- Update your local `kubeconfig` file to access your newly created EKS cluster in the configured context 
+ 
 
 After that you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl` (install and configure it to manage cluster with `kubectl` commands).
 
