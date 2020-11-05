@@ -48,14 +48,16 @@ Install Terraform using this [official guide](https://learn.hashicorp.com/tutori
 
 ## 2. Configuring Your Cluster 
 
-To set up your cluster, modify these configuration files as you need: 
+To set up your cluster, modify the following configuration files as you need: 
 
 - `backend.hcl`
 - `terraform.tfvars`
 
 ### Configure `backend.hcl`
 
-Example configuration: 
+`backend.hcl` a backend configuration file that stores the Terraform state. 
+
+Example of `backend.hcl` configuration: 
 
 ``` hcl
 bucket         = "bucket-with-terraform-states"
@@ -64,11 +66,9 @@ region         = "region-where-bucket-placed"
 dynamodb_table = "dynamodb-table-for-locks"
 ```
 
-This is a backend configuration file that stores the Terraform state. 
-
 ### Configure `terraform.tfvars`
 
-Exaple configuration: 
+Exaple of `terraform.tfvars` configuration: 
 
 ``` hcl
 # Main route53 zone id if exist.
