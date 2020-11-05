@@ -30,13 +30,13 @@ SAK Kubeflow is based on the main [Swiss Army Kube](https://github.com/provectus
 
 ## 1. Prerequisites
 
-First, fork and clone this repository. Next, install the following prerequisites. 
+First, fork and clone this repository. Next, create/install the following prerequisites. 
 
 ### AWS Account
 
-You should have an Amazon AWS account and a configured IAM user. 
+If you don't have an Amazon AWS account and a configured IAM user. 
 
-If you don't have that yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html).
+If you don't have an AWS account and IAM user yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html).
 
 ### Install AWS CLI
 
