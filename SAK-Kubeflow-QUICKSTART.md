@@ -137,7 +137,7 @@ Terraform commands will generate a few files in the default `apps` folder of the
 
 Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in that folder get created.
 
-### Access Kubeflow and ArgoCD
+### Access Kubeflow and ArgoCD UI
 
 By default, two endpoints for accessing services will be created:
 - ArgoCD   `https://argocd.some.domain.local`
