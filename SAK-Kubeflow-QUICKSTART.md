@@ -123,7 +123,7 @@ What these commands do:
 - Update your local `kubeconfig` file to access your newly created EKS cluster in the configured context 
  
 
-After that, you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl` (install and configure it to manage the cluster with `kubectl` commands).
+After that, you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl`. To use `kubectl` commands for cluster management, install and configure the tool using this [official guide](https://kubernetes.io/docs/tasks/tools/install-kubectl/).
 
 <br>
 
