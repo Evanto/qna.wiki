@@ -33,13 +33,12 @@ SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus
    + Install Terraform
    + Install AWS CLI
 
-### 1.1 AWS Account
+### AWS Account
 
-You should have and Amazon AWS account and a configured IAM user. If you don't have that yet, please use these guides: 
-Setting up Amazon account
-Creating and configuring IAM user
+You should have and Amazon AWS account and a configured IAM user. 
+If you don't have that yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html)
 
-### 1.2 Install AWS CLI
+### Install AWS CLI
 
 Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html). 
 
@@ -48,14 +47,14 @@ Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/late
 
 Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
 
-## 2. Set Up Your Cluster with Configuration Files 
+## 2. Configuring Your Cluster 
 
 To set up your cluster, modify these two configuration files as you need: 
 
 - `backend.hcl`
 - `terraform.tfvars`
 
-### 2.1 Configure `backend.hcl`
+### Configure `backend.hcl`
 
 Example configuration: 
 
@@ -68,7 +67,7 @@ dynamodb_table = "dynamodb-table-for-locks"
 
 This is a backend configuration file that stores Terraform state. 
 
-### 2.2. Configure `terraform.tfvars`
+### Configure `terraform.tfvars`
 
 Exaple configuration: 
 
@@ -108,7 +107,7 @@ cognito_users = [
 In most cases, you'll also need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
 
 
-## 3. Deploy Your Kubeflow Kubernetes Cluster to AWS 
+## 3. Deploying Cluster Cluster Deployment to AWS 
 
 Deploy your configured cluster with the next three terraform commands. 
 
@@ -135,14 +134,14 @@ After that you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `
 
 ## 4. Cluster Access and Management 
 
-### 4.1 Preparing to use your cluster
+### Prepare to start using your cluster
 
 Terraform commands will generate a few files in the default `apps` folder of the repository. You need to commit them in Git and push to your Github repository to start deploying services to your EKS Kubernetes cluster. 
 
 Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in that folder get created.
 
 
-### 4.2 Accessing Kubeflow and ArgoCD
+### Access Kubeflow and ArgoCD
 
 By default, two endpoints for accessing services will be created:
 - ArgoCD   `https://argocd.some.domain.local`
