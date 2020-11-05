@@ -28,11 +28,11 @@ SAK Kubeflow is based on the main [Swiss Army Kube](https://github.com/provectus
 
 <br>
 
-## 1. Prerequisites
+## 1. Install Prerequisites
 
 First, fork and clone this repository. Next, create/install the following prerequisites. 
 
-### AWS Account
+### AWS Account and IAM User
 
 If you don't have an AWS account and an IAM user yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html).
 
@@ -46,7 +46,7 @@ Install Terraform using this [official guide](https://learn.hashicorp.com/tutori
 
 <br>
 
-## 2. Configuring Your Cluster 
+## 2. Configure Your Cluster 
 
 To set up your cluster, modify the following configuration files as you need: 
 
@@ -107,7 +107,7 @@ In most cases, you'll also need to override variables related to the GitHub repo
 
 <br>
 
-## 3. Cluster Deployment to AWS 
+## 3. Deploy Your Cluster to AWS 
 
 Deploy your configured cluster with the next three terraform commands: 
 
