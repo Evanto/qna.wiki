@@ -109,7 +109,7 @@ In most cases, you'll also need to override variables related to the GitHub repo
 
 ## 3. Deploy Your Cluster to AWS 
 
-Deploy your configured cluster with the next three terraform commands: 
+Deploy your configured cluster with the following terraform commands: 
 
 ``` bash
 terraform init --backend-config backend.hcl
