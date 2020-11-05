@@ -7,7 +7,7 @@
 **[Quickstart](./QUICKSTART.md)** • **[Provectus](https://provectus.com/)**
 
 
-# Swiss Army Kube - Deploy Kubeflow Kubernetes EKS Cluster on AWS with Terraform 
+# Kubeflow Swiss Army Kube - Deploy Kubeflow Kubernetes EKS Cluster on AWS with Terraform 
 
 Free IaC Tool to deploy a Kubernetes EKS cluster with Kubeflow inside.   
 
