@@ -48,7 +48,7 @@ Install Terraform using this [official guide](https://learn.hashicorp.com/tutori
 
 ## 2. Configuring Your Cluster 
 
-To set up your cluster, modify these two configuration files as you need: 
+To set up your cluster, modify these configuration files as you need: 
 
 - `backend.hcl`
 - `terraform.tfvars`
