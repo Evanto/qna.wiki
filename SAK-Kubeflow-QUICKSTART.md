@@ -7,13 +7,15 @@
 
 ## Overview
 
-SAK Kubeflow is a free IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. With SAK Kubeflow you get your production-ready Kubeflow cluster up and running on AWS in just a fraction of time it normally takes. In the process you also create a GitOps workflow.   
+SAK Kubeflow is a free IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. With SAK Kubeflow you get your production-ready Kubeflow cluster up and running on AWS in just a fraction of time it normally takes. In the process, you also create a GitOps workflow.   
 
 SAK Kubeflow uses Terraform for cluster configuration and deployment, ArgoCD to manage all Kubernetes resources (including ArgoCD itself), and Cognito to manage user authentication with user pools. 
 
 Kubeflow SAK repository is a template of a cluster structure for your projects. Modify the .tfvars template to set up your cluster, deploy it on AWS with a couple of Terraform commands, and manage with ArgoCD UI/CLI. This simple yet powerful workflow allows you to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time. 
 
-SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus/swiss-army-kube) repository and is it's modification for the Kubeflow setup based on SAK's collection of modules. 
+SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus/swiss-army-kube) repository and is its modification for the Kubeflow setup based on SAK's collection of modules. 
+
+<br>
 
 ## Quickstart Contents
 
@@ -26,6 +28,7 @@ SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus
 3. [Cluster Deployment](#clusterserve)
 4. [Cluster Access and Management](#clusteraccess)
 
+<br>
 
 ## 1. Prerequisites
 
@@ -35,17 +38,18 @@ SAK Kubeflow is based on the main [Swiss-Army-Kube](https://github.com/provectus
 
 ### AWS Account
 
-You should have and Amazon AWS account and a configured IAM user. 
+You should have an Amazon AWS account and a configured IAM user. 
 If you don't have that yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html)
 
 ### Install AWS CLI
 
 Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html). 
 
-
 ### Install Terrafrom
 
 Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
+
+<br>
 
 ## 2. Configuring Your Cluster 
 
@@ -65,7 +69,7 @@ region         = "region-where-bucket-placed"
 dynamodb_table = "dynamodb-table-for-locks"
 ```
 
-This is a backend configuration file that stores Terraform state. 
+This is a backend configuration file that stores the Terraform state. 
 
 ### Configure `terraform.tfvars`
 
@@ -106,11 +110,11 @@ cognito_users = [
 
 In most cases, you'll also need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
 
+<br>
 
 ## 3. Deploying Cluster Cluster Deployment to AWS 
 
 Deploy your configured cluster with the next three terraform commands: 
-
 
 ``` bash
 terraform init --backend-config backend.hcl
@@ -124,8 +128,9 @@ These commands:
 - Update your local `kubeconfig` file to access your newly created EKS cluster in the configured context 
  
 
-After that you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl` (install and configure it to manage cluster with `kubectl` commands).
+After that, you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `kubectl` (install and configure it to manage the cluster with `kubectl` commands).
 
+<br>
 
 ## 4. Cluster Access and Management 
 
@@ -134,7 +139,6 @@ After that you can manage your Kubernetes cluster with either ArgoCD CLI/UI or `
 Terraform commands will generate a few files in the default `apps` folder of the repository. You need to commit them in Git and push to your Github repository to start deploying services to your EKS Kubernetes cluster. 
 
 Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in that folder get created.
-
 
 ### Access Kubeflow and ArgoCD
 
