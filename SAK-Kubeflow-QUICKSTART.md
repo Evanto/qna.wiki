@@ -117,7 +117,7 @@ terraform apply
 aws --region <region> eks update-kubeconfig --name <cluster-name>
 ```
 
-These commands: 
+What these commands do: 
 - Initialize Terraform with the backend file and download all remote dependencies 
 - Create a cluster and a clean EKS with all required AWS resources (IAM roles, ASGs, S3 buckets, etc.) 
 - Update your local `kubeconfig` file to access your newly created EKS cluster in the configured context 
