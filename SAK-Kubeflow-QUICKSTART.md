@@ -147,6 +147,4 @@ By default, two endpoints for accessing services will be created:
 - Kubeflow `https://kubeflow.some.domain.local`
 
 To access these URLs, configure Cognito User Pool with the name that matches your cluster name.
-
-![kubeflow](images/kubeflow.png)
-![argocd](images/argocd.png)
+ 
