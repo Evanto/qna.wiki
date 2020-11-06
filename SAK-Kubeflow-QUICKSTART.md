@@ -17,9 +17,8 @@ SAK Kubeflow is based on the main [Swiss Army Kube](https://github.com/provectus
 
 ## Quickstart Contents
 
-1. [Prerequisites](#prerequisites)
-    + [AWS Account](#awsacc)
-    + [IAM User](#iamuser)
+1. [Prerequisites](#prereqs)
+    + [AWS Account and IAM user](#awsacc)
     + [AWS CLI](#awscli) 
     + [Terraform ](#terraform) 
 2. [Cluster Configuration](#clusterconfig)
@@ -28,24 +27,29 @@ SAK Kubeflow is based on the main [Swiss Army Kube](https://github.com/provectus
 
 <br>
 
+<a name="prereqs"></a>
 ## 1. Install Prerequisites
 
 First, fork and clone this repository. Next, create/install the following prerequisites. 
 
+<a name="awsacc"></a>
 ### Create as AWS Account and IAM User
 
 - If you don't have an AWS account and IAM user yet, please use this [official guide](https://docs.aws.amazon.com/polly/latest/dg/setting-up.html).
 
+<a name="awscli"></a>
 ### Install AWS CLI
 
 - Install AWS CLI using this [official guide](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html). 
 
+<a name="terraform"></a>
 ### Install Terrafrom
 
 - Install Terraform using this [official guide](https://learn.hashicorp.com/tutorials/terraform/install-cli).
 
 <br>
 
+<a name="clusterconfig"></a>
 ## 2. Configure Your Cluster 
 
 To set up your cluster, modify the following configuration files as you need: 
@@ -107,6 +111,7 @@ In most cases, you'll also need to override variables related to the GitHub repo
 
 <br>
 
+<a name="clusterserve"></a>
 ## 3. Deploy Your Cluster to AWS 
 
 Deploy your configured cluster with the following terraform commands: 
@@ -129,6 +134,7 @@ To use `kubectl` Kubernetes CLI for cluster management, install and configure th
 
 <br>
 
+<a name="clusteraccess"></a>
 ## 4. Cluster Access and Management 
 
 ### Prepare to start using your cluster
