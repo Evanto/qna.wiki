@@ -79,7 +79,7 @@ After deployment, manage your Kubernetes cluster with Kubernetes CLI or Argocd C
 
 ## License
 
-Swiss Army Kube is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
+Kubeflow SAK is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
 
 <br>
 
