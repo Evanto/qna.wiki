@@ -150,4 +150,7 @@ By default, two endpoints for accessing services will be created:
 - Kubeflow `https://kubeflow.some.domain.local`
 
 To access these URLs, configure Cognito User Pool with the name that matches your cluster name.
- 
+
+To get started with Kubeflow and ArgoCD please refer to the respective official documentation: 
+- [Kubeflow](https://www.kubeflow.org/docs/pipelines/pipelines-quickstart/)
+- [ArgoCD](https://argoproj.github.io/argo-cd/)
