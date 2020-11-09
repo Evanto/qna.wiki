@@ -11,7 +11,7 @@ SAK Kubeflow is a free IaC tool for easy setup and deployment of AWS EKS Kuberne
 
 SAK Kubeflow uses Terraform for cluster configuration and deployment, ArgoCD to manage all Kubernetes resources (including ArgoCD itself), and Cognito to manage user authentication with user pools. 
 
-Kubeflow SAK repository is a template of a cluster structure for your projects. Modify the .tfvars file to set up your cluster, deploy it on AWS with a couple of Terraform commands, and manage with ArgoCD UI/CLI. This simple yet powerful workflow allows you to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time. 
+Kubeflow SAK repository is a template of a cluster structure for your projects. Modify the .tfvars file to set up your cluster, deploy it on AWS with a couple of Terraform commands, and manage your Kubernetes cluster with ArgoCD UI/CLI. This simple yet powerful workflow allows you to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time. 
 
 SAK Kubeflow is based on the main [Swiss Army Kube](https://github.com/provectus/swiss-army-kube) repository and is its modification for the Kubeflow setup based on SAK's collection of modules. 
 
