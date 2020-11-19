@@ -141,7 +141,7 @@ To use `kubectl` Kubernetes CLI for cluster management, install and configure it
 
 Terraform commands will generate a few files in the default `apps` folder of the repository. You need to commit them in Git and push to your Github repository to start deploying services to your EKS Kubernetes cluster. 
 
-Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in that folder get created.
+Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in this folder get created.
 
 ### Access Kubeflow and ArgoCD UI
 
