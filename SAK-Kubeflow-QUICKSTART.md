@@ -59,7 +59,7 @@ To set up your cluster, modify the following configuration files as you need:
 
 ### Configure `backend.hcl`
 
-`backend.hcl` a backend configuration file that stores the Terraform state. 
+`backend.hcl` is a backend configuration file that stores the Terraform state. 
 
 Example of `backend.hcl` configuration: 
 
