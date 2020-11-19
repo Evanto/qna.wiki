@@ -71,12 +71,17 @@ dynamodb_table = "dynamodb-table-for-locks"
 ```
 
 ### Configure `terraform.tfvars`
-The minimal required set of variables you need to configure your Kubeflow EKS cluster is shown in the example below and includes: 
+The minimal required set of variables you need to configure your Kubeflow EKS cluster is shown in the example below and consists of the following: 
 `mainzoneid`
+
 `domains`
+
 `admin_arns`
+
 `cert_manager_email`
+
 `cognito_users`
+
 
 Exaple of `terraform.tfvars` configuration: 
 
