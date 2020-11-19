@@ -107,7 +107,7 @@ cognito_users = [
 ]
 ```
 
-In most cases, you'll also need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
+In most cases, you'll need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
 
 <br>
 
