@@ -5,7 +5,7 @@
 <!-- Swiss-Army-Kube_README -->
 **[Quickstart](./QUICKSTART.md)** • **[Provectus](https://provectus.com/)**
 
-# Swiss Army Kube Kubeflow - Deploy Kubeflow Kubernetes EKS Cluster on AWS with Terraform 
+# Deploy Kubeflow on AWS EKS with Swiss Army Kube using Terraform
 
 <img src="./images/swiss-arky-kube-logo.jpg" width="300px" alt="logo"/>&nbsp;
 
