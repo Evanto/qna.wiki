@@ -34,7 +34,7 @@ Kubeflow SAK is available for the [Amazon EKS](https://aws.amazon.com/eks/) (Ela
 
 * Manage your cluster with Terraform and Kubernetes CLI or ArgoCD CLI/UI
 * Easily edit, reconfigure, rerun, or destroy resources
-* Build your own ML training pipelines
+* Build your own ML training pipelines in Kubeflow
 
 ### Scale
 
