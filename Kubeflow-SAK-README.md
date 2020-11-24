@@ -26,7 +26,7 @@ Kubeflow SAK is available for the [Amazon EKS](https://aws.amazon.com/eks/) (Ela
 ### Deploy
 
 * Provision an AWS EKS cluster with Kubeflow inside in minutes
-* Use existing project structure to set up your ML infrastructure
+* Use existing project structure to set up your ML cluster configuration
 * Configure your deployment in a single `.tfvars` file
 * Deploy with a couple of Terraform commands
 
