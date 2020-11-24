@@ -93,3 +93,6 @@ Contributing to Swiss Army Kube is very welcome. Currently, we're looking for co
 Swiss Army Kube is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
 
 [![SakK](https://asciinema.org/a/vdi54kQ0gjuWqcDU9UsNuwo1Z)](https://asciinema.org/a/vdi54kQ0gjuWqcDU9UsNuwo1Z)
+
+
+<script src="https://asciinema.org/a/vdi54kQ0gjuWqcDU9UsNuwo1Z.js" id="asciicast-vdi54kQ0gjuWqcDU9UsNuwo1Z" async></script>
