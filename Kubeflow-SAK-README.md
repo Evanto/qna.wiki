@@ -73,7 +73,7 @@ terraform init --backend-config backend.hcl
 terraform apply
 aws --region <region> eks update-kubeconfig --name <cluster-name>
 ```  
-After deployment, manage your Kubernetes cluster with Kubernetes CLI or Argocd CLI/UI, and your AWS cluster with AWS CLI or Terraform. 
+After the deployment, manage your Kubernetes cluster with Kubernetes CLI or Argocd CLI/UI, and your AWS cluster with AWS CLI or Terraform. 
 
 <br>
 
