@@ -81,36 +81,53 @@ The minimal required set of variables you need to configure your Kubeflow EKS cl
 Exaple of `main.tfvars` configuration: 
 
 ``` hcl
-# Main route53 zone id if exist.
-mainzoneid = "id-of-route53-zone"
+terraform {
+  backend s3 {}
+}
 
-# Name of domains aimed for endpoints
-domains = ["sandbox.some.domain.local"]
+module "sak_kubeflow" {
+  source = "git::https://github.com/provectus/sak-kubeflow.git?ref=init"
 
-# ARNs of users who will have admin permissions.
-admin_arns = [
-  {
-    userarn  = "arn:aws:iam::<aws-account-id>:user/<username>"
-    username = "<username>"
-    groups   = ["system:masters"]
-  }
-]
+  cluster_name = "simple"
 
-# Email that would be used for LetsEncrypt notifications
-cert_manager_email = "info@some.domain.local"
+  owner      = "github-repo-owner"
+  repository = "github-repo-name"
+  branch     = "branch-name"
 
-# An optional list of users for Cognito Pool
-cognito_users = [
-  {
-    email    = "qa@some.domain.local"
-    username = "qa"
-    group    = "masters"
-  },
-  {
-    email    = "developer@some.domain.local"
-    username = "developer"
-  }
-]
+  #Main route53 zone id if exist (Change It)
+  mainzoneid = "id-of-route53-zone"
+
+  # Name of domains aimed for endpoints
+  domains = ["sandbox.some.domain.local"]
+
+  # ARNs of users who will have admin permissions.
+  admin_arns = [
+    {
+      userarn  = "arn:aws:iam::<aws-account-id>:user/<username>"
+      username = "<username>"
+      groups   = ["system:masters"]
+    }
+  ]
+
+  # Email that would be used for LetsEncrypt notifications
+  cert_manager_email = "info@some.domain.local"
+
+  # An optional list of users for Cognito Pool
+  cognito_users = [
+    {
+      email    = "qa@some.domain.local"
+      username = "qa"
+      group    = "masters"
+    },
+    {
+      email    = "developer@some.domain.local"
+      username = "developer"
+    }
+  ]
+
+  argo_path_prefix = "examples/simple/"
+  argo_apps_dir    = "argocd-applications"
+}
 ```
 
 In most cases, you'll need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `main.tfvars` file.
