@@ -23,19 +23,22 @@ We believe that any organization or engineer using ML should be able to focus on
 
 * Provision an AWS EKS cluster with Kubeflow inside in minutes
 * Use existing project structure to set up your ML cluster configuration
-* Configure your deployment in a single `.tfvars` file
+* Configure your deployment with a single `.tf` file
 * Deploy with a couple of Terraform commands
 
 ### Manage
 
+* Add any resources to your cluster before or after deployment
+* Deliver your projects and apps with GitOps CI/CD automation
+* Easily edit, reconfigure, rerun, add or destroy resources  
+* Build your own ML training pipelines in Kubeflow on AWS EKS
 * Manage your cluster with Terraform and Kubernetes CLI or ArgoCD CLI/UI
-* Easily edit, reconfigure, rerun, or destroy resources
-* Build your own ML training pipelines in Kubeflow
 
 ### Scale
 
-* Configure and deploy as many ML projects as you need fast and easy
-* Scale deployments by adding new modules
+* Replicate your cluster configuration with a couple of clicks   
+* Configure and deploy as many ML clusters as you need fast 
+* Scale deployments by adding new resources as modules
 * Reduce your cloud infrastructure spend with spot instances 
 * Maximize your workload cost-efficiency 
 
