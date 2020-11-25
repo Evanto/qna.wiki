@@ -162,9 +162,9 @@ To use `kubectl` Kubernetes CLI for cluster management, install and configure it
 
 ### Prepare to start using your cluster
 
-Terraform commands will generate a few files in the default `apps` folder of the repository. You need to commit them in Git and push to your Github repository to start deploying services to your EKS Kubernetes cluster. 
+Terraform commands will generate a few files in the default `apps` folder of the repository. You need to commit them in Git and push them to your Github repository to start deploying services to your EKS Kubernetes cluster. 
 
-Note that ArgoCD is pre-configured to listen to the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in this folder get created.
+Note that ArgoCD is pre-configured to track changes of the current repository. When new changes come to the `apps` folder, it triggers the synchronization process and all objects placed in that folder get created.
 
 ### Access Kubeflow and ArgoCD UI
 
@@ -173,6 +173,7 @@ By default, two endpoints for accessing services will be created:
 - Kubeflow `https://kubeflow.some.domain.local`
 
 To access these URLs, configure Cognito User Pool with the name that matches your cluster name.
+Your login credentials will be emailed to the address you set up in the `cognito_users` in `main.tf`. 
 
 To get started with Kubeflow and ArgoCD please refer to the respective official documentation: 
 - [Kubeflow](https://www.kubeflow.org/docs/pipelines/pipelines-quickstart/)
