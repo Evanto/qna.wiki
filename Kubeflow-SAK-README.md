@@ -46,7 +46,7 @@ We believe that any organization or engineer using ML should be able to focus on
 
 ## How it Works
 
-This repository is a template of a Kubeflow EKS cluster for your ML projects. Modify the .tf file to set up a cluster and deploy it to AWS with Terraform commands. With this simple yet powerful workflow you can set up and provision as many ML-ready EKS clusters (with different settings of variables, networks, Kubernetes versions, etc.) as you want in no time.
+This repository is a template of a Kubeflow EKS cluster for your ML projects. Modify the .tf file to set up a cluster and deploy it to AWS with Terraform commands. With this simple yet powerful workflow, you can provision as many ML-ready EKS clusters (with different settings of variables, networks, Kubernetes versions, etc.) as you want in no time.
 
 1. Prerequisites
    + Prepare an AWS account with configured IAM user
@@ -54,7 +54,7 @@ This repository is a template of a Kubeflow EKS cluster for your ML projects. Mo
    + Install Terraform
    + Install AWS CLI
 2. Configure your EKS cluster before deployment using the repo as a template
-   + Configure backend.hcl 
+   + Configure `backend.hcl` 
    + Configure variables in `main.tfvars` 
 3. Deploy your Kubeflow Kubernetes EKS cluster with Terraform commands
 4. Commit and push the repository
@@ -71,7 +71,7 @@ terraform init --backend-config backend.hcl
 terraform apply
 aws --region <region> eks update-kubeconfig --name <cluster-name>
 ```  
-After the deployment, manage your Kubernetes cluster with kubectl CLI or Argocd CLI/UI, and your AWS cluster with AWS or Terraform CLI. 
+After the deployment, manage your Kubernetes cluster with `kubectl` CLI or Argocd CLI/UI, and your AWS cluster with AWS or Terraform CLI. 
 
 <br>
 
