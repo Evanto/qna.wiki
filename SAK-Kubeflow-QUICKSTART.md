@@ -64,7 +64,7 @@ region         = "region-where-bucket-placed"
 dynamodb_table = "dynamodb-table-for-locks"
 ```
 
-### Configure `terraform.tfvars`
+### Configure `main.tfvars`
 The minimal required set of variables you need to configure your Kubeflow EKS cluster is shown in the example below and consists of the following: 
 
 - `mainzoneid`
@@ -78,7 +78,7 @@ The minimal required set of variables you need to configure your Kubeflow EKS cl
 - `cognito_users`
 
 
-Exaple of `terraform.tfvars` configuration: 
+Exaple of `main.tfvars` configuration: 
 
 ``` hcl
 # Main route53 zone id if exist.
@@ -113,7 +113,7 @@ cognito_users = [
 ]
 ```
 
-In most cases, you'll need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `terraform.tfvars` file.
+In most cases, you'll need to override variables related to the GitHub repository (such as `repository`, `branch`, `owner`) in the `main.tfvars` file.
 
 <br>
 
