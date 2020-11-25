@@ -56,7 +56,7 @@ Configure and deploy as many ML-ready clusters as you want.
    + Install AWS CLI
 2. Configure your EKS cluster before deployment using the repo as a template
    + Configure backend.hcl 
-   + Configure variables in `terraform.tfvars` 
+   + Configure variables in `main.tfvars` 
 3. Deploy your Kubeflow Kubernetes EKS cluster with Terraform commands
 4. Commit and push the repository
 5. Manage your Kubernetes cluster with ArgoCD (or configure `kubectl`) and deploy your ML apps to it.  
