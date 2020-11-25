@@ -46,7 +46,7 @@ We believe that any organization or engineer using ML should be able to focus on
 
 ## How it Works
 
-Configure and deploy as many ML-ready clusters as you want. 
+This repository is a template of a Kubeflow EKS cluster for your ML projects. Modify the .tf file to set up a cluster and deploy it to AWS with Terraform commands. With this simple yet powerful workflow you can set up and provision as many ML-ready EKS clusters (with different settings of variables, networks, Kubernetes versions, etc.) as you want in no time.
 
 1. Prerequisites
    + Prepare an AWS account with configured IAM user
