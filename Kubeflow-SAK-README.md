@@ -62,6 +62,8 @@ This repository is a template of a Kubeflow EKS cluster for your ML projects. Mo
 4. Commit and push the repository
 5. Manage your Kubernetes cluster with ArgoCD (or configure `kubectl`) and deploy your ML apps to it.  
 
+<br>
+
 <img src="./images/SAKK-kufeflow.gif" width="1000" height="543" />
 
 <br>
