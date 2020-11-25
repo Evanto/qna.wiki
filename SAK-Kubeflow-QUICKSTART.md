@@ -49,7 +49,7 @@ First, fork and clone this repository. Next, create/install the following prereq
 To set up your cluster, modify the following configuration files as you need: 
 
 - `backend.hcl`
-- `terraform.tfvars`
+- `main.tf`
 
 ### Configure `backend.hcl`
 
@@ -64,7 +64,7 @@ region         = "region-where-bucket-placed"
 dynamodb_table = "dynamodb-table-for-locks"
 ```
 
-### Configure `main.tfvars`
+### Configure `main.tf`
 The minimal required set of variables you need to configure your Kubeflow EKS cluster is shown in the example below and consists of the following: 
 
 - `mainzoneid`
@@ -78,7 +78,7 @@ The minimal required set of variables you need to configure your Kubeflow EKS cl
 - `cognito_users`
 
 
-Exaple configuration of `main.tfvars`: 
+Exaple configuration of `main.tf`: 
 
 ``` hcl
 terraform {
