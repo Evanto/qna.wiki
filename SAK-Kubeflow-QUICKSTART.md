@@ -7,9 +7,7 @@
 
 ## Overview
 
-Kubeflow SAK repository is a template of a cluster structure for your projects. Modify the .tfvars file to set up your cluster, deploy it on AWS with a couple of Terraform commands, and manage your Kubernetes cluster with ArgoCD UI/CLI. This simple yet powerful workflow allows you to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time. 
-
-
+This repository is a template of a Kubeflow EKS cluster for your ML projects. Modify the .tf file to set up a cluster, deploy it to AWS with Terraform commands and manage with ArgoCD UI/CLI (or `kubectl`) and Terraform. This simple yet powerful workflow allows you to quickly configure, provision, and replicate multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.).
 
 ## Quickstart Contents
 
