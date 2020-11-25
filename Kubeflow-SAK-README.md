@@ -48,7 +48,7 @@ Swiss Army Kube for Kubeflow is based on the main [**Swiss Army Kube**](https://
 
 ## How it Works
 
-This repository is a template of a Kubeflow EKS cluster for your ML projects. Modify the .tf file to set up a cluster and deploy it to AWS with Terraform commands. With this simple yet powerful workflow, you can provision as many ML-ready EKS clusters (with different settings of variables, networks, Kubernetes versions, etc.) as you want in no time.
+This repository is a template of a Kubeflow EKS cluster for your ML projects. Modify the `main.tf` file to set up a cluster and deploy it to AWS with Terraform commands. With this simple yet powerful workflow, you can provision as many ML-ready EKS clusters (with different settings of variables, networks, Kubernetes versions, etc.) as you want in no time.
 
 1. Prerequisites
    + Prepare an AWS account with configured IAM user
