@@ -15,6 +15,8 @@ Swiss Army Kube for Kubeflow (SAKK) is a free open-source Terraform-based IaC so
     
 We believe that any organization or engineer using ML should be able to focus on their pipelines and applications without having to worry too much about the nitty-gritty of infrastructure deployment. Currently, SAKK is available for the [Amazon EKS](https://aws.amazon.com/eks/) (Elastic Kubernetes Service) cluster only. We plan to expand to other platforms soon.
 
+**Swiss Army Kube for Kubeflow** is based on the main [**Swiss Army Kube**](https://github.com/provectus/swiss-army-kube) repository. SAKK is a SAK modification for the Kubeflow EKS setup based on SAK's collection of modules.
+
 <br>
 
 ## Key Features
