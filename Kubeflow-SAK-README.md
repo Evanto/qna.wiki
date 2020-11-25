@@ -49,8 +49,7 @@ We believe that any organization or engineer using ML should be able to focus on
 Configure and deploy as many ML-ready clusters as you want. 
 
 1. Prerequisites
-   + Sign up for an Amazon account
-   + Create and configure an IAM user
+   + Prepare an AWS account with configured IAM user
    + Fork and clone this repository
    + Install Terraform
    + Install AWS CLI
