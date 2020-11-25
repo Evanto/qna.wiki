@@ -9,16 +9,12 @@
 
 <img src="./images/swiss-arky-kube-logo.jpg" width="300px" alt="logo"/>&nbsp;
 
-SAK Kubeflow is a free open source IaC tool for easy setup and deployment of AWS EKS Kubernetes clusters pre-configured with Kubeflow to help you quickly bring your ML to production. It allows you to start using Kubeflow on AWS in just a fraction of time it normally took before and create a handy GitOps workflow.   
+Existing ways of deploying an AWS EKS cluster with Kubeflow inside requires using at least two CLI tools (kubectl, kfctl) and restrict further cluster scalability. They make you perform a lot of manual configuration on each step, limit what resources you can add to your cluster after deployment, and don’t offer any CI/CD automation or easy replication of cluster configurations you create.  
 
-SAK Kubeflow uses Terraform for cluster configuration and deployment, ArgoCD to manage all Kubernetes resources (including ArgoCD itself), and Cognito to manage user authentication with user pools. 
+Swiss Army Kube for Kubeflow (SAKK) is a free open-source Terraform-based IaC solution that allows you to declaratively set up modular ML-ready Kubeflow EKS clusters with CI/CD GitOps, that can be managed by distributed teams, replicated with a couple of clicks, and add any kind of resources post-deployment. SAKK helps to quickly bring the cluster to production and comfortably scale and manage it as you go. The product is built on top of Terraform (infrastructure as code), ArgoCD (deployment automation & management of all Kubernetes resources), and Cognito (AWS identity provider). 
+    
+We believe that any organization or engineer using ML should be able to focus on their pipelines and applications without having to worry too much about the nitty-gritty of infrastructure deployment. Currently, SAKK is available for the [Amazon EKS](https://aws.amazon.com/eks/) (Elastic Kubernetes Service) cluster only. We plan to expand to other platforms soon.
 
-Kubeflow SAK repository is a cluster structure template for your projects. Modify the .tfvars template to set up your cluster, then deploy it on AWS with a couple of Terraform commands. This simple yet powerful workflow allows to configure and provision multiple dedicated ML-ready Kubeflow Kubernetes clusters (with different settings of variables, networks, Kubernetes versions, etc.) in no time.
-
-We believe that any organization or engineer using ML should be able to focus on their applications without having to worry too much about the nitty-gritty of infrastructure deployment.
-
-Kubeflow SAK is available for the [Amazon EKS](https://aws.amazon.com/eks/) (Elastic Kubernetes Service) Kubernetes cluster. We plan to expand to other platforms soon. 
- 
 <br>
 
 ## Key Features
