@@ -65,7 +65,7 @@ Configure and deploy as many ML-ready clusters as you want.
 
 ## Get Started
 
-Please visit our [Quickstart](./QUICKSTART.md) to get ready with prerequisites, configure your cluster, and deploy your infrastructure with Terraform commands:
+Please visit our [Quickstart](./QUICKSTART.md) to get ready with prerequisites, configure your cluster, and deploy it with Terraform commands:
 
 ``` 
 terraform init --backend-config backend.hcl
