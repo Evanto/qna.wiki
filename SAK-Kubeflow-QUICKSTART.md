@@ -55,7 +55,7 @@ To set up your cluster, modify the following configuration files as you need:
 
 `backend.hcl` is a backend configuration file that stores the Terraform state. 
 
-Example of `backend.hcl` configuration: 
+Example configuration of `backend.hcl`: 
 
 ``` hcl
 bucket         = "bucket-with-terraform-states"
@@ -78,7 +78,7 @@ The minimal required set of variables you need to configure your Kubeflow EKS cl
 - `cognito_users`
 
 
-Exaple of `main.tfvars` configuration: 
+Exaple configuration of `main.tfvars`: 
 
 ``` hcl
 terraform {
