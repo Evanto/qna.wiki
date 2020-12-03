@@ -29,7 +29,7 @@ terraform init
 terraform apply
 ```
 
-Terraform will generate a `training_pipeline.yaml` file that you can upload to Kubflow through UI.
+Terraform will generate a `training_pipeline.yaml` file. Upload it to Kubflow through UI:
 
 <p align="center">
 <img src="./images/kf-upload.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
