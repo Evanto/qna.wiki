@@ -3,7 +3,7 @@ Once you successfully login into the EKS cluster (via `kubectl`) and Kubeflow UI
 
 <img src="./images/kf-login.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
 
-Please follow the [official Kubeflow documentation](https://www.kubeflow.org/docs/aws/) to starting working Kubeflow on AWS. For simplifying this start you can use a demo module with one of the built-in AWS Sagemaker algorithms. For that you need to create a folder for managing separate Terraform state with resources related to pipeline executions and add the `main.tf` file with the following content:
+Please follow the [official Kubeflow documentation](https://www.kubeflow.org/docs/aws/) to starting working Kubeflow on AWS. You can start by using a demo module with one of the built-in AWS Sagemaker algorithms. For that you need to create a folder for managing separate Terraform states with resources related to pipeline executions and add the `main.tf` file with the following content:
 ``` hcl
 module kmeans_mnist {
   source = "path/to/kmeans-mnist-pipeline/folder/at/root/of/the/project"
