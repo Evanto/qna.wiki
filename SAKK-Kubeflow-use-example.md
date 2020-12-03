@@ -1,5 +1,5 @@
 ## Kubeflow use example
-After successfully login into EKS cluster (via kubectl) and Kubeflow UI and passing all configuration windows you can start using all its functionality. Initially a few demo pipelines available, but you can upload your own with advanced usage of AWS and Kubeflow.
+Once successfully login into the EKS cluster (via `kubectl`) and Kubeflow UI and pass all the Kubeflow configuration windows, you'll see Kubeflow dashboard and be able to start using it. Initially a few demo pipelines available, but you can upload your own with advanced usage of AWS and Kubeflow.
 
 <img src="./images/kf-login.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
 
