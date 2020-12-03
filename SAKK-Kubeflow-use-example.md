@@ -1,12 +1,17 @@
 ## Kubeflow use example
 
-Once you successfully login into the EKS cluster (via `kubectl`) and Kubeflow UI and pass all the Kubeflow configuration windows, you'll see Kubeflow dashboard and be able to start using it. Initially, a few demo pipelines are available, but you can upload your own with advanced usage of AWS and Kubeflow.
+Once you successfully logged into the EKS cluster via `kubectl` and accessed Kubeflow UI, you'll have to pass several configuration windows first. Configure your Namespace name to complete the setup:  
 
 <p align="center">
 <img src="./images/kf-login.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
 </p>
 
-Please follow the [official Kubeflow documentation](https://www.kubeflow.org/docs/aws/) to starting working Kubeflow on AWS. You can start by using a demo module with one of the built-in AWS Sagemaker algorithms. For that you need to create a folder for managing separate Terraform states with resources related to pipeline executions and add the `main.tf` file with the following content:
+After that, you'll see Kubeflow dashboard. It looks like this: 
+
+
+To access Kubeflow Pipelines in the UI, click Pipelines. Kubeflow offers a few samples to let you try pipelines quickly. Alternatively, you can upload your own pipelines using advanced features of AWS and Kubeflow.
+ 
+To get started with Kubeflow on AWS, please follow the [official Kubeflow documentation](https://www.kubeflow.org/docs/aws/). You can start by trying a demo module with one of the built-in AWS SageMaker algorithms. To do so, create a folder for managing separate Terraform states with resources related to pipeline executions and add the `main.tf` file with the following content:
 
 ``` hcl
 module kmeans_mnist {
