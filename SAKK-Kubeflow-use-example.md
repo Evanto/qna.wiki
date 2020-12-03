@@ -35,7 +35,7 @@ Terraform will generate a `training_pipeline.yaml` file. Upload it to Kubflow th
 <img src="./images/kf-upload.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
 </p>
 
-That's it! Now you have your first pipeline and prepared Kubernetes service account that matches your Kubeflow username, with the required permissions for AWS, please specify it on creating run.
+Now that you have your first pipeline and prepared a Kubernetes service account that matches your Kubeflow username with the required permissions for AWS, please specify it on creating a run:
 
 <p align="center">
 <img src="./images/kf-run.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
