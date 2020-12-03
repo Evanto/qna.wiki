@@ -12,7 +12,7 @@ module kmeans_mnist {
   username     = "<your-kubeflow-username>"
 }
 ```
-After this change you need to execute Terraform:
+After that you need to execute Terraform:
 ``` bash
 terraform init
 terraform apply
