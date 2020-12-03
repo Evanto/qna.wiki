@@ -3,7 +3,7 @@ After successfully login into EKS cluster (via kubectl) and Kubeflow UI and pass
 
 <img src="./images/kf-login.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
 
-Please follow the [official Kubeflow documentation](https://github.com/akartsky/pipelines/tree/documents/samples/contrib/aws-samples) to starting work with AWS. For simplifying this start you can use a demo module with one of the built-in AWS Sagemaker algorithms. For that need to create a folder for managing seaparate Terrafrom state with resourcers related to pipeline executions and add the `main.tf` file with the follow content:
+Please follow the [official Kubeflow documentation](https://github.com/akartsky/pipelines/tree/documents/samples/contrib/aws-samples) to starting working with AWS. For simplifying this start you can use a demo module with one of the built-in AWS Sagemaker algorithms. For that you need to create a folder for managing separate Terraform state with resources related to pipeline executions and add the `main.tf` file with the following content:
 ``` hcl
 module kmeans_mnist {
   source = "path/to/kmeans-mnist-pipeline/folder/at/root/of/the/project"
@@ -12,12 +12,12 @@ module kmeans_mnist {
   username     = "<your-kubeflow-username>"
 }
 ```
-After this change need execute Terraform:
+After this change you need to execute Terraform:
 ``` bash
 terraform init
 terraform apply
 ```
-Terraform will generate `training_pipeline.yaml` file that you can upload to Kubflow through UI.
+Terraform will generate a `training_pipeline.yaml` file that you can upload to Kubflow through UI.
 
 <img src="./images/kf-upload.png" width="600px" alt="kubeflow-login-screenshot"/>&nbsp;
 
