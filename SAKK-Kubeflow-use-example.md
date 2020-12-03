@@ -11,7 +11,7 @@ After that, you'll see Kubeflow dashboard. It looks like this:
 
 To access Kubeflow Pipelines in the UI, click Pipelines. Kubeflow offers a few samples to let you try pipelines quickly. Alternatively, you can upload your own pipelines using advanced features of AWS and Kubeflow.
  
-To get started with Kubeflow on AWS, please follow the [official Kubeflow documentation](https://www.kubeflow.org/docs/aws/). You can start by trying a demo module with one of the built-in AWS SageMaker algorithms. To do so, create a folder for managing separate Terraform states with resources related to pipeline executions and add the `main.tf` file with the following content:
+To learn about using Kubeflow on AWS, please check the [official Kubeflow documentation](https://www.kubeflow.org/docs/aws/). You can start by trying a demo module with one of the built-in AWS SageMaker algorithms. To do so, create a folder for managing separate Terraform states with resources related to pipeline executions and add the `main.tf` file with the following content:
 
 ``` hcl
 module kmeans_mnist {
