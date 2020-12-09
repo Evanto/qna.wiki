@@ -32,7 +32,8 @@ We are looking for feedback and participation in our Roadmap. Please share your 
 ### 4. Discussion
 If you have any questions, comments, ideas, or need help, come to our Slack to discuss it: 
 
-[![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
+- [Join SAKK on Slack](https://sak-kubeflow.slack.com/)
+
 
 ### 5. Promotion 
 
