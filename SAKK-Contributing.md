@@ -1,0 +1,61 @@
+# How to Contribute
+
+This guide outlines how you can contribute to SAKK project. 
+
+## Ways to Contribute
+
+### Issues
+
+One of the easiest ways to contribute is to start discussing open issues in the comments below them. 
+Check out SAKK Issues section, react with emoji, and comment: 
+- [SAKK issues](https://github.com/provectus/sak-kubeflow/issues)
+
+For example, take issues labeled with the roadmap tag and let us know what features you consider the most important and why. 
+
+If you've found something in the repo that can be improved, check issues to see if someone has already reported it.
+If it is something new, open a new issue and describe it in free form. We'll see it and discuss it with you in the comments.
+
+If you're looking to start contributing to current tasks, check out issues labeled good first issues.  
+- [Good first issues](https://github.com/provectus/sak-kubeflow/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
+### PRs (Pull Requests)
+
+Ready to make a change? Fork the SAKK repo, clone it, make your changes in a separate branch, push it to GitHub and open a PR. 
+The process is pretty standard, you can use this PR contributing guide from SAKK's umbrella repository: 
+- [Contributing PRs](https://github.com/provectus/swiss-army-kube/blob/master/docs/CONTRIBUTE_PR.md)
+
+### Roadmap
+
+We are looking for feedback on our Roadmap and appreciate it if you share your thoughts, issues you currently struggle with while serving and managing Kubeflow on EKS at scale, and ideas on how SAKK can help your ML / DevOps teams to address them. Please discuss our Roadmap with us on Slack or under the issues tagged roadmap.   
+
+### Discussion
+If you have any questions, comments, ideas, or need help, come to our Slack to discuss it: 
+[![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
+
+### Promotion 
+
+We will be happy if you can share this repository or promote it in any other way - on GitHub, social networks, blog posts, etc. 
+The easiest way is to press the watch, star, and fork buttons. Share a link on Twitter, Facebook, LinkedIn. 
+If you're writing a relevant blog post, include information about SAKK and share a link. 
+If you're working on more elaborate forms of relevant content and want to tell about SAKK, please contact us about it to discuss how we can help.  
+
+
+## Certificate of Origin
+
+By contributing to this project you agree to the Developer Certificate of
+Origin (DCO). This document was created by the Linux Kernel community and is a
+simple statement that you, as a contributor, have the legal right to make the
+contribution. No action from you is required, but it's a good idea to see the
+[DCO](DCO) file for details before you start contributing code to Devtron.
+
+## Communications
+SAKK uses Slack as a primary communication channel: 
+[![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
+Just click the link, log into your Slack, and write something on any of our channels. 
+If you're a potential or current contributor, you can use the following channel in our Slack: 
+**#contribute**
+ 
+
+
+
+  
