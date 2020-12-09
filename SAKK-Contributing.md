@@ -27,7 +27,7 @@ The process is pretty standard, you can use this PR contributing guide from SAKK
 
 ### 3. Roadmap
 
-We are looking for feedback on our Roadmap and appreciate it if you share your thoughts, issues you currently struggle with while serving and managing Kubeflow on EKS at scale, and ideas on how SAKK can help your ML / DevOps teams to address them. Please discuss our Roadmap with us on Slack or under the issues tagged roadmap.   
+We are looking for feedback and participation in our Roadmap. Please share your thoughts, issues you currently struggle with while serving and managing Kubeflow on EKS at scale, and ideas on how SAKK can help your ML/DevOps teams to address them. Please discuss our Roadmap with us on Slack or under the issues tagged roadmap.   
 
 ### 4. Discussion
 If you have any questions, comments, ideas, or need help, come to our Slack to discuss it: 
