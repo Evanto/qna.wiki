@@ -30,6 +30,7 @@ We are looking for feedback on our Roadmap and appreciate it if you share your t
 
 ### Discussion
 If you have any questions, comments, ideas, or need help, come to our Slack to discuss it: 
+
 [![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
 
 ### Promotion 
@@ -50,7 +51,9 @@ contribution. No action from you is required, but it's a good idea to see the
 
 ## Communications
 SAKK uses Slack as a primary communication channel: 
+
 [![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
+
 Just click the link, log into your Slack, and write something on any of our channels. 
 If you're a potential or current contributor, you can use the following channel in our Slack: 
 **#contribute**
