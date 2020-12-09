@@ -60,7 +60,7 @@ If you're a potential or current contributor, you can use the following channel 
 **#contribute**
  
 ## Community Guidelines
-At SAKK, we recognize the work, effort, and creativity of open-source contributors and strive to create an inclusive community environment based on treating every participant with respect. For more detail, please check out our Code of Conduct: 
+At SAKK, we recognize the work, effort, and creativity of open-source contributors and strive to create an inclusive community environment based on treating every participant with respect. For more detail, please see our Code of Conduct: 
 - [SAKK CoC](./CODE_OF_CONDUCT.md) 
 
 
