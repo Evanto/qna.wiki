@@ -38,7 +38,7 @@ If you have any questions, comments, ideas, or need help, come to our Slack to d
 We will be happy if you can share this repository or promote it in any other way - on GitHub, social networks, blog posts, etc. 
 The easiest way is to press the watch, star, and fork buttons. Share a link on Twitter, Facebook, LinkedIn. 
 If you're writing a relevant blog post, include information about SAKK and share a link. 
-If you're working on more elaborate forms of relevant content and want to tell about SAKK, please contact us about it to discuss how we can help.  
+If you're working on more elaborate forms of relevant content and want to tell about SAKK, please contact us to discuss how we can help.  
 
 
 ## Certificate of Origin
