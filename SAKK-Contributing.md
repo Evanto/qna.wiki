@@ -52,13 +52,13 @@ contribution. No action from you is required, but it's recommended to read
 [DCO](./DCO.md) for details before you start contributing code to SAKK.
 
 ## Communications
-SAKK uses Slack as a primary communication channel: 
+SAKK uses Slack as a primary communication channel. 
+Just click the badge, log into Slack, and write something on any of our channels. 
+If you're a potential or current contributor, you can use the **#contribute** channel in our Slack. 
 
 [![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
 
-Just click the link, log into your Slack, and write something on any of our channels. 
-If you're a potential or current contributor, you can use the following channel in our Slack: 
-**#contribute**
+
  
 ## Community Guidelines
 At SAKK, we recognize the work, effort, and creativity of open-source contributors and strive to create an inclusive community environment based on treating every participant with respect. Please see our Code of Conduct and adhere to it in your communication: 
