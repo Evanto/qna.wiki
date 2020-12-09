@@ -5,7 +5,7 @@ Welcome to the SAKK project! We love feedback and contributions, and this guide 
 
 ## Ways to Contribute
 
-### Issues
+### 1. Issues
 
 One of the easiest ways to contribute is to start discussing open issues in the comments below them. 
 Check out SAKK Issues section, react with emoji, and comment: 
@@ -19,27 +19,27 @@ If it is something new, open a new issue and describe it in free form. We'll see
 If you're looking to start contributing to current tasks, check out issues labeled good first issues.  
 - [Good first issues](https://github.com/provectus/sak-kubeflow/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
-### PRs (Pull Requests)
+### 2. PRs (Pull Requests)
 
 Ready to make a change? Fork the SAKK repo, clone it, make your changes in a separate branch, push it to GitHub and open a PR. 
 The process is pretty standard, you can use this PR contributing guide from SAKK's umbrella repository: 
 - [Contributing PRs](https://github.com/provectus/swiss-army-kube/blob/master/docs/CONTRIBUTE_PR.md)
 
-### Roadmap
+### 3. Roadmap
 
 We are looking for feedback on our Roadmap and appreciate it if you share your thoughts, issues you currently struggle with while serving and managing Kubeflow on EKS at scale, and ideas on how SAKK can help your ML / DevOps teams to address them. Please discuss our Roadmap with us on Slack or under the issues tagged roadmap.   
 
-### Discussion
+### 4. Discussion
 If you have any questions, comments, ideas, or need help, come to our Slack to discuss it: 
 
 [![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
 
-### Promotion 
+### 5. Promotion 
 
 We will be happy if you can share this repository or promote it in any other way - on GitHub, social networks, blog posts, etc. 
 The easiest way is to press the watch, star, and fork buttons. Share a link on Twitter, Facebook, LinkedIn. 
 If you're writing a relevant blog post, include information about SAKK and share a link. 
-If you're working on more elaborate forms of relevant content and want to tell about SAKK, please contact us to discuss how we can help.  
+If you're working on more elaborate forms of relevant content and want to share about SAKK, please contact us to discuss how we can help.  
 
 
 ## Certificate of Origin
