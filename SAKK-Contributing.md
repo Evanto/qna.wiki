@@ -1,6 +1,7 @@
 # How to Contribute
 
-This guide outlines how you can contribute to SAKK project. 
+Welcome to the SAKK project! We love feedback and contributions, and this guide outlines how one can contribute to SAKK. 
+
 
 ## Ways to Contribute
 
@@ -58,7 +59,9 @@ Just click the link, log into your Slack, and write something on any of our chan
 If you're a potential or current contributor, you can use the following channel in our Slack: 
 **#contribute**
  
-
+## Community Guidelines
+At SAKK, recognize open-source contributors' work and effort and strive to create an inclusive community environment based on treating every participant with respect. For more detail, please check out our Code of Conduct: 
+- [SAKK CoC](./CODE_OF_CONDUCT.md) 
 
 
   
