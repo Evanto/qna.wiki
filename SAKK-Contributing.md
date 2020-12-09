@@ -43,13 +43,13 @@ If you're writing a relevant blog post, include information about SAKK and share
 If you're working on more elaborate forms of relevant content and want to share about SAKK, please contact us to discuss how we can help.  
 
 
-## Certificate of Origin
+## Developer Certificate of Origin
 
 By contributing to this project you agree to the Developer Certificate of
 Origin (DCO). This document was created by the Linux Kernel community and is a
 simple statement that you, as a contributor, have the legal right to make the
-contribution. No action from you is required, but it's a good idea to see the
-[DCO](DCO) file for details before you start contributing code to Devtron.
+contribution. No action from you is required, but it's recommended to read
+[DCO](./DCO.md) for details before you start contributing code to SAKK.
 
 ## Communications
 SAKK uses Slack as a primary communication channel: 
