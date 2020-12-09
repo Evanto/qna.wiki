@@ -11,18 +11,18 @@ One of the easiest ways to contribute is to start discussing open issues in the 
 Check out SAKK Issues section, react with emoji, and comment: 
 - [SAKK issues](https://github.com/provectus/sak-kubeflow/issues)
 
-For example, take issues labeled with the roadmap tag and let us know what features you consider the most important and why. 
+For example, you can find issues labeled with `roadmap` and let us know in the comments what you think about the proposed features, which of them you consider the most important and why. 
 
 If you've found something in the repo that can be improved, check issues to see if someone has already reported it.
 If it is something new, open a new issue and describe it in free form. We'll see it and discuss it with you in the comments.
 
-If you're looking to start contributing to current tasks, check out issues labeled good first issues.  
+If you're looking to start contributing to current tasks, check out issues labeled `good first issues`.  
 - [Good first issues](https://github.com/provectus/sak-kubeflow/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
 ### 2. PRs (Pull Requests)
 
-Ready to make a change? Fork the SAKK repo, clone it, make your changes in a separate branch, push it to GitHub and open a PR. 
-The process is pretty standard, you can use this PR contributing guide from SAKK's umbrella repository: 
+Ready to make a change? Fork SAKK repo, clone it, make your changes in a separate branch, push it to GitHub and open a PR. 
+The process is pretty standard. You can use this PR contributing guide from SAKK's umbrella repository: 
 - [Contributing PRs](https://github.com/provectus/swiss-army-kube/blob/master/docs/CONTRIBUTE_PR.md)
 
 ### 3. Roadmap
@@ -38,9 +38,10 @@ If you have any questions, comments, ideas, or need help, come to our Slack to d
 ### 5. Promotion 
 
 We will be happy if you can share this repository or promote it in any other way - on GitHub, social networks, blog posts, etc. 
-The easiest way is to press the watch, star, and fork buttons. Share a link on Twitter, Facebook, LinkedIn. 
+The easiest way is to press the watch, star, and fork buttons or share a link on Twitter, Facebook, LinkedIn. 
 If you're writing a relevant blog post, include information about SAKK and share a link. 
-If you're working on more elaborate forms of relevant content and want to share about SAKK, please contact us to discuss how we can help.  
+If you're working on more elaborate forms of relevant content and want to share about SAKK, please contact us to discuss how we can help. 
+We would be thrilled to amplify your voice. 
 
 
 ## Developer Certificate of Origin
