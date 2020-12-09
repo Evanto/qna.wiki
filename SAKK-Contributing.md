@@ -54,7 +54,7 @@ contribution. No action from you is required, but it's recommended to read
 ## Communications
 SAKK uses Slack as a primary communication channel. 
 Just click the badge, log into Slack, and write something on any of our channels. 
-If you're a potential or current contributor, you can use the **#contribute** channel in our Slack. 
+Contributors, existing and potential, can use the **#contribute** channel in our Slack. 
 
 [![Join us on Slack](https://img.shields.io/badge/%20-Join%20us%20on%20Slack-blue?style=for-the-badge&logo=slack&labelColor=5c5c5c)](https://sak-kubeflow.slack.com)
 
