@@ -2,7 +2,7 @@
 
 :tada:
 
-:point_right: **Open a PR, add the link to the form and submit!**
+:point_right: **Open a PR, then apply through [Provectus Internship Application Form](https://docs.google.com/forms/d/e/1FAIpQLSfpIozuzxzbFILpA2u7i4H8B4QjKJ-rSXM8Y8qoMw)!**
 
 ## Overview 
 
@@ -17,11 +17,12 @@ Currently two specializations are available for internship:
 
 Pick one and follow the directions in its README.md file.
 The test task consists of 2 parts: theory and practice. 
-Make sure to complete both. Once you open a PR, apply using this form: 
+Make sure to complete both. Once you open a PR, apply using this form (add a link to your PR inside): 
+
 **[Provectus Internship Application Form](https://docs.google.com/forms/d/e/1FAIpQLSfpIozuzxzbFILpA2u7i4H8B4QjKJ-rSXM8Y8qoMw)**
 
 
-## Provectus Internship Terms:
+## Provectus Internship Terms
 
 - Internship duration is 3 months
 - Internship is unpaid
