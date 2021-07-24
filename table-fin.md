@@ -1,6 +1,6 @@
 Integrations
 -------------------------------------------------------------------------------
-ODD Platform works with many of the tools you're already using and is actively working on bringing in more integrations. 
+ODD Platform works with many of the tools you're already using and is actively developing new integrations. 
 <table>
 	<thead>
 		<tr>
