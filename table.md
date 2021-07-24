@@ -1,8 +1,11 @@
+Integrations
+-------------------------------------------------------------------------------
+ODD Platform works with many of the tools you're already using and is actively working on bringing in more integrations. 
 <table>
 	<thead>
 		<tr>
 			<th colspan="2">Integration</th>
-			<th>Entities ODD gathers metadata from</th>
+			<th>Notes</th>
 		</tr>
 	</thead>
 	<tbody>
