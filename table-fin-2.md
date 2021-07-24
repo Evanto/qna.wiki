@@ -2,7 +2,7 @@
 	<thead>
 		<tr>
 			<th colspan="2">Integration</th>
-			<th>Notes</th>
+			<th>Entities ODD Gathers Metadata From</th>
 		</tr>
 	</thead>
 	<tbody>
