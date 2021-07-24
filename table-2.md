@@ -10,7 +10,7 @@ ODD Platform works with many of the tools you're already using and is actively w
 		</tr>
 	</thead>
 	<tbody>
-		<tr><td style="text-align: center; height=40px;"><img height="40" src="https://github.com/opendatadiscovery/odd-platform/blob/main/images/clickhouse-logo.jpg" /></td><td style="width: 200px;">Clickhouse                                                                                         </td><td>datasets, transformers</td></tr>
+		<tr><td style="text-align: center; height=40px;"><img height="40" src="https://github.com/opendatadiscovery/odd-platform/blob/main/images/clickhouse-logo.jpg" /></td><td style="width: 200px;">Clickhouse   Other SQL Relational DBs                                                                                       </td><td>datasets, transformers</td></tr>
 		<tr><td style="text-align: center; height=40px;"><img height="40" src="https://github.com/opendatadiscovery/odd-platform/blob/main/images/microsoft-odbc-logo.jpg" /></td><td style="width: 200px;">Microsoft ODBC</td><td>datasets, transformers</td></tr>
 		<tr><td style="text-align: center; height=40px;"><img height="40" src="https://github.com/opendatadiscovery/odd-platform/blob/main/images/mysql-logo.jpg" /> </td><td style="width: 200px;">MySQL</td><td>datasets, transformers</td></tr>
 		<tr><td style="text-align: center; height=40px;"><img height="40" src="https://github.com/opendatadiscovery/odd-platform/blob/main/images/dbt-logo.jpg" /></td><td style="width: 200px;">DBT</td><td>datasets, transformers, transformer runs</td></tr>
