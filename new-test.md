@@ -1,4 +1,4 @@
-<table>
+<table style="width:800px;">
 	<thead>
 		<tr>
 			<th colspan="2">Integration</th>
