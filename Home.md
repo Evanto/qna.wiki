@@ -1,6 +1,6 @@
 Welcome to the qna wiki!
 
-| [OSS Data Catalogs](#opensource) | [Monocloud Proprietary DCs](#monocloud)| [Obserability Proprietarty Tools](#observability) | [Other Proprietary DCs](#proprietary) |
+| [OSS Data Catalogs](#opensource) | [ Proprietary Monocloud DCs](#monocloud)| [ Proprietary Obserability Tools](#observability) | [Other Proprietary DCs](#proprietary) |
 |--------------------------|--------------------------------|---------------------------------|--------------------------------|
 | [📙 Amundsen](#amundsen) |  [📒 Google DC](#google)       | [🔍 Monte Carlo](#montecarlo)  | [📕 Alation](#alation)         |
 | [📙 DataHub](#datahub)   |  [📒 Azure DC](#azure)         | [🔍 Databand](#databand)       | [📕 Atlan](#atlan)             |
