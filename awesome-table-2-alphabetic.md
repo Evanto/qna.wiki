@@ -1,4 +1,4 @@
-| Tool | Based on Open Spec | Search-based | Network-based | Lineage-based | Federation | ML 1st Citizen | Data Quality | End-to-end Lineage | Observa- bility |
+| Tool | Based on Open Spec | Search-based | Network-based | Lineage-based | Federa- tion | ML 1st Citizen | Data Quality | End-to-end Lineage | Observa- bility |
 |:-------------:|:--:|:----:|:---:|:---:|:--:|:---:|:--:|:---:|:--:| 
 | Alation       | ❌ | ✔️ | ❌  | ✔️ | ❌ | ❌ | ✔️ | ❌ | ❌ |
 | Amundsen      | ❌ | ✔️  | ✔️  | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ |
